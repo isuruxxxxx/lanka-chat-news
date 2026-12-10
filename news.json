@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:47:39.443Z",
+  "updatedAt": "2026-12-10T15:45:57.672Z",
   "feeds": {
     "en:0": [
       {
@@ -17,11 +17,11 @@
         "ts": 1796891880000
       },
       {
-        "title": "Deep depression south of Sri Lanka forecast to become cyclonic storm on December 9 - The Watchers - Watching the world evolve and transform",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjFXSkZEb0xVTzJYei1LXy1NMnhEa2ozbHNRMnIxa3V3TF9CM0xLcExzaWh1dGdKOU93elR5cjIyN09MX0lKQzBiQjR1N1ZlSVJKV2laQnozR1M1QlBLYWNNOXNyTFk4YmgyQzBLbFlIZjljS3V6ZktCbHFJemt5UkNQaFdud2ZkaUNmQjB5VjZIMndwdjlnY3d5cXg0YzdjNTZVUkdxYnpmNWF2bGNWdWZ4TkxKMW8?oc=5",
-        "source": "The Watchers - Watching the world evolve and transform",
-        "pubDate": "Tue, 08 Dec 2026 18:16:50 GMT",
-        "ts": 1796753810000
+        "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVRwRFZETGczNjIycDJoaHJuYWN4UlhHTVJPbzhQdEZjOVZCRVUzYjl4a2FOWG1SZFR2SFFxb01CUXlBOTU0SlR6ZFVoYkRPWjJ5a2tXVzBndEZwMmJna2M1d3E4Z1BkbVE1WjNsN05TRWNjaUpoam5uLWNTM0dXLTl4algzT2plZTNRLWx5X29WZ0xLN2N1b21NdjZoZVVGbndqVUlxSkhOTzVBZEUwWVpzdmZnQ1JEZGM0M2xuVVJKVTJDR3VodE5vX03SAd4BQVVfeXFMTjk2V1JtWU1ocEgwQWFZRTNCa1NzYnAzbGh5MmdWX3A3cHBhN2lLM0g2ZEx6djk2STBaWFFLaUlpVXZxYUhJN0hnX0UwbWtyR05LMmtlc25JYjFtQ3E2NHVsQ2VkR3M4alc0bVBaamxDRGt5dDVGdVM4eTJPSDhwU3drODFlVkdMT1diNDlGbG5qc051OXFRVEdKeWVsVGppdzJlVkpZNHE1ZGpFVEtucHh0R2NUUzRQRmtLSjMwV2tvSVFfcDBVVEl2bzVCUXZfYjRCbDhHNW1ZdTk4RW9B?oc=5",
+        "source": "Cricinfo",
+        "pubDate": "Mon, 07 Dec 2026 14:33:35 GMT",
+        "ts": 1796654015000
       },
       {
         "title": "Sri Lanka signs Infosys deal for $100M national digital ID program - Biometric Update",
@@ -29,13 +29,6 @@
         "source": "Biometric Update",
         "pubDate": "Wed, 09 Dec 2026 21:57:00 GMT",
         "ts": 1796853420000
-      },
-      {
-        "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVRwRFZETGczNjIycDJoaHJuYWN4UlhHTVJPbzhQdEZjOVZCRVUzYjl4a2FOWG1SZFR2SFFxb01CUXlBOTU0SlR6ZFVoYkRPWjJ5a2tXVzBndEZwMmJna2M1d3E4Z1BkbVE1WjNsN05TRWNjaUpoam5uLWNTM0dXLTl4algzT2plZTNRLWx5X29WZ0xLN2N1b21NdjZoZVVGbndqVUlxSkhOTzVBZEUwWVpzdmZnQ1JEZGM0M2xuVVJKVTJDR3VodE5vX03SAd4BQVVfeXFMTjk2V1JtWU1ocEgwQWFZRTNCa1NzYnAzbGh5MmdWX3A3cHBhN2lLM0g2ZEx6djk2STBaWFFLaUlpVXZxYUhJN0hnX0UwbWtyR05LMmtlc25JYjFtQ3E2NHVsQ2VkR3M4alc0bVBaamxDRGt5dDVGdVM4eTJPSDhwU3drODFlVkdMT1diNDlGbG5qc051OXFRVEdKeWVsVGppdzJlVkpZNHE1ZGpFVEtucHh0R2NUUzRQRmtLSjMwV2tvSVFfcDBVVEl2bzVCUXZfYjRCbDhHNW1ZdTk4RW9B?oc=5",
-        "source": "Cricinfo",
-        "pubDate": "Mon, 07 Dec 2026 14:33:35 GMT",
-        "ts": 1796654015000
       },
       {
         "title": "Sri Lanka: One Island, Many Worlds - Rediff.com",
@@ -71,36 +64,29 @@
         "source": "The Guardian",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
+      },
+      {
+        "title": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDg0RERYTk96TnNVYUFfNjlNT2VDV3FsZV9GaEFCeGVKN2FOMmNnOFppVzBaM0VHcGJYcGtaZk1adU1GUnByQ1hsc3U4OWZKcVB6X3ZOcDhZZmxrMnZKM2lQZUpMSU44UGFaVGFPaGFkbVV2V0pCVnVNenZNcHNTOWc2Y0F1a1FVN3hlelZQMExoUk5XV09sUm5KdGdTTndfbHh6a3J2RjBFeXBoNVdQcl9mOGNrOW9s0gG-AUFVX3lxTE00Znkta2FIdUhaeDRxN1V0Slo2NWtKdm9zYjZBdl9VRkRmS2tSdkNOdFc1QkRCR2dEV3ZyQkdxTGZEenV1TWlNSmdRamlaZVFIYmQ3Zm4tX0JIM1FTS29nS3ZjXzM5NTVTemlWUlpLMGVoRHFTWHVoNE5BdDFsc1NHOWZsYllTa3dYQzBWQjJ4UF9zeVVEMlZ1bUsta1RnN2tER0NzZjMxRGQ5dHZpR3pLcFE4Y3RJeFQzQjU2YXc?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
       }
     ],
     "en:1": [
+      {
+        "title": "Cyclone Kaani Affects 23,000 Sri Lankans, With Over 2,400 Evacuated - U.S. News &amp; World Report",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjM0UDdhb2tfR200bkRyNzR1Z3AwaDRfV3hJZ3VtdHNrWU94VDhrSjFSRkliM0dCRVhTai1IdVk3Q2w5amFhWE9ZZ1lmOEM1VXNMWW1CSXRmaVZQelU0UGhCektQbFpKRC1YdU1jd2pwVy1QQWFtdG1Ic3hIQlRKY0s4OGdIaDVKaldNYVZXZlQxTmZFVUFPTE1mcjFONzdvZFZaOVZ5SC1CNjVnVkJ6dVIyRHllWm9Wc0ozNg?oc=5",
+        "source": "U.S. News &amp; World Report",
+        "pubDate": "Wed, 09 Dec 2026 08:52:00 GMT",
+        "ts": 1796806320000
+      },
       {
         "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
         "source": "The Indian Express",
         "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
         "ts": 1796872422000
-      },
-      {
-        "title": "Thousands flee homes as cyclone hits Sri Lanka - Dawn",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LZ1kyeEdZN1ppUUE3ZkgwcElPLThObXhmelA3Y2dGMDVHcXAtV0s3MXBEU2dqSjlHOUVHZUdSWjQ0a21HdHRTMA?oc=5",
-        "source": "Dawn",
-        "pubDate": "Thu, 10 Dec 2026 01:46:54 GMT",
-        "ts": 1796867214000
-      },
-      {
-        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
-        "source": "UN News",
-        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
-        "ts": 1783666800000
-      },
-      {
-        "title": "CMA CGM “Connecting Sri Lanka to the World” Surpasses 1 Million TEUs at the Port of Colombo, Marking a Major Maritime Milestone - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iZnZDUnJvdkJkV3d4TklyRnVKc3AyT0M4WFBaNDZOVGpweEFVWXFsXzVfQ1BEaHRnLS1z?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 10 Dec 2026 07:05:35 GMT",
-        "ts": 1796886335000
       },
       {
         "title": "‘Need a good plan to stop him’: Sri Lanka pacer Chameera wary of Vaibhav Sooryavanshi threat - The Times of India",
@@ -117,11 +103,32 @@
         "ts": 1796895225000
       },
       {
-        "title": "US - SL strengthen cooperation to combat maritime drug trafficking - Sri Lanka Mirror",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1U3WWdseFZDcVRtVnFFMVNIY1FJbG14QkU1a2c3dmVnNkF1RTBHR2NWVEhPMEd2ZlMyTmdlYVNEX2Z6OHU0c1otQjNQUDV4dTMzNEt4M1hrckdBbUNtQWtyb2pweEVrTE1pNWJNdHVhSTlqYURMZ0thaTlOQ29ZOTdXTnFJa050dm5NaFU4REk4NU41d3ZHakVLVDNmUGtiVlpqLVgxZ19lcVE?oc=5",
-        "source": "Sri Lanka Mirror",
-        "pubDate": "Thu, 10 Dec 2026 09:56:17 GMT",
-        "ts": 1796896577000
+        "title": "‘India series especially important before World Cup’: Chameera backs Sri Lanka to challenge hosts - Ada Derana",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZR1czWnhfMGxYZmg5clUyTXdqMG5JNlY5RlgzcDhwcTdoY2RabGtmRmVnZ290VGdkc2Y1RHJLOHk0Mmp2LWtB?oc=5",
+        "source": "Ada Derana",
+        "pubDate": "Thu, 10 Dec 2026 10:03:45 GMT",
+        "ts": 1796897025000
+      },
+      {
+        "title": "Maldives braces for first cyclonic storm in 148 years, suspends water sports - Gulf News",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHNEaXBDbkZJVmZrUWNRclBsWVdRYXdLU0dpSDgzcS11dXJ0eHBqejhLbi1tSHBwSkRZZjBlV0FnZUsweTVWOGJPeHNqYWJLWk55c1RYd3pRbTE5bm5FVVhaM1RrWnNCbnhyUGsyNHpuMjNmaGRFQVhpRDI1WmppQXg2QTdjOTMtRWI2NE12WjVjbllFYXBsWHZTYTd3X0ZuSnVUN0lMT1I1MHpCMWpMenpBSXA0dDZHTEJV0gHOAUFVX3lxTE9pY0g5aER6Q01tS0pCTDN3cFA1V05XajAxQUVIY3VpS3UxNmIwb25qU1ZfMlBBSzVRU0hvNE1Jb3V4RDhDeGE2bWVJNld1Tk9BcExxUWIyN0RZZm5YYjNjZjVUbzExell2d1hITHd3VmxHeEhCTnZKUWdCUTFTYkFLUE00enlHY3lKU1RPemc0TGJaM0huQjg5aXpUdlNFbUpJSWxvdW4xWHgwZTNvMm1aN1NBdEE4NW55YWkxdUE2UWNOTnlUdXhZdU9LVlp3?oc=5",
+        "source": "Gulf News",
+        "pubDate": "Thu, 10 Dec 2026 03:47:44 GMT",
+        "ts": 1796874464000
+      },
+      {
+        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+        "ts": 1783666800000
+      },
+      {
+        "title": "Cyclone Kaani gains strength near Sri Lanka ahead of Maldives landfall - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmszX1hTN3NCUjhGRy12RHVlZXlYV0s2ckhmS3h4aUx6bG9zVkxCY1FZQmpRbG15cWkwOF9idndCYUhvZlAwTXktN0F5LXFRMGVRTG02UEtabDhCVnducWk1NDNXZm03YTZGd1BwLVVDcWZ0UjBxMEF6U0ZOdEIwdG90SjFPWmZ6N0FkU2J3dzhSN1V4LUJqQ1k3UVFiU0plTzdLbE1EMnRFZUXSAbIBQVVfeXFMTUwwc2VVUTBBVnE2V1lFNjFOYkJ3YjNGN2JfM3RVTy1ITjFlMkxyb2FQUVFQZXZRTjgycWo2OTJBaFVtWmJrWFJEVFljX3JieEtqNVZna0pQSDIwai1CWjJaMjlibE1WZ2lPMW5tQUZ6c0EtaFE3NkVBQ3d0T0ZuZExOOTR6WXI1MG5EblBuUGJyeFZVaXJtRDF2d1FaRFotSEk4WFg4VXNQVDBHa1BXVmgtUQ?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Wed, 09 Dec 2026 04:50:28 GMT",
+        "ts": 1796791828000
       },
       {
         "title": "Global experts gather in Sri Lanka for historic first World Congress on Snakes - Mongabay",
@@ -131,18 +138,11 @@
         "ts": 1790751600000
       },
       {
-        "title": "Iran war lands 'triple blow' to flood-ravaged Sri Lankans - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5X0F1X1hpaUdiRDU4MGVKbDdvVjJYdUItMmpUYWRScUhTSkJPeEl1MDdqMm5UNEV0Y0NfVzFpMFp0YjlDd2FRRkVlR21uMERiT3MxcGJQSGpCdw?oc=5",
+        "title": "Shiranthi Rajapaksa: Sri Lanka's former first lady arrested for alleged fraud - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSWgtWWtfYjMtRVFYWGFVSHZHWjhqZ2FyRjRjWlZLMG5Kc2FHWDVJTGRQbnYyZGhMYXRPbzItVzNDY184UFJ1eF9ZRXhaNndnLTMxV1lUNTNpS0E?oc=5",
         "source": "BBC",
-        "pubDate": "Sat, 11 Apr 2026 07:00:00 GMT",
-        "ts": 1775890800000
-      },
-      {
-        "title": "Maldives braces for first cyclonic storm in 148 years, suspends water sports - Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHNEaXBDbkZJVmZrUWNRclBsWVdRYXdLU0dpSDgzcS11dXJ0eHBqejhLbi1tSHBwSkRZZjBlV0FnZUsweTVWOGJPeHNqYWJLWk55c1RYd3pRbTE5bm5FVVhaM1RrWnNCbnhyUGsyNHpuMjNmaGRFQVhpRDI1WmppQXg2QTdjOTMtRWI2NE12WjVjbllFYXBsWHZTYTd3X0ZuSnVUN0lMT1I1MHpCMWpMenpBSXA0dDZHTEJV0gHOAUFVX3lxTE9pY0g5aER6Q01tS0pCTDN3cFA1V05XajAxQUVIY3VpS3UxNmIwb25qU1ZfMlBBSzVRU0hvNE1Jb3V4RDhDeGE2bWVJNld1Tk9BcExxUWIyN0RZZm5YYjNjZjVUbzExell2d1hITHd3VmxHeEhCTnZKUWdCUTFTYkFLUE00enlHY3lKU1RPemc0TGJaM0huQjg5aXpUdlNFbUpJSWxvdW4xWHgwZTNvMm1aN1NBdEE4NW55YWkxdUE2UWNOTnlUdXhZdU9LVlp3?oc=5",
-        "source": "Gulf News",
-        "pubDate": "Thu, 10 Dec 2026 03:47:44 GMT",
-        "ts": 1796874464000
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       }
     ],
     "en:2": [
@@ -312,13 +312,6 @@
         "ts": 1796890790000
       },
       {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
-      },
-      {
         "title": "Sri Lanka-China Business Council launches \"Silk Road Dialogues\" with call to turn China +1 into export growth - Magzter",
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDFmR3RmRlZJcFotSWJwU3I1Y2JhU3BXMzVocjV5NjhhWEU0Q3psSVp0TlVzdkRid1hBOTNMWnAzX0tHMHNoTm5xWnpUVVJ5Nm5RNkxkQlF6aEZDM3VPczA3bWtob3dKQmlYR2JKMDYwVzNYVlY1em96eFJpcDdLTUItREVtVUo2X2xWZl9QY0RWTFhxREZWcHlSZGtFUVd1WkxDejlOQWpoWG5qWEtCbUlKdFNRT1pQem9RV3BRdWdYeXo3N2M5cDJpZlJUX3ltdDhodGZRN0VsN0F6Uk1WN19nR2hUTFY1S3R4Tw?oc=5",
         "source": "Magzter",
@@ -352,6 +345,13 @@
         "source": "EconomyNext",
         "pubDate": "Thu, 10 Dec 2026 11:37:30 GMT",
         "ts": 1796902650000
+      },
+      {
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       },
       {
         "title": "Ethiopian-Born Investor Targets Manufacturing Acquisition in Sri Lanka - Birr Metrics",
@@ -449,11 +449,11 @@
         "ts": 1796891880000
       },
       {
-        "title": "Deep depression south of Sri Lanka forecast to become cyclonic storm on December 9 - The Watchers - Watching the world evolve and transform",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjFXSkZEb0xVTzJYei1LXy1NMnhEa2ozbHNRMnIxa3V3TF9CM0xLcExzaWh1dGdKOU93elR5cjIyN09MX0lKQzBiQjR1N1ZlSVJKV2laQnozR1M1QlBLYWNNOXNyTFk4YmgyQzBLbFlIZjljS3V6ZktCbHFJemt5UkNQaFdud2ZkaUNmQjB5VjZIMndwdjlnY3d5cXg0YzdjNTZVUkdxYnpmNWF2bGNWdWZ4TkxKMW8?oc=5",
-        "source": "The Watchers - Watching the world evolve and transform",
-        "pubDate": "Tue, 08 Dec 2026 18:16:50 GMT",
-        "ts": 1796753810000
+        "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVRwRFZETGczNjIycDJoaHJuYWN4UlhHTVJPbzhQdEZjOVZCRVUzYjl4a2FOWG1SZFR2SFFxb01CUXlBOTU0SlR6ZFVoYkRPWjJ5a2tXVzBndEZwMmJna2M1d3E4Z1BkbVE1WjNsN05TRWNjaUpoam5uLWNTM0dXLTl4algzT2plZTNRLWx5X29WZ0xLN2N1b21NdjZoZVVGbndqVUlxSkhOTzVBZEUwWVpzdmZnQ1JEZGM0M2xuVVJKVTJDR3VodE5vX03SAd4BQVVfeXFMTjk2V1JtWU1ocEgwQWFZRTNCa1NzYnAzbGh5MmdWX3A3cHBhN2lLM0g2ZEx6djk2STBaWFFLaUlpVXZxYUhJN0hnX0UwbWtyR05LMmtlc25JYjFtQ3E2NHVsQ2VkR3M4alc0bVBaamxDRGt5dDVGdVM4eTJPSDhwU3drODFlVkdMT1diNDlGbG5qc051OXFRVEdKeWVsVGppdzJlVkpZNHE1ZGpFVEtucHh0R2NUUzRQRmtLSjMwV2tvSVFfcDBVVEl2bzVCUXZfYjRCbDhHNW1ZdTk4RW9B?oc=5",
+        "source": "Cricinfo",
+        "pubDate": "Mon, 07 Dec 2026 14:33:35 GMT",
+        "ts": 1796654015000
       },
       {
         "title": "Sri Lanka signs Infosys deal for $100M national digital ID program - Biometric Update",
@@ -461,13 +461,6 @@
         "source": "Biometric Update",
         "pubDate": "Wed, 09 Dec 2026 21:57:00 GMT",
         "ts": 1796853420000
-      },
-      {
-        "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVRwRFZETGczNjIycDJoaHJuYWN4UlhHTVJPbzhQdEZjOVZCRVUzYjl4a2FOWG1SZFR2SFFxb01CUXlBOTU0SlR6ZFVoYkRPWjJ5a2tXVzBndEZwMmJna2M1d3E4Z1BkbVE1WjNsN05TRWNjaUpoam5uLWNTM0dXLTl4algzT2plZTNRLWx5X29WZ0xLN2N1b21NdjZoZVVGbndqVUlxSkhOTzVBZEUwWVpzdmZnQ1JEZGM0M2xuVVJKVTJDR3VodE5vX03SAd4BQVVfeXFMTjk2V1JtWU1ocEgwQWFZRTNCa1NzYnAzbGh5MmdWX3A3cHBhN2lLM0g2ZEx6djk2STBaWFFLaUlpVXZxYUhJN0hnX0UwbWtyR05LMmtlc25JYjFtQ3E2NHVsQ2VkR3M4alc0bVBaamxDRGt5dDVGdVM4eTJPSDhwU3drODFlVkdMT1diNDlGbG5qc051OXFRVEdKeWVsVGppdzJlVkpZNHE1ZGpFVEtucHh0R2NUUzRQRmtLSjMwV2tvSVFfcDBVVEl2bzVCUXZfYjRCbDhHNW1ZdTk4RW9B?oc=5",
-        "source": "Cricinfo",
-        "pubDate": "Mon, 07 Dec 2026 14:33:35 GMT",
-        "ts": 1796654015000
       },
       {
         "title": "Sri Lanka: One Island, Many Worlds - Rediff.com",
@@ -503,36 +496,29 @@
         "source": "The Guardian",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
+      },
+      {
+        "title": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDg0RERYTk96TnNVYUFfNjlNT2VDV3FsZV9GaEFCeGVKN2FOMmNnOFppVzBaM0VHcGJYcGtaZk1adU1GUnByQ1hsc3U4OWZKcVB6X3ZOcDhZZmxrMnZKM2lQZUpMSU44UGFaVGFPaGFkbVV2V0pCVnVNenZNcHNTOWc2Y0F1a1FVN3hlelZQMExoUk5XV09sUm5KdGdTTndfbHh6a3J2RjBFeXBoNVdQcl9mOGNrOW9s0gG-AUFVX3lxTE00Znkta2FIdUhaeDRxN1V0Slo2NWtKdm9zYjZBdl9VRkRmS2tSdkNOdFc1QkRCR2dEV3ZyQkdxTGZEenV1TWlNSmdRamlaZVFIYmQ3Zm4tX0JIM1FTS29nS3ZjXzM5NTVTemlWUlpLMGVoRHFTWHVoNE5BdDFsc1NHOWZsYllTa3dYQzBWQjJ4UF9zeVVEMlZ1bUsta1RnN2tER0NzZjMxRGQ5dHZpR3pLcFE4Y3RJeFQzQjU2YXc?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
       }
     ],
     "si:1": [
+      {
+        "title": "Cyclone Kaani Affects 23,000 Sri Lankans, With Over 2,400 Evacuated - U.S. News &amp; World Report",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjM0UDdhb2tfR200bkRyNzR1Z3AwaDRfV3hJZ3VtdHNrWU94VDhrSjFSRkliM0dCRVhTai1IdVk3Q2w5amFhWE9ZZ1lmOEM1VXNMWW1CSXRmaVZQelU0UGhCektQbFpKRC1YdU1jd2pwVy1QQWFtdG1Ic3hIQlRKY0s4OGdIaDVKaldNYVZXZlQxTmZFVUFPTE1mcjFONzdvZFZaOVZ5SC1CNjVnVkJ6dVIyRHllWm9Wc0ozNg?oc=5",
+        "source": "U.S. News &amp; World Report",
+        "pubDate": "Wed, 09 Dec 2026 08:52:00 GMT",
+        "ts": 1796806320000
+      },
       {
         "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
         "source": "The Indian Express",
         "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
         "ts": 1796872422000
-      },
-      {
-        "title": "Thousands flee homes as cyclone hits Sri Lanka - Dawn",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LZ1kyeEdZN1ppUUE3ZkgwcElPLThObXhmelA3Y2dGMDVHcXAtV0s3MXBEU2dqSjlHOUVHZUdSWjQ0a21HdHRTMA?oc=5",
-        "source": "Dawn",
-        "pubDate": "Thu, 10 Dec 2026 01:46:54 GMT",
-        "ts": 1796867214000
-      },
-      {
-        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
-        "source": "UN News",
-        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
-        "ts": 1783666800000
-      },
-      {
-        "title": "CMA CGM “Connecting Sri Lanka to the World” Surpasses 1 Million TEUs at the Port of Colombo, Marking a Major Maritime Milestone - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iZnZDUnJvdkJkV3d4TklyRnVKc3AyT0M4WFBaNDZOVGpweEFVWXFsXzVfQ1BEaHRnLS1z?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 10 Dec 2026 07:05:35 GMT",
-        "ts": 1796886335000
       },
       {
         "title": "‘Need a good plan to stop him’: Sri Lanka pacer Chameera wary of Vaibhav Sooryavanshi threat - The Times of India",
@@ -549,11 +535,32 @@
         "ts": 1796895225000
       },
       {
-        "title": "US - SL strengthen cooperation to combat maritime drug trafficking - Sri Lanka Mirror",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1U3WWdseFZDcVRtVnFFMVNIY1FJbG14QkU1a2c3dmVnNkF1RTBHR2NWVEhPMEd2ZlMyTmdlYVNEX2Z6OHU0c1otQjNQUDV4dTMzNEt4M1hrckdBbUNtQWtyb2pweEVrTE1pNWJNdHVhSTlqYURMZ0thaTlOQ29ZOTdXTnFJa050dm5NaFU4REk4NU41d3ZHakVLVDNmUGtiVlpqLVgxZ19lcVE?oc=5",
-        "source": "Sri Lanka Mirror",
-        "pubDate": "Thu, 10 Dec 2026 09:56:17 GMT",
-        "ts": 1796896577000
+        "title": "‘India series especially important before World Cup’: Chameera backs Sri Lanka to challenge hosts - Ada Derana",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZR1czWnhfMGxYZmg5clUyTXdqMG5JNlY5RlgzcDhwcTdoY2RabGtmRmVnZ290VGdkc2Y1RHJLOHk0Mmp2LWtB?oc=5",
+        "source": "Ada Derana",
+        "pubDate": "Thu, 10 Dec 2026 10:03:45 GMT",
+        "ts": 1796897025000
+      },
+      {
+        "title": "Maldives braces for first cyclonic storm in 148 years, suspends water sports - Gulf News",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHNEaXBDbkZJVmZrUWNRclBsWVdRYXdLU0dpSDgzcS11dXJ0eHBqejhLbi1tSHBwSkRZZjBlV0FnZUsweTVWOGJPeHNqYWJLWk55c1RYd3pRbTE5bm5FVVhaM1RrWnNCbnhyUGsyNHpuMjNmaGRFQVhpRDI1WmppQXg2QTdjOTMtRWI2NE12WjVjbllFYXBsWHZTYTd3X0ZuSnVUN0lMT1I1MHpCMWpMenpBSXA0dDZHTEJV0gHOAUFVX3lxTE9pY0g5aER6Q01tS0pCTDN3cFA1V05XajAxQUVIY3VpS3UxNmIwb25qU1ZfMlBBSzVRU0hvNE1Jb3V4RDhDeGE2bWVJNld1Tk9BcExxUWIyN0RZZm5YYjNjZjVUbzExell2d1hITHd3VmxHeEhCTnZKUWdCUTFTYkFLUE00enlHY3lKU1RPemc0TGJaM0huQjg5aXpUdlNFbUpJSWxvdW4xWHgwZTNvMm1aN1NBdEE4NW55YWkxdUE2UWNOTnlUdXhZdU9LVlp3?oc=5",
+        "source": "Gulf News",
+        "pubDate": "Thu, 10 Dec 2026 03:47:44 GMT",
+        "ts": 1796874464000
+      },
+      {
+        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+        "ts": 1783666800000
+      },
+      {
+        "title": "Cyclone Kaani gains strength near Sri Lanka ahead of Maldives landfall - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmszX1hTN3NCUjhGRy12RHVlZXlYV0s2ckhmS3h4aUx6bG9zVkxCY1FZQmpRbG15cWkwOF9idndCYUhvZlAwTXktN0F5LXFRMGVRTG02UEtabDhCVnducWk1NDNXZm03YTZGd1BwLVVDcWZ0UjBxMEF6U0ZOdEIwdG90SjFPWmZ6N0FkU2J3dzhSN1V4LUJqQ1k3UVFiU0plTzdLbE1EMnRFZUXSAbIBQVVfeXFMTUwwc2VVUTBBVnE2V1lFNjFOYkJ3YjNGN2JfM3RVTy1ITjFlMkxyb2FQUVFQZXZRTjgycWo2OTJBaFVtWmJrWFJEVFljX3JieEtqNVZna0pQSDIwai1CWjJaMjlibE1WZ2lPMW5tQUZ6c0EtaFE3NkVBQ3d0T0ZuZExOOTR6WXI1MG5EblBuUGJyeFZVaXJtRDF2d1FaRFotSEk4WFg4VXNQVDBHa1BXVmgtUQ?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Wed, 09 Dec 2026 04:50:28 GMT",
+        "ts": 1796791828000
       },
       {
         "title": "Global experts gather in Sri Lanka for historic first World Congress on Snakes - Mongabay",
@@ -563,18 +570,11 @@
         "ts": 1790751600000
       },
       {
-        "title": "Iran war lands 'triple blow' to flood-ravaged Sri Lankans - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5X0F1X1hpaUdiRDU4MGVKbDdvVjJYdUItMmpUYWRScUhTSkJPeEl1MDdqMm5UNEV0Y0NfVzFpMFp0YjlDd2FRRkVlR21uMERiT3MxcGJQSGpCdw?oc=5",
+        "title": "Shiranthi Rajapaksa: Sri Lanka's former first lady arrested for alleged fraud - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSWgtWWtfYjMtRVFYWGFVSHZHWjhqZ2FyRjRjWlZLMG5Kc2FHWDVJTGRQbnYyZGhMYXRPbzItVzNDY184UFJ1eF9ZRXhaNndnLTMxV1lUNTNpS0E?oc=5",
         "source": "BBC",
-        "pubDate": "Sat, 11 Apr 2026 07:00:00 GMT",
-        "ts": 1775890800000
-      },
-      {
-        "title": "Maldives braces for first cyclonic storm in 148 years, suspends water sports - Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHNEaXBDbkZJVmZrUWNRclBsWVdRYXdLU0dpSDgzcS11dXJ0eHBqejhLbi1tSHBwSkRZZjBlV0FnZUsweTVWOGJPeHNqYWJLWk55c1RYd3pRbTE5bm5FVVhaM1RrWnNCbnhyUGsyNHpuMjNmaGRFQVhpRDI1WmppQXg2QTdjOTMtRWI2NE12WjVjbllFYXBsWHZTYTd3X0ZuSnVUN0lMT1I1MHpCMWpMenpBSXA0dDZHTEJV0gHOAUFVX3lxTE9pY0g5aER6Q01tS0pCTDN3cFA1V05XajAxQUVIY3VpS3UxNmIwb25qU1ZfMlBBSzVRU0hvNE1Jb3V4RDhDeGE2bWVJNld1Tk9BcExxUWIyN0RZZm5YYjNjZjVUbzExell2d1hITHd3VmxHeEhCTnZKUWdCUTFTYkFLUE00enlHY3lKU1RPemc0TGJaM0huQjg5aXpUdlNFbUpJSWxvdW4xWHgwZTNvMm1aN1NBdEE4NW55YWkxdUE2UWNOTnlUdXhZdU9LVlp3?oc=5",
-        "source": "Gulf News",
-        "pubDate": "Thu, 10 Dec 2026 03:47:44 GMT",
-        "ts": 1796874464000
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       }
     ],
     "si:2": [
@@ -744,13 +744,6 @@
         "ts": 1796890790000
       },
       {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
-      },
-      {
         "title": "Sri Lanka-China Business Council launches \"Silk Road Dialogues\" with call to turn China +1 into export growth - Magzter",
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDFmR3RmRlZJcFotSWJwU3I1Y2JhU3BXMzVocjV5NjhhWEU0Q3psSVp0TlVzdkRid1hBOTNMWnAzX0tHMHNoTm5xWnpUVVJ5Nm5RNkxkQlF6aEZDM3VPczA3bWtob3dKQmlYR2JKMDYwVzNYVlY1em96eFJpcDdLTUItREVtVUo2X2xWZl9QY0RWTFhxREZWcHlSZGtFUVd1WkxDejlOQWpoWG5qWEtCbUlKdFNRT1pQem9RV3BRdWdYeXo3N2M5cDJpZlJUX3ltdDhodGZRN0VsN0F6Uk1WN19nR2hUTFY1S3R4Tw?oc=5",
         "source": "Magzter",
@@ -784,6 +777,13 @@
         "source": "EconomyNext",
         "pubDate": "Thu, 10 Dec 2026 11:37:30 GMT",
         "ts": 1796902650000
+      },
+      {
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       },
       {
         "title": "Ethiopian-Born Investor Targets Manufacturing Acquisition in Sri Lanka - Birr Metrics",
