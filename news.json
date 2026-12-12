@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:35:16.643Z",
+  "updatedAt": "2026-12-12T03:29:34.487Z",
   "feeds": {
     "en:0": [
       {
@@ -66,11 +66,11 @@
         "ts": 1796834094000
       },
       {
-        "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11% - pv magazine Global",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx?oc=5",
-        "source": "pv magazine Global",
-        "pubDate": "Fri, 11 Dec 2026 13:46:44 GMT",
-        "ts": 1796996804000
+        "title": "Weather Alert – U.S. Embassy in Sri Lanka (December 07, 2026) - U.S. Embassy in Sri Lanka (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWFYOUkxS01YeUtkOFBpeF9KU3VIendaTFVNS2NiZmlGMmlWSUtNMGY3LUgyX3Uyalh0d0tIdjhwT1ZISmg0X0Q4NUgzcE5GeHFqZEw3eWtoLTRXeW1ZODJOeVZvQURxZEcxeVlHMGdkZ0dURkJ5YlVPaDZXd3piZEtPNHBMN281?oc=5",
+        "source": "U.S. Embassy in Sri Lanka (.gov)",
+        "pubDate": "Mon, 07 Dec 2026 12:15:21 GMT",
+        "ts": 1796645721000
       }
     ],
     "en:1": [
@@ -110,6 +110,13 @@
         "ts": 1797022561000
       },
       {
+        "title": "Lanka risks becoming ‘scam capital of world’: Harsha - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Nm9sM28zNEFNS1BrSXFlaTE5YWk4OC00Qjh2b3pldDhNaEZYMUIxMXZBMnpLWDhZdW13bEJTbXp6YmhQd0Y0SmVydzJwYUZuS3RpUmZhcmRqQ1ppVW13bTVVVlh6OGg4SkRXa2t0Tk1UQWxrdVZJ?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Sat, 12 Dec 2026 03:00:00 GMT",
+        "ts": 1797044400000
+      },
+      {
         "title": "Bill Gates, Sam Altman, world leaders' passport data exposed in major security breach across 6 countries: Report | World News - Hindustan Times",
         "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQR3E3RGp6UlgwbUFfcnV2akZrdzFhdHBiMVpXb1lnZWxWVk5TMGVsQlZ1dXJTR0tOSUZfUWh6cXh2NzNGWU9iUm9XWmVta3BzNW1mNW1KQmEzTDRjZW90elAxcnNENHpFb0JUMVFVZlB5N041cnYza0taTzFXSDgwNHNlM3hPbURxd0RObkdtR1J3d2RFQmp0X0E4Z1ZDdUdUQTM3WlBJRE1WcmY1Q2Q0dy1JZXdvMGdCOVNEaW1DZTNSRWhxMWItQy1SMUg4eUlITTBDeDI1VzVOd2l0cUtMNDNHMk9RTDVNd2FXYmVnSGxuUHUtVG1KalBaenFvN3Q4TEtBQm50RjRpQmdFRlhPNDRqdDBUVnhDQUFEUGRTTFRnaXpv0gGqAkFVX3lxTE9ldDl4Vml4TlNsWlk2LS1nMWRxZEdFMXFoZDRQcUY3YzhXTDJsSm5ycVJXMmZSTFE3RWJERnM5TGZyOERRQ0t2SWVIU1NsRk52bmNXWlVBQUpNR0l0aTNSNll0b1U5SWpPR09FT2ktLVZ6NVZ4elVSWVJEVDljYllUU1l5MDdkV3BYUHpBYVU3S2FOSks0UUh3a0toWXJ0RDR5VGJLTkJxUFZXcDI5ZWpFRDV0OURKUkptZlJuVERjc1lOVzFFN1E3YXZ0b09jTF9EQm9YVVVzRWFwOVA0TDdLZ1VKUXVFVVVGOHJyOXFwekMyTTVCYVRKZXYtZlU2aHN1N1NnX2RRaTcxSUhGb3p3LWYzY2huQXE0VjYwUmdtRTFUUHROTnRSdmc?oc=5",
         "source": "Hindustan Times",
@@ -136,13 +143,6 @@
         "source": "Mongabay",
         "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
         "ts": 1790751600000
-      },
-      {
-        "title": "Global passport data exposure in 6 countries: Sri Lanka launches investigation - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbi1BLWlzNFl2NmtjSktrTGpwYi1sYkZ4bUtnX21PWG9zSTlEc1RwcmVnaUk3UEZyQkl3LTlqaE8xMzFnSjNKSXgxdGFqVFFvZDFUcUdrd1BuNDJiS0JzWjV1THZrWTB0aTZ5LWlHaXo5cW9ONm9rc3VIRDZXRzFBX1EyQjFQTFlVZDVlck1qbVZSTzBHdXBKZzE4VmdGQ2VJNnJ1U1FNUFFUMWsxVmw3REV3Yw?oc=5",
-        "source": "Newswire",
-        "pubDate": "Fri, 11 Dec 2026 12:44:05 GMT",
-        "ts": 1796993045000
       }
     ],
     "en:2": [
@@ -305,18 +305,18 @@
         "ts": 1796773774000
       },
       {
-        "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home - Islands Business",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ?oc=5",
-        "source": "Islands Business",
-        "pubDate": "Fri, 11 Dec 2026 04:43:30 GMT",
-        "ts": 1796964210000
-      },
-      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
+      },
+      {
+        "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home - Islands Business",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ?oc=5",
+        "source": "Islands Business",
+        "pubDate": "Fri, 11 Dec 2026 04:43:30 GMT",
+        "ts": 1796964210000
       },
       {
         "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
@@ -340,18 +340,11 @@
         "ts": 1796819766000
       },
       {
-        "title": "Embassy Promotes Sri Lanka Expo 2027 in Kathmandu - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFYwWm5BQ1NkTy1Rak9zMmZWU3doOU5zdlhQZk1nN0xKVkVQeVJJcmNQekpWWkNWVVczYzB1T01saGItYkhFOFZ5eTNIYTAzcWNMQml3M2RTRzh6WERCeTJUbExnVnl5NUNJWU9laERIdDlwdEZzYkNXMTdSYjM5RkRzcUtDS0kxdzlZSzFfcw?oc=5",
+        "title": "Sri Lanka Promotes Expo 2027 to Syrian Business Leaders in Damascus - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1p5cm5ES2xxSHZQbmZLekpTaklNUmg3VzJmQ3FCaHF5bDhqMVFjR0lZN2pOVGxVc09rY19pLWZKOW9lX0Q0RThfWmFGTFFTcVdTSGdoWGdJT25FUGhqeTdPVi1mWklvcW0wQzhyWnJrQ0ZRUUFEaHpJM1lOWHZHUnZVT2FtSGZpOXBTeEs3MnFjeWE0YjQ0OUZWTHN3am10UHVTNTUtM1M?oc=5",
         "source": "Colombo Gazette",
-        "pubDate": "Fri, 11 Dec 2026 10:51:59 GMT",
-        "ts": 1796986319000
-      },
-      {
-        "title": "Trusted ports are the new frontier of maritime geopolitics. Sri Lanka must bet on India - ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXhGLWFSVS1uNkxxcjJCN1lVallwZ2tLeXE5U3VwQWdLNlItbDVDamNXTUhpcVhweE8xN194Q29ieTI5aGc3UjQ0Y2diUnBaMjljT2RPSjRSa1h3ajdtSDZkUzBQUzg0TEhQek5VcTJlN01Xalo0WEcwR1VBamptVVl5S1p5TUk4aHFjeWdYY0LSAZYBQVVfeXFMTWt4THU3alJiUFZEc291dERRUFRycjVXc255bTlDWmlySXBldlVwdkNsM3VIa1NOc291MS1EQVVRb2Z5WlBLUXBscDVyaENHTTNrUUpyUFpIQ1hvLWxPZ1B2UlJ6ekpoMVhGUUVrb2dKQXhsZFVUQVNlZUduZjRsQldEWU1VNDJXVnh3N1cxeGRDNzFzN1ln?oc=5",
-        "source": "ThePrint",
-        "pubDate": "Fri, 11 Dec 2026 05:41:57 GMT",
-        "ts": 1796967717000
+        "pubDate": "Wed, 09 Dec 2026 06:13:08 GMT",
+        "ts": 1796796788000
       },
       {
         "title": "AI Copyright Sri Lanka 2026: Business Guide - Global Advisory Experts",
@@ -359,6 +352,13 @@
         "source": "Global Advisory Experts",
         "pubDate": "Wed, 25 Nov 2026 00:29:20 GMT",
         "ts": 1795566560000
+      },
+      {
+        "title": "New bar ranking comes to Sri Lanka - The Spirits Business",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTVGUGZvUkVxb24tQUl0dEdqV0lTR0NIdmJLUDNfRERQdGpUX29WX0lpZnNBTXBPVWNnbXZGWkhORUN0Zm1MdDRsd25WUS13N09DQXVHLVVlZjhBV2NxTEVRU3F1R2FtRGFDcFRnRi1lUnJuanFxc2YwdkhOaUFGLVZnTjA?oc=5",
+        "source": "The Spirits Business",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
       }
     ],
     "en:5": [
@@ -368,13 +368,6 @@
         "source": "Substream Magazine",
         "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
         "ts": 1782975600000
-      },
-      {
-        "title": "Dialog Play Elevates Sinhala Movie Entertainment with Exclusive Roopa Hala Partnership - Daily Mirror - Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1BVT2pYQ0NiYVVaOGc4UFkwWHNBVEJ0bkRtYWlJaVNPMlFjY2M1VHlUQ2xsVlJoeENrdzhJSGk5TldUQlFta1RWY3AyZFBDVktsaWN2Rm50czUxYzFkSGhZTkhlenVVQVg0UlY2QWJfRGRUZFhvXzljNlRMRTRQLUFSQ1hObE42LW1kSXlmUWNrOUNkUnFHemdjNVJGN0lKbG9GNnNrcWVtNEtrUVIyMkRRdUR0RXlPNEtUMFdfbnlBekhjLUx5VVJPRTZ4VUxJR2VhNlNB?oc=5",
-        "source": "Daily Mirror - Sri Lanka",
-        "pubDate": "Tue, 08 Dec 2026 07:24:53 GMT",
-        "ts": 1796714693000
       },
       {
         "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
@@ -424,6 +417,13 @@
         "source": "Focus Gaming News",
         "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
         "ts": 1792134000000
+      },
+      {
+        "title": "SriLankan reclaims APEX Best Entertainment in Central and Southern Asia title - Daily Mirror - Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQkl4SlRfbURNQXJabmczSE10dWRYel91RW1SbE9PQm4ydmhmU0Nfci1lRndacUlnX0tVQXBFUnFyVzRXSGFiVi1tVTRPWnJuUGthdTlvWV9vVDZCMjZ4OVQ4VGtoVG0tbnM4Z3hGT2E2V2ptbVM2UGkwdHpDTTFfTzJWdnRDcGdEcm82TlQ4eEZ5SGNkajJnOTRRYzUxWU82d1RabEEzWmVhVXIzWFJZaWtTcjJNb0x1cHp1R1Nvb3RCTzU0cXEzRGZ3?oc=5",
+        "source": "Daily Mirror - Sri Lanka",
+        "pubDate": "Wed, 25 Nov 2026 08:06:52 GMT",
+        "ts": 1795594012000
       },
       {
         "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst.",
@@ -498,11 +498,11 @@
         "ts": 1796834094000
       },
       {
-        "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11% - pv magazine Global",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx?oc=5",
-        "source": "pv magazine Global",
-        "pubDate": "Fri, 11 Dec 2026 13:46:44 GMT",
-        "ts": 1796996804000
+        "title": "Weather Alert – U.S. Embassy in Sri Lanka (December 07, 2026) - U.S. Embassy in Sri Lanka (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWFYOUkxS01YeUtkOFBpeF9KU3VIendaTFVNS2NiZmlGMmlWSUtNMGY3LUgyX3Uyalh0d0tIdjhwT1ZISmg0X0Q4NUgzcE5GeHFqZEw3eWtoLTRXeW1ZODJOeVZvQURxZEcxeVlHMGdkZ0dURkJ5YlVPaDZXd3piZEtPNHBMN281?oc=5",
+        "source": "U.S. Embassy in Sri Lanka (.gov)",
+        "pubDate": "Mon, 07 Dec 2026 12:15:21 GMT",
+        "ts": 1796645721000
       }
     ],
     "si:1": [
@@ -542,6 +542,13 @@
         "ts": 1797022561000
       },
       {
+        "title": "Lanka risks becoming ‘scam capital of world’: Harsha - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Nm9sM28zNEFNS1BrSXFlaTE5YWk4OC00Qjh2b3pldDhNaEZYMUIxMXZBMnpLWDhZdW13bEJTbXp6YmhQd0Y0SmVydzJwYUZuS3RpUmZhcmRqQ1ppVW13bTVVVlh6OGg4SkRXa2t0Tk1UQWxrdVZJ?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Sat, 12 Dec 2026 03:00:00 GMT",
+        "ts": 1797044400000
+      },
+      {
         "title": "Bill Gates, Sam Altman, world leaders' passport data exposed in major security breach across 6 countries: Report | World News - Hindustan Times",
         "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQR3E3RGp6UlgwbUFfcnV2akZrdzFhdHBiMVpXb1lnZWxWVk5TMGVsQlZ1dXJTR0tOSUZfUWh6cXh2NzNGWU9iUm9XWmVta3BzNW1mNW1KQmEzTDRjZW90elAxcnNENHpFb0JUMVFVZlB5N041cnYza0taTzFXSDgwNHNlM3hPbURxd0RObkdtR1J3d2RFQmp0X0E4Z1ZDdUdUQTM3WlBJRE1WcmY1Q2Q0dy1JZXdvMGdCOVNEaW1DZTNSRWhxMWItQy1SMUg4eUlITTBDeDI1VzVOd2l0cUtMNDNHMk9RTDVNd2FXYmVnSGxuUHUtVG1KalBaenFvN3Q4TEtBQm50RjRpQmdFRlhPNDRqdDBUVnhDQUFEUGRTTFRnaXpv0gGqAkFVX3lxTE9ldDl4Vml4TlNsWlk2LS1nMWRxZEdFMXFoZDRQcUY3YzhXTDJsSm5ycVJXMmZSTFE3RWJERnM5TGZyOERRQ0t2SWVIU1NsRk52bmNXWlVBQUpNR0l0aTNSNll0b1U5SWpPR09FT2ktLVZ6NVZ4elVSWVJEVDljYllUU1l5MDdkV3BYUHpBYVU3S2FOSks0UUh3a0toWXJ0RDR5VGJLTkJxUFZXcDI5ZWpFRDV0OURKUkptZlJuVERjc1lOVzFFN1E3YXZ0b09jTF9EQm9YVVVzRWFwOVA0TDdLZ1VKUXVFVVVGOHJyOXFwekMyTTVCYVRKZXYtZlU2aHN1N1NnX2RRaTcxSUhGb3p3LWYzY2huQXE0VjYwUmdtRTFUUHROTnRSdmc?oc=5",
         "source": "Hindustan Times",
@@ -568,13 +575,6 @@
         "source": "Mongabay",
         "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
         "ts": 1790751600000
-      },
-      {
-        "title": "Global passport data exposure in 6 countries: Sri Lanka launches investigation - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbi1BLWlzNFl2NmtjSktrTGpwYi1sYkZ4bUtnX21PWG9zSTlEc1RwcmVnaUk3UEZyQkl3LTlqaE8xMzFnSjNKSXgxdGFqVFFvZDFUcUdrd1BuNDJiS0JzWjV1THZrWTB0aTZ5LWlHaXo5cW9ONm9rc3VIRDZXRzFBX1EyQjFQTFlVZDVlck1qbVZSTzBHdXBKZzE4VmdGQ2VJNnJ1U1FNUFFUMWsxVmw3REV3Yw?oc=5",
-        "source": "Newswire",
-        "pubDate": "Fri, 11 Dec 2026 12:44:05 GMT",
-        "ts": 1796993045000
       }
     ],
     "si:2": [
@@ -737,18 +737,18 @@
         "ts": 1796773774000
       },
       {
-        "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home - Islands Business",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ?oc=5",
-        "source": "Islands Business",
-        "pubDate": "Fri, 11 Dec 2026 04:43:30 GMT",
-        "ts": 1796964210000
-      },
-      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
+      },
+      {
+        "title": "Sri Lanka seeks New Zealand transit waiver to bring woman stranded in Rarotonga home - Islands Business",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NoOThVc3RFX0NXT3FoU2ZaMWhreXFSUlNZa3A0MURSYTlqNklMM0hQdjliRUtfcVIzTGc4ZWxCcWZOX3FEcnNNdHgza1VnQ09kRnJsbmpGSDlMcEdwMUNYOUhkU3hadlE1bUJmd3p3YXFLNlhpbnRSOWtBOG0taGFzOFRVTFZnRTVOX0VzemlTWlNEYWJXZllObkJ2TnkwWUpZUGdqVWtvQklpOS1sUDA3ZDExbW9xck5iZWNSd0NfQQ?oc=5",
+        "source": "Islands Business",
+        "pubDate": "Fri, 11 Dec 2026 04:43:30 GMT",
+        "ts": 1796964210000
       },
       {
         "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
@@ -772,18 +772,11 @@
         "ts": 1796819766000
       },
       {
-        "title": "Embassy Promotes Sri Lanka Expo 2027 in Kathmandu - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFYwWm5BQ1NkTy1Rak9zMmZWU3doOU5zdlhQZk1nN0xKVkVQeVJJcmNQekpWWkNWVVczYzB1T01saGItYkhFOFZ5eTNIYTAzcWNMQml3M2RTRzh6WERCeTJUbExnVnl5NUNJWU9laERIdDlwdEZzYkNXMTdSYjM5RkRzcUtDS0kxdzlZSzFfcw?oc=5",
+        "title": "Sri Lanka Promotes Expo 2027 to Syrian Business Leaders in Damascus - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1p5cm5ES2xxSHZQbmZLekpTaklNUmg3VzJmQ3FCaHF5bDhqMVFjR0lZN2pOVGxVc09rY19pLWZKOW9lX0Q0RThfWmFGTFFTcVdTSGdoWGdJT25FUGhqeTdPVi1mWklvcW0wQzhyWnJrQ0ZRUUFEaHpJM1lOWHZHUnZVT2FtSGZpOXBTeEs3MnFjeWE0YjQ0OUZWTHN3am10UHVTNTUtM1M?oc=5",
         "source": "Colombo Gazette",
-        "pubDate": "Fri, 11 Dec 2026 10:51:59 GMT",
-        "ts": 1796986319000
-      },
-      {
-        "title": "Trusted ports are the new frontier of maritime geopolitics. Sri Lanka must bet on India - ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXhGLWFSVS1uNkxxcjJCN1lVallwZ2tLeXE5U3VwQWdLNlItbDVDamNXTUhpcVhweE8xN194Q29ieTI5aGc3UjQ0Y2diUnBaMjljT2RPSjRSa1h3ajdtSDZkUzBQUzg0TEhQek5VcTJlN01Xalo0WEcwR1VBamptVVl5S1p5TUk4aHFjeWdYY0LSAZYBQVVfeXFMTWt4THU3alJiUFZEc291dERRUFRycjVXc255bTlDWmlySXBldlVwdkNsM3VIa1NOc291MS1EQVVRb2Z5WlBLUXBscDVyaENHTTNrUUpyUFpIQ1hvLWxPZ1B2UlJ6ekpoMVhGUUVrb2dKQXhsZFVUQVNlZUduZjRsQldEWU1VNDJXVnh3N1cxeGRDNzFzN1ln?oc=5",
-        "source": "ThePrint",
-        "pubDate": "Fri, 11 Dec 2026 05:41:57 GMT",
-        "ts": 1796967717000
+        "pubDate": "Wed, 09 Dec 2026 06:13:08 GMT",
+        "ts": 1796796788000
       },
       {
         "title": "AI Copyright Sri Lanka 2026: Business Guide - Global Advisory Experts",
@@ -791,6 +784,13 @@
         "source": "Global Advisory Experts",
         "pubDate": "Wed, 25 Nov 2026 00:29:20 GMT",
         "ts": 1795566560000
+      },
+      {
+        "title": "New bar ranking comes to Sri Lanka - The Spirits Business",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTVGUGZvUkVxb24tQUl0dEdqV0lTR0NIdmJLUDNfRERQdGpUX29WX0lpZnNBTXBPVWNnbXZGWkhORUN0Zm1MdDRsd25WUS13N09DQXVHLVVlZjhBV2NxTEVRU3F1R2FtRGFDcFRnRi1lUnJuanFxc2YwdkhOaUFGLVZnTjA?oc=5",
+        "source": "The Spirits Business",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
       }
     ],
     "si:5": [
@@ -800,13 +800,6 @@
         "source": "Substream Magazine",
         "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
         "ts": 1782975600000
-      },
-      {
-        "title": "Dialog Play Elevates Sinhala Movie Entertainment with Exclusive Roopa Hala Partnership - Daily Mirror - Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1BVT2pYQ0NiYVVaOGc4UFkwWHNBVEJ0bkRtYWlJaVNPMlFjY2M1VHlUQ2xsVlJoeENrdzhJSGk5TldUQlFta1RWY3AyZFBDVktsaWN2Rm50czUxYzFkSGhZTkhlenVVQVg0UlY2QWJfRGRUZFhvXzljNlRMRTRQLUFSQ1hObE42LW1kSXlmUWNrOUNkUnFHemdjNVJGN0lKbG9GNnNrcWVtNEtrUVIyMkRRdUR0RXlPNEtUMFdfbnlBekhjLUx5VVJPRTZ4VUxJR2VhNlNB?oc=5",
-        "source": "Daily Mirror - Sri Lanka",
-        "pubDate": "Tue, 08 Dec 2026 07:24:53 GMT",
-        "ts": 1796714693000
       },
       {
         "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
@@ -856,6 +849,13 @@
         "source": "Focus Gaming News",
         "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
         "ts": 1792134000000
+      },
+      {
+        "title": "SriLankan reclaims APEX Best Entertainment in Central and Southern Asia title - Daily Mirror - Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQkl4SlRfbURNQXJabmczSE10dWRYel91RW1SbE9PQm4ydmhmU0Nfci1lRndacUlnX0tVQXBFUnFyVzRXSGFiVi1tVTRPWnJuUGthdTlvWV9vVDZCMjZ4OVQ4VGtoVG0tbnM4Z3hGT2E2V2ptbVM2UGkwdHpDTTFfTzJWdnRDcGdEcm82TlQ4eEZ5SGNkajJnOTRRYzUxWU82d1RabEEzWmVhVXIzWFJZaWtTcjJNb0x1cHp1R1Nvb3RCTzU0cXEzRGZ3?oc=5",
+        "source": "Daily Mirror - Sri Lanka",
+        "pubDate": "Wed, 25 Nov 2026 08:06:52 GMT",
+        "ts": 1795594012000
       },
       {
         "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst.",
