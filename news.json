@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-12T21:04:36.839Z",
+  "updatedAt": "2026-12-12T22:18:15.726Z",
   "feeds": {
     "en:0": [
-      {
-        "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
-        "source": "Reuters",
-        "pubDate": "Wed, 09 Dec 2026 18:29:41 GMT",
-        "ts": 1796840981000
-      },
       {
         "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
@@ -31,11 +24,25 @@
         "ts": 1797086061000
       },
       {
+        "title": "'PM Modi, Amit Shah will flee': Rahul warns of Nepal-Sri Lanka-style uprising in UP - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWJFSzZoWnFjNFItXzhhQzFLWEU2T3MtVlBaVFhMTUxKem5UYXlLckZZU2huNG10RGhHVGRVaUhidXhmV2NYNjAybzJidy1mSERUdEFJUHdYcFJ6N3RWT0RwUldjYnRxVG5aZUtNbkhBQkxSWU9WZTN6MVRyM2tXWU5VNDlsVUJDd1JYWVhjNTgtRUdGT05MT25KWEZyUTI1bnl5VE5CelZPaXNrZzRqOGppNW9pN1I3X2ktdGtrY0dMV1RlNU43Zk5FWHZtQnl4Rzdvd2FWTm1XYm12amlzd9IB5gFBVV95cUxQdmZCSjBRb1BFMXVoTVVXakpvLTJxMUYxU3BIcGlGSWZKLWpSTFB0dU1Vcl95YW50UWFLbGRoZTNDbktzcHFOc0syZTJLQjVSU2FwZFBjLW82RzJ0dHg5dkdVV0dUdU1uX0daNjhkNWYwRFlhQW5lQ185TklIYndkaG1oT25ZTEdVNjNuU1FYcHJPd01qcU1UOVY1c2o4LTNKakk1M0dNZXFhbUs5SVowbGtwMzdLX0pQRGx6clc5bElQUGZILUpGTENtVjRWU0NpMWs3MXpZdjRxUjFOcGl2ZFJoc3dldw?oc=5",
+        "source": "The Times of India",
+        "pubDate": "Fri, 11 Dec 2026 10:55:00 GMT",
+        "ts": 1796986500000
+      },
+      {
         "title": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas - Mongabay",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEFFMFhMbXQ3TjJzYXFfU3NObkw3YkdFX1lqb0labXgyejJLeEU4UmtsRmRQc3VJM2dsampTWUwxbkwtZmRvNl9naEN6cy1GcGxHSVEtRnZPcUcwTG9KTnRGS010ZkpnakRhcHB2MlpldHU5MDZqQ3FwZzBDeWpKUWxjOG9CSFZjRUgyajlCeWxOdnpidXBycEdzM3c4UEpOc2NSQi1hNG1zSUktYTFDSldHWWpQZHIxWFRJckttQ1HSAcYBQVVfeXFMT3o1RC1nc0dCUUo0RWxzUkVhUjhiUTNrTGpsX3NGX1pjUjJoODV2ckk5eFZubUlpUjRDZmVjNFUwZHRtT2hoS3lCVFJpdHF3ZE5RQjJZYmd2TVI0ako0Zl9iS25ubFRPbHFPUUhqMUdpWmtfUFl6QjlXanpHcHpyRTdWZEJEaHhPYVNNSFdLalZHX0s3OFdST2Frd01DS3c4dnVYYWRzWFYxTnp5ei1UMWJUMDNUN0hUSU50aE1wVkIxZ0EwblB3?oc=5",
         "source": "Mongabay",
         "pubDate": "Wed, 09 Dec 2026 16:34:54 GMT",
         "ts": 1796834094000
+      },
+      {
+        "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+        "source": "Reuters",
+        "pubDate": "Wed, 09 Dec 2026 18:29:41 GMT",
+        "ts": 1796840981000
       },
       {
         "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
@@ -64,13 +71,6 @@
         "source": "Mongabay",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "ts": 1794816000000
-      },
-      {
-        "title": "Sri Lanka increases digital government spending as cloud and AI projects advance - Biometric Update",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1yTmpKUmdxR1hJQkh4QkJZb1VZcDVrZnNGd1M3a2xPdS1pX0dZT216Rzc4d0pKeTVGUHB1dHdrNHh3c2dWb3Iwa1J6TzQ5UGRvRWlrbHlUMldPNVhSY2NOaDZsZWY2LUVZU1R0V2ZMSnU2OXVMX0g2R0gwLUlJMkZhSFNLYTZfSENPZnhFMnZJRklqYlZoY1pPMzdFQ21kWGZVUFR3YW04YzhRNE9RakRrclk1MHVJRnlz?oc=5",
-        "source": "Biometric Update",
-        "pubDate": "Sat, 12 Dec 2026 20:00:00 GMT",
-        "ts": 1797105600000
       }
     ],
     "en:1": [
@@ -80,6 +80,13 @@
         "source": "BBC",
         "pubDate": "Fri, 11 Dec 2026 17:03:26 GMT",
         "ts": 1797008606000
+      },
+      {
+        "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1dUQ3dhaHE2bU4yNWppd3FjaXlwM1VMNUQtem02dzBsek95VkFIY2VRWkNYTkk3ZVdUdFltd2lha0xXa0VQVjlBaGFtLVB1bXJVZElKaVMwcGEzRmdDMExpTktwMGx2ZzFIVno0SzBZeUVlTFJVakNnZjFzeHA3R2hvXzEzTk5DbWFIYnlnNnR5M2YxLVhzWERKS3FJM2xMSEVIM0YwQ3RVUQ?oc=5",
+        "source": "The New York Times",
+        "pubDate": "Sat, 12 Dec 2026 09:02:00 GMT",
+        "ts": 1797066120000
       },
       {
         "title": "Cyclone Kaani Affects 23,000 Sri Lankans, With Over 2,400 Evacuated - U.S. News &amp; World Report",
@@ -103,18 +110,18 @@
         "ts": 1783666800000
       },
       {
-        "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
-        "ts": 1796872422000
-      },
-      {
         "title": "Harry and Meghan among millions whose passport data apparently hacked - CBS News",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5",
         "source": "CBS News",
         "pubDate": "Fri, 11 Dec 2026 12:42:00 GMT",
         "ts": 1796992920000
+      },
+      {
+        "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
+        "ts": 1796872422000
       },
       {
         "title": "India v Sri Lanka: Shreyas out, Ishan in as World Cup audition begins | Cricket - Hindustan Times",
@@ -136,13 +143,6 @@
         "source": "Mongabay",
         "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
         "ts": 1790751600000
-      },
-      {
-        "title": "Patience Is Key For Sri Lanka To Beat India At Home, Says Captain Kusal Mendis - Rediff.com",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObzloM3NXX20xNHVPTzBOQ01RU05vR2xIb0Y3VmlONDZJQUFTY3dxWUdyYkFaZlNqajRtWEtKMXRsLWxUWHRTWTJ4aWplWlF3NUJKZTZ1Sk1DRU5fc0JGTGY1WW83c2E0Rng5cG9BaTY2QjhGRVE5NlV4UkJmWXFubGlzZ3JfWmJ4LUpWM2RjNDUzWjR4dV9sS0JZbUJaZFdOTmlfUHB4OFhzb08xX0hLbDRTdlNXaG0tQ1o3TXVTbXRwNDdMajRUaWN1WGdLcWJYZVJqY2Noa0FSeUpzLXhfS25R0gHkAUFVX3lxTE90MFJJclhnUUZrbnJmc2ZvbW1MVXlTRnJlcnQ3aXd2dFZhOFg0eTl0WWR6SjNOeTBlb3ZNRXRXN1VybkFUSnNkbkdYT2N3NkRTenJXM3Azc05tR2V1bV9DQTB1SElKUVdmWTQ1OFFQQnNYZ1RTcVNPNzY0X0I4Z1ZfYk96RWFaQjhnM2xtSTZVd2VMSW41eWYyZHdFUl80dWxjMlhuazhkUnkzRTNkMGVVTkhxT3VQUW9VUWxSdjJoTHI1WXp4c3lqZ2tPbFNQOUhUZzNDRVpoOG5na3BabU82WHZIaw?oc=5",
-        "source": "Rediff.com",
-        "pubDate": "Sat, 12 Dec 2026 12:18:39 GMT",
-        "ts": 1797077919000
       }
     ],
     "en:2": [
@@ -161,6 +161,13 @@
         "ts": 1796714460000
       },
       {
+        "title": "Can Rohit Sharma Create History? 5 Major Milestones In Sight Against Sri Lanka - NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2RnbEc1WWF6Q3ZQX242N2FaQVNKdkRZN045bl9YWk05Q3pmRzBEOFdwWGNLWHBYM0h0NGpqdkRKSlI3WjlDQWc2VHpFcWlMVDJBNlQ4X1lmQnVQT0lENUkyWkxCV080NlNaMXJFVWQzcnRxNjl2bTFSbXBBSEJwbWlvVWFDMXE4SklwaWF5V2xCd2YxdGxMd0pzb2owR2dTYnlCT01FTUZLakdaalNBSU5yTlpIOVo1VjBRdw?oc=5",
+        "source": "NDTV Profit",
+        "pubDate": "Sat, 12 Dec 2026 14:28:44 GMT",
+        "ts": 1797085724000
+      },
+      {
         "title": "Scots beaten by Sri Lanka in second group fixture - Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc3k5LWdpQWlBM2lxUWJwYWRZSDVpbmtjamtWLTl3QWdwUDdyV3hBalNzRDlYVkhlOVAxZGhydk9RcHY5VzFJTEZjMmNIVVdENTZpLUhHNFlnSHJjVHppaXpYLTROcmE1cFhkNXFwQUF6TFZxZHdqQVlZRXhYWFFYZGo0UnQ?oc=5",
         "source": "Yahoo Sports",
@@ -175,18 +182,18 @@
         "ts": 1796963555000
       },
       {
-        "title": "Bangladesh suffer defeat to Sri Lanka in Women's U19 Asia Cup - Bangladesh Sangbad Sangstha (BSS)",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcVdhZklnbXhmbVNjbmVHa1o3MkczNFZwdGd5UHdRdWlJenZLYVNsdUlUQ0dhSEtsMUpTbUw2MWdTMGUzRFJqb244aHBFdw?oc=5",
-        "source": "Bangladesh Sangbad Sangstha (BSS)",
-        "pubDate": "Sat, 12 Dec 2026 15:05:44 GMT",
-        "ts": 1797087944000
-      },
-      {
         "title": "Sri Lankan sprinter's Asian Games exclusion sparks online misinformation - AFP Fact Check",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03d2dCM3FuaTNXa2U4OVFpcXFUYXpIdW1SeVk1V3k2dkFoZzE1MHdDdlJEbjQ1X005UmloMEUzenVmM1JzM2J6dDBwTlU3T3Y2aWUyUVc2aVQ?oc=5",
         "source": "AFP Fact Check",
         "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
         "ts": 1790319600000
+      },
+      {
+        "title": "Bangladesh suffer defeat to Sri Lanka in Women's U19 Asia Cup - Bangladesh Sangbad Sangstha (BSS)",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcVdhZklnbXhmbVNjbmVHa1o3MkczNFZwdGd5UHdRdWlJenZLYVNsdUlUQ0dhSEtsMUpTbUw2MWdTMGUzRFJqb244aHBFdw?oc=5",
+        "source": "Bangladesh Sangbad Sangstha (BSS)",
+        "pubDate": "Sat, 12 Dec 2026 15:05:44 GMT",
+        "ts": 1797087944000
       },
       {
         "title": "Sri Lanka Sports Ministry launches financial support for 146 elite athletes - OCA Asia",
@@ -208,13 +215,6 @@
         "source": "Yahoo Sports",
         "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
         "ts": 1787641200000
-      },
-      {
-        "title": "India squad for Sri Lanka ODIs and T20Is to be discussed by BCCI selectors on December 4 - 懂球帝",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lelVoMkJIYktWUUlWTVlRVndSR3J4WDlKTnV6T0pqZEsybVRqbU4wLWozSDhhc2F3dElXNFl3R2tsMExULUd0WUkzdXlCRHc?oc=5",
-        "source": "懂球帝",
-        "pubDate": "Fri, 04 Dec 2026 11:05:00 GMT",
-        "ts": 1796382300000
       }
     ],
     "en:3": [
@@ -268,18 +268,18 @@
         "ts": 1793165345000
       },
       {
-        "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk1jN3pPMXhudEN0QXB4OUlIbGRNS0g4RFpjNHdkU0xwNTJzeVBRWnZjY0YxYWV2OEhTMlNLbm9SclJDdURDMUNiMldCdmFSdUxMeU5UQW5IYUlJcC1ISzNXSl9XSWdGTFhORVdDakdqZjNHMVJIelNxa1lndmlDcC1QRExJeDltd3lzaUwzcWZxb2pKOVptMldUWllxS1FZYlJuODVYT1hGc0h6ZVIwdVFFbksxNlY4c2dacVNReTlkbmlUTFFsVQ?oc=5",
-        "source": "Newswire",
-        "pubDate": "Wed, 09 Dec 2026 07:26:06 GMT",
-        "ts": 1796801166000
-      },
-      {
         "title": "Infosys Signs Deal for Sri Lanka Unique Digital Identity Project - Utkarsh Classes",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkw0M1RsZkloR21sajN5RlRnbVRlN09VM3k1ZF94X0ZhVlJVNi1pWXZQcjJ4c1pnSnZydXNrZUhuZ0xGZUtRQkxBRHF6S0hGWWxxRzVwTXd3eWFKT1NKQ005c3hDQkNpWlJIZlJsMHViUkZCODB6c0ozdThiemZET3JENGl1OTY0M2tkVjRabjF4TkZIVnpEbmtQM19FVWI5bFM3WFFqV2U5bHF1SmQyS054ZTRCdnJPRlZPdEdRWGxtOUFzOExmalA5WFp3d2VmZHdn?oc=5",
         "source": "Utkarsh Classes",
         "pubDate": "Thu, 10 Dec 2026 10:34:51 GMT",
         "ts": 1796898891000
+      },
+      {
+        "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI - Newswire",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk1jN3pPMXhudEN0QXB4OUlIbGRNS0g4RFpjNHdkU0xwNTJzeVBRWnZjY0YxYWV2OEhTMlNLbm9SclJDdURDMUNiMldCdmFSdUxMeU5UQW5IYUlJcC1ISzNXSl9XSWdGTFhORVdDakdqZjNHMVJIelNxa1lndmlDcC1QRExJeDltd3lzaUwzcWZxb2pKOVptMldUWllxS1FZYlJuODVYT1hGc0h6ZVIwdVFFbksxNlY4c2dacVNReTlkbmlUTFFsVQ?oc=5",
+        "source": "Newswire",
+        "pubDate": "Wed, 09 Dec 2026 07:26:06 GMT",
+        "ts": 1796801166000
       },
       {
         "title": "Live demos, practical training boost biofouling action in Sri Lanka - International Maritime Organization",
@@ -354,11 +354,11 @@
         "ts": 1796819766000
       },
       {
-        "title": "AI Copyright Sri Lanka 2026: Business Guide - Global Advisory Experts",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2FROUpRZGRzT2EyakZTVklscGN2cTVjVzg2Qm54YVpMV1ROdzNtNnhwOWxLcTgwT1B3M3V0TUhFNHJMQm5iZ2c5ZjVmSWtiR2hWZHJ6T2p4LUd6RlU1Xy1BN24ydUlYVkRLTmsxUE9FV3Vua2ZpZ25yd2hPODBIVlZ3a1RoeGJ6T1RVdGFadUVOOVZaSzM3V2NEQQ?oc=5",
-        "source": "Global Advisory Experts",
-        "pubDate": "Wed, 25 Nov 2026 00:29:20 GMT",
-        "ts": 1795566560000
+        "title": "Sri Lanka invites Korean buyers, machinery suppliers to 2027 expo - The Korea Herald",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RYzV4dURTbEhBOVlwSWJiaEtNZmx5RzU0bzdwTF9xcTNZU1U1cHV1eE9EQ3BwenlZN3ZxVnFoMXBHeUJoN01NQkZUUGQxbHB6UnRoc1RVdw?oc=5",
+        "source": "The Korea Herald",
+        "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT",
+        "ts": 1794729600000
       }
     ],
     "en:5": [
@@ -435,13 +435,6 @@
     ],
     "si:0": [
       {
-        "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
-        "source": "Reuters",
-        "pubDate": "Wed, 09 Dec 2026 18:29:41 GMT",
-        "ts": 1796840981000
-      },
-      {
         "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
         "source": "BBC",
@@ -463,11 +456,25 @@
         "ts": 1797086061000
       },
       {
+        "title": "'PM Modi, Amit Shah will flee': Rahul warns of Nepal-Sri Lanka-style uprising in UP - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWJFSzZoWnFjNFItXzhhQzFLWEU2T3MtVlBaVFhMTUxKem5UYXlLckZZU2huNG10RGhHVGRVaUhidXhmV2NYNjAybzJidy1mSERUdEFJUHdYcFJ6N3RWT0RwUldjYnRxVG5aZUtNbkhBQkxSWU9WZTN6MVRyM2tXWU5VNDlsVUJDd1JYWVhjNTgtRUdGT05MT25KWEZyUTI1bnl5VE5CelZPaXNrZzRqOGppNW9pN1I3X2ktdGtrY0dMV1RlNU43Zk5FWHZtQnl4Rzdvd2FWTm1XYm12amlzd9IB5gFBVV95cUxQdmZCSjBRb1BFMXVoTVVXakpvLTJxMUYxU3BIcGlGSWZKLWpSTFB0dU1Vcl95YW50UWFLbGRoZTNDbktzcHFOc0syZTJLQjVSU2FwZFBjLW82RzJ0dHg5dkdVV0dUdU1uX0daNjhkNWYwRFlhQW5lQ185TklIYndkaG1oT25ZTEdVNjNuU1FYcHJPd01qcU1UOVY1c2o4LTNKakk1M0dNZXFhbUs5SVowbGtwMzdLX0pQRGx6clc5bElQUGZILUpGTENtVjRWU0NpMWs3MXpZdjRxUjFOcGl2ZFJoc3dldw?oc=5",
+        "source": "The Times of India",
+        "pubDate": "Fri, 11 Dec 2026 10:55:00 GMT",
+        "ts": 1796986500000
+      },
+      {
         "title": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas - Mongabay",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEFFMFhMbXQ3TjJzYXFfU3NObkw3YkdFX1lqb0labXgyejJLeEU4UmtsRmRQc3VJM2dsampTWUwxbkwtZmRvNl9naEN6cy1GcGxHSVEtRnZPcUcwTG9KTnRGS010ZkpnakRhcHB2MlpldHU5MDZqQ3FwZzBDeWpKUWxjOG9CSFZjRUgyajlCeWxOdnpidXBycEdzM3c4UEpOc2NSQi1hNG1zSUktYTFDSldHWWpQZHIxWFRJckttQ1HSAcYBQVVfeXFMT3o1RC1nc0dCUUo0RWxzUkVhUjhiUTNrTGpsX3NGX1pjUjJoODV2ckk5eFZubUlpUjRDZmVjNFUwZHRtT2hoS3lCVFJpdHF3ZE5RQjJZYmd2TVI0ako0Zl9iS25ubFRPbHFPUUhqMUdpWmtfUFl6QjlXanpHcHpyRTdWZEJEaHhPYVNNSFdLalZHX0s3OFdST2Frd01DS3c4dnVYYWRzWFYxTnp5ei1UMWJUMDNUN0hUSU50aE1wVkIxZ0EwblB3?oc=5",
         "source": "Mongabay",
         "pubDate": "Wed, 09 Dec 2026 16:34:54 GMT",
         "ts": 1796834094000
+      },
+      {
+        "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+        "source": "Reuters",
+        "pubDate": "Wed, 09 Dec 2026 18:29:41 GMT",
+        "ts": 1796840981000
       },
       {
         "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
@@ -496,13 +503,6 @@
         "source": "Mongabay",
         "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
         "ts": 1794816000000
-      },
-      {
-        "title": "Sri Lanka increases digital government spending as cloud and AI projects advance - Biometric Update",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1yTmpKUmdxR1hJQkh4QkJZb1VZcDVrZnNGd1M3a2xPdS1pX0dZT216Rzc4d0pKeTVGUHB1dHdrNHh3c2dWb3Iwa1J6TzQ5UGRvRWlrbHlUMldPNVhSY2NOaDZsZWY2LUVZU1R0V2ZMSnU2OXVMX0g2R0gwLUlJMkZhSFNLYTZfSENPZnhFMnZJRklqYlZoY1pPMzdFQ21kWGZVUFR3YW04YzhRNE9RakRrclk1MHVJRnlz?oc=5",
-        "source": "Biometric Update",
-        "pubDate": "Sat, 12 Dec 2026 20:00:00 GMT",
-        "ts": 1797105600000
       }
     ],
     "si:1": [
@@ -512,6 +512,13 @@
         "source": "BBC",
         "pubDate": "Fri, 11 Dec 2026 17:03:26 GMT",
         "ts": 1797008606000
+      },
+      {
+        "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1dUQ3dhaHE2bU4yNWppd3FjaXlwM1VMNUQtem02dzBsek95VkFIY2VRWkNYTkk3ZVdUdFltd2lha0xXa0VQVjlBaGFtLVB1bXJVZElKaVMwcGEzRmdDMExpTktwMGx2ZzFIVno0SzBZeUVlTFJVakNnZjFzeHA3R2hvXzEzTk5DbWFIYnlnNnR5M2YxLVhzWERKS3FJM2xMSEVIM0YwQ3RVUQ?oc=5",
+        "source": "The New York Times",
+        "pubDate": "Sat, 12 Dec 2026 09:02:00 GMT",
+        "ts": 1797066120000
       },
       {
         "title": "Cyclone Kaani Affects 23,000 Sri Lankans, With Over 2,400 Evacuated - U.S. News &amp; World Report",
@@ -535,18 +542,18 @@
         "ts": 1783666800000
       },
       {
-        "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
-        "ts": 1796872422000
-      },
-      {
         "title": "Harry and Meghan among millions whose passport data apparently hacked - CBS News",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5",
         "source": "CBS News",
         "pubDate": "Fri, 11 Dec 2026 12:42:00 GMT",
         "ts": 1796992920000
+      },
+      {
+        "title": "Sri Lanka evacuates over 2,400 as Cyclone Kaani intensifies; Maldives on ‘white alert’ - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMElrODIwYlppUGxoRGhXejJlUlJaaHVOMk9pQ2NUc3BkbE13dkQxdlRDMFQ1T1o0Y3VGN3NmdjloR1JwV25RWmNjOEpCV1JmcWZvSm9OcFN1WFNNYkZLMUFPcHJ3M2pXRF9sOXd1dHVQV0w0SDFpZnB4c0o4VkdkOXk4dHk2OGJ0THkwZ3RYc18tRHhoWl9WUFNkZjJERTRNelFhamFFWGZrT2s5WWfSAbQBQVVfeXFMUFNNQWtnMTA2SnozWmRzUVE2bFR1dm1kTjFER3lWamhaalQ3Z19JbHBEWWQ3M01jTTVLOG9mRW8wSXZIbEpyR2dERkdDU2lWTk9QUUxBVEVmVGNNVzB0WTVPcFRTZ3l2R2ZwQXZNTTJwcTFER1N6ZkpLcmQycGtYejFiYVJ0TmdXNEFIZWdaQkdpcGdVbmxwck05QWg3dzdESTk3QV9WRjd4b2o5Um9OS2dzMGdz?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Thu, 10 Dec 2026 03:13:42 GMT",
+        "ts": 1796872422000
       },
       {
         "title": "India v Sri Lanka: Shreyas out, Ishan in as World Cup audition begins | Cricket - Hindustan Times",
@@ -568,13 +575,6 @@
         "source": "Mongabay",
         "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
         "ts": 1790751600000
-      },
-      {
-        "title": "Patience Is Key For Sri Lanka To Beat India At Home, Says Captain Kusal Mendis - Rediff.com",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObzloM3NXX20xNHVPTzBOQ01RU05vR2xIb0Y3VmlONDZJQUFTY3dxWUdyYkFaZlNqajRtWEtKMXRsLWxUWHRTWTJ4aWplWlF3NUJKZTZ1Sk1DRU5fc0JGTGY1WW83c2E0Rng5cG9BaTY2QjhGRVE5NlV4UkJmWXFubGlzZ3JfWmJ4LUpWM2RjNDUzWjR4dV9sS0JZbUJaZFdOTmlfUHB4OFhzb08xX0hLbDRTdlNXaG0tQ1o3TXVTbXRwNDdMajRUaWN1WGdLcWJYZVJqY2Noa0FSeUpzLXhfS25R0gHkAUFVX3lxTE90MFJJclhnUUZrbnJmc2ZvbW1MVXlTRnJlcnQ3aXd2dFZhOFg0eTl0WWR6SjNOeTBlb3ZNRXRXN1VybkFUSnNkbkdYT2N3NkRTenJXM3Azc05tR2V1bV9DQTB1SElKUVdmWTQ1OFFQQnNYZ1RTcVNPNzY0X0I4Z1ZfYk96RWFaQjhnM2xtSTZVd2VMSW41eWYyZHdFUl80dWxjMlhuazhkUnkzRTNkMGVVTkhxT3VQUW9VUWxSdjJoTHI1WXp4c3lqZ2tPbFNQOUhUZzNDRVpoOG5na3BabU82WHZIaw?oc=5",
-        "source": "Rediff.com",
-        "pubDate": "Sat, 12 Dec 2026 12:18:39 GMT",
-        "ts": 1797077919000
       }
     ],
     "si:2": [
@@ -593,6 +593,13 @@
         "ts": 1796714460000
       },
       {
+        "title": "Can Rohit Sharma Create History? 5 Major Milestones In Sight Against Sri Lanka - NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2RnbEc1WWF6Q3ZQX242N2FaQVNKdkRZN045bl9YWk05Q3pmRzBEOFdwWGNLWHBYM0h0NGpqdkRKSlI3WjlDQWc2VHpFcWlMVDJBNlQ4X1lmQnVQT0lENUkyWkxCV080NlNaMXJFVWQzcnRxNjl2bTFSbXBBSEJwbWlvVWFDMXE4SklwaWF5V2xCd2YxdGxMd0pzb2owR2dTYnlCT01FTUZLakdaalNBSU5yTlpIOVo1VjBRdw?oc=5",
+        "source": "NDTV Profit",
+        "pubDate": "Sat, 12 Dec 2026 14:28:44 GMT",
+        "ts": 1797085724000
+      },
+      {
         "title": "Scots beaten by Sri Lanka in second group fixture - Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc3k5LWdpQWlBM2lxUWJwYWRZSDVpbmtjamtWLTl3QWdwUDdyV3hBalNzRDlYVkhlOVAxZGhydk9RcHY5VzFJTEZjMmNIVVdENTZpLUhHNFlnSHJjVHppaXpYLTROcmE1cFhkNXFwQUF6TFZxZHdqQVlZRXhYWFFYZGo0UnQ?oc=5",
         "source": "Yahoo Sports",
@@ -607,18 +614,18 @@
         "ts": 1796963555000
       },
       {
-        "title": "Bangladesh suffer defeat to Sri Lanka in Women's U19 Asia Cup - Bangladesh Sangbad Sangstha (BSS)",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcVdhZklnbXhmbVNjbmVHa1o3MkczNFZwdGd5UHdRdWlJenZLYVNsdUlUQ0dhSEtsMUpTbUw2MWdTMGUzRFJqb244aHBFdw?oc=5",
-        "source": "Bangladesh Sangbad Sangstha (BSS)",
-        "pubDate": "Sat, 12 Dec 2026 15:05:44 GMT",
-        "ts": 1797087944000
-      },
-      {
         "title": "Sri Lankan sprinter's Asian Games exclusion sparks online misinformation - AFP Fact Check",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03d2dCM3FuaTNXa2U4OVFpcXFUYXpIdW1SeVk1V3k2dkFoZzE1MHdDdlJEbjQ1X005UmloMEUzenVmM1JzM2J6dDBwTlU3T3Y2aWUyUVc2aVQ?oc=5",
         "source": "AFP Fact Check",
         "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
         "ts": 1790319600000
+      },
+      {
+        "title": "Bangladesh suffer defeat to Sri Lanka in Women's U19 Asia Cup - Bangladesh Sangbad Sangstha (BSS)",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcVdhZklnbXhmbVNjbmVHa1o3MkczNFZwdGd5UHdRdWlJenZLYVNsdUlUQ0dhSEtsMUpTbUw2MWdTMGUzRFJqb244aHBFdw?oc=5",
+        "source": "Bangladesh Sangbad Sangstha (BSS)",
+        "pubDate": "Sat, 12 Dec 2026 15:05:44 GMT",
+        "ts": 1797087944000
       },
       {
         "title": "Sri Lanka Sports Ministry launches financial support for 146 elite athletes - OCA Asia",
@@ -640,13 +647,6 @@
         "source": "Yahoo Sports",
         "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
         "ts": 1787641200000
-      },
-      {
-        "title": "India squad for Sri Lanka ODIs and T20Is to be discussed by BCCI selectors on December 4 - 懂球帝",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lelVoMkJIYktWUUlWTVlRVndSR3J4WDlKTnV6T0pqZEsybVRqbU4wLWozSDhhc2F3dElXNFl3R2tsMExULUd0WUkzdXlCRHc?oc=5",
-        "source": "懂球帝",
-        "pubDate": "Fri, 04 Dec 2026 11:05:00 GMT",
-        "ts": 1796382300000
       }
     ],
     "si:3": [
@@ -700,18 +700,18 @@
         "ts": 1793165345000
       },
       {
-        "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk1jN3pPMXhudEN0QXB4OUlIbGRNS0g4RFpjNHdkU0xwNTJzeVBRWnZjY0YxYWV2OEhTMlNLbm9SclJDdURDMUNiMldCdmFSdUxMeU5UQW5IYUlJcC1ISzNXSl9XSWdGTFhORVdDakdqZjNHMVJIelNxa1lndmlDcC1QRExJeDltd3lzaUwzcWZxb2pKOVptMldUWllxS1FZYlJuODVYT1hGc0h6ZVIwdVFFbksxNlY4c2dacVNReTlkbmlUTFFsVQ?oc=5",
-        "source": "Newswire",
-        "pubDate": "Wed, 09 Dec 2026 07:26:06 GMT",
-        "ts": 1796801166000
-      },
-      {
         "title": "Infosys Signs Deal for Sri Lanka Unique Digital Identity Project - Utkarsh Classes",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkw0M1RsZkloR21sajN5RlRnbVRlN09VM3k1ZF94X0ZhVlJVNi1pWXZQcjJ4c1pnSnZydXNrZUhuZ0xGZUtRQkxBRHF6S0hGWWxxRzVwTXd3eWFKT1NKQ005c3hDQkNpWlJIZlJsMHViUkZCODB6c0ozdThiemZET3JENGl1OTY0M2tkVjRabjF4TkZIVnpEbmtQM19FVWI5bFM3WFFqV2U5bHF1SmQyS054ZTRCdnJPRlZPdEdRWGxtOUFzOExmalA5WFp3d2VmZHdn?oc=5",
         "source": "Utkarsh Classes",
         "pubDate": "Thu, 10 Dec 2026 10:34:51 GMT",
         "ts": 1796898891000
+      },
+      {
+        "title": "US announces $15 million grant to boost Sri Lanka’s digital infrastructure, cybersecurity and AI - Newswire",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk1jN3pPMXhudEN0QXB4OUlIbGRNS0g4RFpjNHdkU0xwNTJzeVBRWnZjY0YxYWV2OEhTMlNLbm9SclJDdURDMUNiMldCdmFSdUxMeU5UQW5IYUlJcC1ISzNXSl9XSWdGTFhORVdDakdqZjNHMVJIelNxa1lndmlDcC1QRExJeDltd3lzaUwzcWZxb2pKOVptMldUWllxS1FZYlJuODVYT1hGc0h6ZVIwdVFFbksxNlY4c2dacVNReTlkbmlUTFFsVQ?oc=5",
+        "source": "Newswire",
+        "pubDate": "Wed, 09 Dec 2026 07:26:06 GMT",
+        "ts": 1796801166000
       },
       {
         "title": "Live demos, practical training boost biofouling action in Sri Lanka - International Maritime Organization",
@@ -786,11 +786,11 @@
         "ts": 1796819766000
       },
       {
-        "title": "AI Copyright Sri Lanka 2026: Business Guide - Global Advisory Experts",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2FROUpRZGRzT2EyakZTVklscGN2cTVjVzg2Qm54YVpMV1ROdzNtNnhwOWxLcTgwT1B3M3V0TUhFNHJMQm5iZ2c5ZjVmSWtiR2hWZHJ6T2p4LUd6RlU1Xy1BN24ydUlYVkRLTmsxUE9FV3Vua2ZpZ25yd2hPODBIVlZ3a1RoeGJ6T1RVdGFadUVOOVZaSzM3V2NEQQ?oc=5",
-        "source": "Global Advisory Experts",
-        "pubDate": "Wed, 25 Nov 2026 00:29:20 GMT",
-        "ts": 1795566560000
+        "title": "Sri Lanka invites Korean buyers, machinery suppliers to 2027 expo - The Korea Herald",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RYzV4dURTbEhBOVlwSWJiaEtNZmx5RzU0bzdwTF9xcTNZU1U1cHV1eE9EQ3BwenlZN3ZxVnFoMXBHeUJoN01NQkZUUGQxbHB6UnRoc1RVdw?oc=5",
+        "source": "The Korea Herald",
+        "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT",
+        "ts": 1794729600000
       }
     ],
     "si:5": [
