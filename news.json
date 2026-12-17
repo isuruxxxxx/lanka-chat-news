@@ -1,368 +1,7 @@
 {
-  "updatedAt": "2026-12-17T05:45:05.678Z",
+  "updatedAt": "2026-12-17T06:57:06.209Z",
   "feeds": {
-    "en:0": [],
-    "en:1": [
-      {
-        "title": "Dates confirmed for Proteas’ WTC27 series against Sri Lanka - ICC",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUndoUjJ1Qjg5UDE1UnhXNGVNOWRUcjVMV1hLSlVpbHVITl9IbTBIWmMxNzk2azRqTGp0V2drdVl1MVBEMWRZVWtXdDh0c0ZMVExMX1dheE1lRDdGaHpqT2k3TDVvQ2U5SnZhUDAxTEdQV21ZbEtUcHRMdDI1YzROWnJxR0p6NGdoZno4bm0xMVF0V1ozVHNvWG5HOGlsYVl5b2VJYVNSSW5NcUtPT0QybmRmZDlYazZqeG0ybkxsR3h6YlRVOEE?oc=5",
-        "source": "ICC",
-        "pubDate": "Thu, 17 Dec 2026 00:07:21 GMT",
-        "ts": 1797466041000
-      },
-      {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
-        "source": "BBC",
-        "pubDate": "Fri, 11 Dec 2026 17:03:26 GMT",
-        "ts": 1797008606000
-      },
-      {
-        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
-        "ts": 1797483504000
-      },
-      {
-        "title": "Sri Lanka steps up maritime engagement with China, discusses security cooperation - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdUo0aXhwa0dYMF9DWXVHQmhYcHlFZWlkSk16QU9hVEdFVldCTGIxUHNjamd3TTFHUWxyVC1jUGxQSUJhRi13N1dyZEJIcjI1S3pFeTZ4b0dJYnhBX3RoaHJWQzFadmtaY0daZFUxZ0UwUGRDV3dYVm1lLWtsdFJSUDdEQS1OTUotLXN1LWQzQWVZZXJYS05WakNYRHZEVzI3N1ZXcjJBT3NvaGpPZXEyV2FaNWxUYkVrckl2ckV6ekdvdmpMb0czTXVlVkhvYzRTbmJPNUk2U0ZhODNQU0VWVGhKeGViQThNUmtTUHN4ejR0SXJz0gH6AUFVX3lxTE84QkY1NzRlV0JJdTkySFNtUkJ6NjR1MGwzcU9RNGVVSjdmYTNIRUxOaDVSVUg1dGZLZkdOaW9GSjhYY2NWSVVkVXlXLWdWTHR3MTlmWUVSenNRMHRLWllrYmNpdnppeVNMbVdTOThsSGk0UlV6SHJzSVEzN1EyWjF2bHNqa1pfT3UtTkNLRkFoZHJvZlB0NEVibUpDVnRldGp1Njd5OTM3TkJtYzV1clZFQkI5Z1R6bGpmYkVsSVlDSHFqczhPREQ5TkoyV0tVQS1qVDJxcUhjaDdOSVN4Y1JJalRtLXY2RGhaaFdEcWZCRURQbWFSMU0zY3c?oc=5",
-        "source": "The Times of India",
-        "pubDate": "Wed, 16 Dec 2026 16:29:00 GMT",
-        "ts": 1797438540000
-      },
-      {
-        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
-        "source": "UN News",
-        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
-        "ts": 1783666800000
-      },
-      {
-        "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
-        "source": "Nature World News",
-        "pubDate": "Tue, 08 Dec 2026 18:31:45 GMT",
-        "ts": 1796754705000
-      },
-      {
-        "title": "1st Time In History: Rohit Sharma Achieves Sensational Feat, Breaks World Record Against Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTEN6MXI1b3p5TFZuZTg5QkYxaVFjNEtsenEteDJ2Uk1xWjFMRkdyUlFjVG5Ub2Frck5ReVZ0VnZIU1BQRlg3bEFYcFhmSkMxWEUyOWZaRVNwcENmQzl2Z0Q2RkRncWVkVS1nSnp1UEZtUmlzY1ZlS0JaT2FtS0N2U1Rfc3RVWHpGRnFyQy1RN3ZBQ2pvUlVrRVdtLWZtVmJLdEd5QkkxSWtpMTA4YjJOc2FXaGo1b2RCY0Rjd2ZyVklwT3Q0UzFOTFY2TUhhajVJLUxqYnJHUlVGZmRBVjZabjF2WDZ3OENoQ1NIQw?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Thu, 17 Dec 2026 04:52:14 GMT",
-        "ts": 1797483134000
-      },
-      {
-        "title": "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory - The Straits Times",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEZrMzZQeHFqVVVyZjJKOFpwbUp5RlF2SngwTVJhZXRwQ1M1UUJEWnlJdElqZFBqNklvMjR5NWpWYmVKdWxhVHZzTVdRSGl3Q0luVzlCWTBQSzVlS3VzRmVCaXhfZHBkVEp4cExLZmlHODRMMjZrYUhjb19JTUF5aXZCelUxS0kyWk5OcHdDX2J1Rmdsd1Qwdjd5MnRsVVRSOUp3V3lidW1xUUpoU3dHbXZZQlNXQTA?oc=5",
-        "source": "The Straits Times",
-        "pubDate": "Thu, 17 Dec 2026 05:33:00 GMT",
-        "ts": 1797485580000
-      },
-      {
-        "title": "Global experts gather in Sri Lanka for historic first World Congress on Snakes - Mongabay",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkRZVmZFazBMSU1ZMlJOV01heHJYR3F0blNHbVpmN2tnakN1V2JoclhEYVJkMzVlS3lhaXpXejduNE5FT1V2ZFdONUZ0MkRsMUJMNVZxVWI1YUxOR2xxMkRJZXIwMjZYS1NRUzVYMUUtN25WNVhUMzVRMlpRejZPdzhCazN0ZGg4TU92cWR0aGQyVHJ0RHVDR2ZzQ2twQmhFd1hvYlBsZkgzUDVIWkpqelVHY9IBuAFBVV95cUxPQ3V6UlE2WEp1eDR1MkJkR2tyS2U4MW5neHRWaS0tQUZQVnJkUGZCUFhDZ0pJR2V4WHFLNk5iY3F0VTJHcGZmS3BNZXplNUNab1BsQ0stS1BRX1RqWklzWm5UZ0tzZk1qdzdCWWc4dTBLa0ZiOFRqbFRleEMxai1Ld0pQaUk2aHBtWk5BaTlCckNDMWhsZEoxWHdTTjVNczRUSUpOTzdqakI4X0ZEUVhMZjd5bHZSUkIw?oc=5",
-        "source": "Mongabay",
-        "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "ts": 1790751600000
-      },
-      {
-        "title": "Sri Lanka to decide on fresh IMF programme within two weeks: Dissanayake | Hindustan Times - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUlExalVQWEVxQTRjU0NMTkR4SUNNbldPTDZrZDdLT1BxUTR6cmhjLVFqZDlpUlIxMDZQTFpwbjhtckVjeXNManR3dWtPRjNSMC1LRV8wOWpXRHlwMDNZWm9samtfM2Z0UUpwc3VyanVFSHdSR09LdklnTV9iVVRmbWJBN2pnZFcyd0kxakVaSzFVaGFUc3NjU25wSlpjZ2FHQll3aHJLWWVmZVpOQVVNLXRsQ1ZNekZmd0ZheGlOOF9VVUdyWGlkS0lOLTZ5ZkZwN3B1TlZHeXlYUdIB3wFBVV95cUxOc1drbFdpWHpkWUt6NlZMNFo2V3ZBY1lncVhtRUt0UGdTU3YtaWNEaVhqS3NWN1dCRlhXcjRHVUhhRjRXTmV1WVpYQnZLQnl4Uk5ONDU2ZnYwS0tkYURZMnREbWhJYzV2UFdWUmlpLUlJcHBsQ1lsOW90VjZxNWx3VVBpYUNUbWhvWGJxYU9wNi1oVmtOT1RGX0NrVk9QSlUtRk12WkV3VUI3Y0l6dWVMU0ROQlVOczh5WFcyVUJoVXF2OFhucjZ6YWM4MWxtbmhfeUdVdksxWGpfclZabzhF?oc=5",
-        "source": "Hindustan Times",
-        "pubDate": "Mon, 14 Dec 2026 18:39:01 GMT",
-        "ts": 1797273541000
-      }
-    ],
-    "en:2": [
-      {
-        "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Wed, 16 Dec 2026 08:30:22 GMT",
-        "ts": 1797409822000
-      },
-      {
-        "title": "India Sri Lanka Cricket - Idaho Press",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWtqY25YSU5Ja2tpdFRoaU4xVjZrTnhyRm0wdGNjNERGSnNGRWhielhpT0NPemZvbHY0Q2owdFRRbW1CdE1zSVgxcERhUGE4WXZlVkhLVEMtM2luaDg1UGJUc1Vfc1k1TklMaFMyakU2N00xMElsU2JtVXh1WmlTOFFrUlVRbDRDZWIwcjhVRl9rb1ZLZXZBckoyN2VONE5LQUxSNkFuTm5wcDNOZHFkU0VrdUM?oc=5",
-        "source": "Idaho Press",
-        "pubDate": "Wed, 16 Dec 2026 11:07:57 GMT",
-        "ts": 1797419277000
-      },
-      {
-        "title": "India Sri Lanka Cricket - WV News",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXhaQ2hpY3VZR1FSNTE1UHpZVVRHMHdDMzJPRGg2NFRhTzBiakMtUzV0cndkdC1UZ1ByLUpXVnVnUUhkX2JkTzhBSGVFRW8yY0YtNHJkdGZCb2hubDZEblNlclFGbGE5LVRKTVc1eXU1cDhXSmc1MGprb3pXeElFaVBNSVlmOEpKMmZUX0dhSXVkb2ZyQVRyckhfVHlKTlhRTXg4eHZlSkk?oc=5",
-        "source": "WV News",
-        "pubDate": "Wed, 16 Dec 2026 10:55:00 GMT",
-        "ts": 1797418500000
-      },
-      {
-        "title": "Virat Kohli, Gautam Gambhir Avoid Handshake After India's Big Win Over Sri Lanka. Watch - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0cxaVpkc1dLMUdKMEc0NUxuNXpQTEpMY1hNNEVtbkdvZFJBTGRZdVVVVV9vbC1rSzRWeG0zX0xFLVotV1BXZ3FKZmU5bVluRE1GQmM4TzB2eXpYa3JodGxGVEN1TE8tUVZJYjBFd2llNFdScGJUclEtOWVaTlNuc1ZVNVM3R21ZSFhJaFlvZXFia1RxQTBjV0NSeUs1dE1Sa0dTLU5TeDNfUGVNRmZ3SG9BeUFvWm45RXhxVmM5Vk42ejh2Z1dldDB6QjljZXc?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Thu, 17 Dec 2026 04:37:08 GMT",
-        "ts": 1797482228000
-      },
-      {
-        "title": "Where to watch India vs. Sri Lanka free live stream, TV channel, start time for 2nd ODI match - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWN1S3JrcEQtbWpwdzJWenNaQjRnVzNQQk9ETzBSeTQ3Y2FvVnlPakNmU01xUzFOaUNCYlFUdDFUSTRzRzl2d0tReTlTOUU2dFVGb002emJPYnFYRmxDNjg4SDQzbGtQYWVSMjlfQUE4aWE0ZUtSdE5DMUMtTHdranBSSjFFeDl6?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Tue, 15 Dec 2026 22:00:01 GMT",
-        "ts": 1797372001000
-      },
-      {
-        "title": "Sri Lanka beat India despite Kohli and Rohit centuries, Star Sports says - Digg",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaRzVQNkRZOUlHcDRlM3kzWllPVkpVMVZXc0oyUHRMRm9CV3hieGw4VHZSSnM1Wm9wMkR4c0w5Um80VEtQX0lJ?oc=5",
-        "source": "Digg",
-        "pubDate": "Mon, 14 Dec 2026 00:06:19 GMT",
-        "ts": 1797206779000
-      },
-      {
-        "title": "Rathnayake's 119 equals Kohli record as Sri Lanka beat India by six wickets in first ODI - 懂球帝",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QVkdxcFIyejhEQVBWVmtXbDZYcmNMbEQxV0d6ME9nR3o1Q1lfTlJVSGhhSUNyTHdiZmRTWEd1R2tsaV9XR25Qc0dXWnRsRDg?oc=5",
-        "source": "懂球帝",
-        "pubDate": "Sun, 13 Dec 2026 23:05:00 GMT",
-        "ts": 1797203100000
-      },
-      {
-        "title": "India v Sri Lanka G2 - Kayo Sports",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONU5LT0lSUUJTYjgxVUtVV0M4c1F1V201MTMybThCRWN0OVl0N3pCdmtfanliV2x5SC1NMzdVd3dFYUhRWklxNm9wdlVveTBzUV9YS0ZwOUlETkYtSG5DbHR6Vmtid0NKdGpKT0ZxUlRLNUpCMV9sSmt0UlVEcE1sb1NjaUkwTkFGZ0gzNjlwWFFBdUJ4R0pOSm90SGt1SUF5b0xCN0ZZWWFnb25IN25DU3htdkx4aENZbnRJS3ZWOU9WVTBtZTNkcllsWjY?oc=5",
-        "source": "Kayo Sports",
-        "pubDate": "Mon, 14 Dec 2026 03:56:35 GMT",
-        "ts": 1797220595000
-      },
-      {
-        "title": "'We have to find a way': India coach refuses to blame dew for Sri Lanka defeat - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEJYQmdmSGw2NS0tdTRWUXBfZktUZGZUQ3NaU3J6WGlpN2UxRE9KZS1jaWdFSE5JUnZ0U1pQa21Pd0hiLW9MLUhOdEFOR0g2bzZvZ0Z5YkdNbGIySEt3RGJhWWpPNXl3anRqYThlR2VfenNpNGlqNmI0NndNVnpjVGdVZkpiVnZNUkwwRWdDUQ?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Mon, 14 Dec 2026 06:28:00 GMT",
-        "ts": 1797229680000
-      },
-      {
-        "title": "Rohit Sharma's Majestic 179 Helps India Level ODI Series With 96-Run Win Over Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGFuNVpPcUFJRjZ6TWFQR3BJb1FNdjY2U0U1dEczMV9DSXo1YTVQRTg1QTROWkRjcFhlREFuakV1LUZmbC1jMVRNY2pBc3RlY1JFMG9fWEh0NW9QTFpCbFl4X2RRNDMyMlhkTWVHSmgwMHJyMjA1YW1JUm5IR2pPODYzd1B3Mko0MExqZUY3am9VdllkalJfd0E3SHpGdHlEOEF3SDZhQXRFNE9vOVBYalN0WGh6ZXBuU2VNakJGbXdNSG1XVFI2WjZfQTdrZUVvS2FpNUptR0pXOGMyRUw0?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Wed, 16 Dec 2026 16:52:26 GMT",
-        "ts": 1797439946000
-      }
-    ],
-    "en:3": [
-      {
-        "title": "YSALI Workshop Explores Digital Infrastructure and Technology - University of Nebraska at Omaha",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEJrUWxTNzhXcS01NDVwbmRwT0FuTWU0VmkxUnhZRm1pY1kxT21kRW41aV9UMGNQN0hQUzRmUkFNVy1OMEtzdTZweW9fRmNrenJmWGZIWnpnZzE0eS1FYjhIQnEzNS04eGRXcGlzbjRsZWx6czl2aXptdkNGOFl4Z3FiQVBCU05qdTRLRjVuZFo2WndheUw4WG1pSlVzMVM5SEt6NDNn?oc=5",
-        "source": "University of Nebraska at Omaha",
-        "pubDate": "Fri, 11 Dec 2026 16:59:14 GMT",
-        "ts": 1797008354000
-      },
-      {
-        "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVHRZWFRjS1JUSUFfS2ZMTDF2VGp5ekFlaUJ4NzA4ZHVBZTN6dnJoQU5Ha1d4Y3lzeFNoYWtQQ0hKREdMeldGbS1HYm55anVkZW1pSEJGOF9EYTdNU0FWRGpwY1VtcVhfX1dGTXc2dDY1RHhxb3B0ekItQS1vOGJGaTJjZTNwcHFzUGtWY2FUeU1Pc0FON1V6ZHhJTXh0c0NsRUhjZFQ1RkVOLVdEaV80NzNXSkFtUGt4Q3l3ZnNlTjR4VFFnckEtbjVpWHkxaDNtMURmcUplZ3NxTW8?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Mon, 14 Dec 2026 03:49:53 GMT",
-        "ts": 1797220193000
-      },
-      {
-        "title": "Triple Helix Sri Lanka report sets out recommendations across four key technology sectors - Daily FT",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVRqRENqNElfMl9kdGJpYXF5NThGUHE5M1VXU3RGcG1GU2FtNXBoWm9jZVF6eXNYRVh0UFcxRGhvNUp0MWFiWjM2a0ItZXhuQ3hNREpkZUVja0hMUDdzeDgzN1BjcTY2TXZfZGZNSXdleU5femZiRkVmWWtrVUFMamt6TWZVS1hrdXE0Z1VGcVk4YmVQcGdVUU5iZXRJVTBuQThRaG43QVZVQ1VCSVc1ZmZzb29GR2JRcEhCVEpELXd0aURL?oc=5",
-        "source": "Daily FT",
-        "pubDate": "Fri, 11 Dec 2026 02:20:21 GMT",
-        "ts": 1796955621000
-      },
-      {
-        "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVDB3Q3NXd0szUU15dXpseGczb21tWTZrY2NoaF9tcldvUV9JVjU3Nk5QSlJCR1Fqd3kxSHNraHlFbXJBS0xNaEZVMHpqMGEyeGctUzczTXBQQVJpQjA4ZkdhWER2OXFIWlF3dzU2U29UU3Z3cVhaUVJ2M1dndFVVSkx4XzhHejh2RGw5OGRhWlQ0dTVSVGY0MHlCaDdteXRpdFZseTVDa0sxcG9PVVZYd0MxV2pFLWxrVVpTeVNiSkVfV1Y2UGZfQmdKQdIB0gFBVV95cUxOc1VfZ0V2X1N3bC1tMjB4STF5UGNIMzA4S08wbnQ2VTNJZE55eG54RWY1N0F3bnlPenRYZTdFVVo1SV91UVdoOEdHWDYxT0tpQU1vazdvWlJXLW5SRXJwUkRja1FUSl9rYXVxalFSNWtyMzc5d1ExRHJBaENkanUxT2pRdlV5dVRiUzBQbUUzS1hiR0lLUldkN29NVHdHQVA5VjVPSnFUdWZwZWw2SnZTOW5pdnU1M3dXUWVObUVZZExxQnlhdkdFLXBGX2dPRW5WX3c?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Thu, 10 Dec 2026 12:06:41 GMT",
-        "ts": 1796904401000
-      },
-      {
-        "title": "Indian fintech 86400 enters Sri Lanka partners local firms to expand digital payments infrastructure - The Week",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEdBMXlFeEVhU00zTmNBaWlfRWQxQXBpMzRENVFuQ0NKU25DWEJYVVhSTlVMWDFYTThBMzdIYkhDRWRVeVBjWXp5ckpwY29xZUtYVTZEZ2dsVkhBQ3JQVkNoaW40UWxwMjgxRk9XdVhsbllIZFd1SjZVWnNjLXVfaGVjbE9oVW1pR1ByUklEa3lYeFhLS3RxTlV1Q3NWY2JtbVFuRXZVdW45SGYxT2F5eDlEblp1MnJJLXp2VHJTamUyWGZ6c3ZxeVhjWE9LRVU1RFBwX2lXalBIRUJLc3dwcFlWNmpHUnZ5VFl4UnlJdl9IRTjSAfgBQVVfeXFMT1hIblh4WWZSUzJZX0tfYXBtaGJRMmR4aWZPaEFaaURPUXVyNFE5Nzl6ZHh6MEQ1cWhLcThsOG54b195YWpJRjI5Y3FOcm9NOE16ZkxxUXlKVmp0YzBDYWtQZ1ZTWmdJcTh0RlZPUlV0b0NHUVRNZ3pGMlpaclVrcWIxTTdmNmwxaDJ6MzN1YVJad3FvUDJhbmVCLXE3N0dFQVRPU29VWFR0X3BXUkpPcUF0WUxYNXpJUGlPb0VSMmxZa19aVThvX3c5UlBTYXVlNkZrZnJtZmp6a2IwZDJyRHdlT0lOMXJsWWN4WjY3Q0xZa0tPSnBHYWU?oc=5",
-        "source": "The Week",
-        "pubDate": "Tue, 15 Dec 2026 14:47:20 GMT",
-        "ts": 1797346040000
-      },
-      {
-        "title": "National Innovation Index Framework (SLINDEX) launched - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zUW81Q1JZejRBUV9QZko4Znctd1kxdXpKc1dKdm9fUnFQeHMtT1ZLemN3SFhRanlRZWxYWFA4ZU55bUJIV05PMzRSUGR3SXIyS3lEeEYyU0VwMjhsVnNwZlJkeWJaQ3RRbExnZXZlUXdjN2QwZ1RxaWwwYw?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Thu, 17 Dec 2026 03:00:00 GMT",
-        "ts": 1797476400000
-      },
-      {
-        "title": "Intex Partners with Sri Lanka Cricket Once Again, Marks Sixth International Cricket Association in 2026 - ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHA2bm1qbUJVQ0ZuTThSczV1bGhIc2RsY0U0bkFKRE9PQ2h1a3dNMUJfdV82NEY5bm94WlVXR21jdDk4THNEQXphSndpVzA4a292RkdtNGlIZE4zVVpPOC1mdGE3dGNPVnRLdFZHX2tZVEkzeTBPZmdpYVd3OFJEdzlQd2RtUmpNTXRhYWhmZnlnVFl6SXdndVl0S1JlTEFqMWQzYWh4dW9RUXNrclVQNFo4VkV4RDN6NjIweV9TX1JMMFdNX0FlY3Z6akdXOFVES3N3Q3pOVXUzd3RxeTQ1M1ZqNkd4R2w1ZEE?oc=5",
-        "source": "ANI News",
-        "pubDate": "Mon, 14 Dec 2026 12:30:47 GMT",
-        "ts": 1797251447000
-      },
-      {
-        "title": "India in FTA talks with 6 countries, including Australia, Sri Lanka, Peru, Chile &amp; Israel: Commerce Ministry - DD News",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzFWTzVNc3cySHRTRkdPVEZLRzUzVktQbFFqcmNZa01mN3AtRVJRWTNjb0tFY056eUlidUF4cXpSZnlneVdTUm16ODcydnFCbnlLUTZGSTBNR2M2dkE1N29jazF2TnRQT3VhTGx3VEt4ODJMVzF6bk9sZEJkbHhVNEQ5X3pka1RwMzB1VV93Vll5OW5QZXhTT1ZoYl9KTC1OYzRGMDFIVWxUQTM1WktKVXVHTTRyMzRyWTNMTU9lQkNPQjF1Y1E?oc=5",
-        "source": "DD News",
-        "pubDate": "Tue, 15 Dec 2026 18:50:44 GMT",
-        "ts": 1797360644000
-      },
-      {
-        "title": "WIA Systems Inc. Marks 10 Years as a Global Enterprise Technology Partner, with Sri Lanka at the Heart of Its Growth - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2xYTlRUWkI3SklVYlpPMnBfUE9OSG1MWnp2RU0tNzlhRTRDV2J2NDd6RDV2ZHJWbDlRbUdKUFZ2bUtzMm5PaWpWZm9JZUJ6RGlDWEZVRzlhMy13QnA5ZTNJRlJ6Ml9ETGs2ZzFOSkVJa1ZTdGlObWVrWGQwNTVKdGhJeXJYeEM4YlFlaHdzOVVxdy1XSjVnYVZIZlRLTG5TbnE3S0FwZ1gtQkVrczdFN3pVenZwNlFVMHpvUDEzUHkwdU9DSjg5Q2sxVjVZOENja2ZBY2t6NkdweGpSeC1iS2lCbTlXbms?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Tue, 15 Dec 2026 08:37:34 GMT",
-        "ts": 1797323854000
-      },
-      {
-        "title": "WION Digital Sri Lanka Summit: Experts discuss cybersecurity, India partnership, digital growth and AI - شبكة تواصل الإخبارية",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LVmdackpJaV9tZmlNR0ZWUEFJekVXRFJlRFJPek45bEZrSlRUM3pmajc0TkRSUVI4QmQwTW1ZYVBDZEh2UC1zZ2t6SzV2bG4yVTRz?oc=5",
-        "source": "شبكة تواصل الإخبارية",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "ts": 1795680000000
-      }
-    ],
-    "en:4": [
-      {
-        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
-        "ts": 1797483504000
-      },
-      {
-        "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper - Magzter",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjdFNU9sc0RIbDNCcUY1U0FXLTE0VUVaalJfVHZoUy0wQ3hHWk1QSThPZ09xLTNRUC0yNndPbURtODEtWHFyNFFDOUF1SHNxU1gxZ21xd3JFWS1Jb1VobnRpTFBqd1pjNFNKVTZtTVRUMGR0N3pOWGJ0TndXM25uUGtUekZOOFJvMXZwSFhDazZSeTh1blZ6VllFX1ZSVllrOWRTcmFpeUZYUmNMU0tvRnlzdVhscnVnLUF6MnNVUQ?oc=5",
-        "source": "Magzter",
-        "pubDate": "Tue, 15 Dec 2026 05:58:39 GMT",
-        "ts": 1797314319000
-      },
-      {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
-      },
-      {
-        "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
-        "source": "CNN",
-        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "ts": 1795593600000
-      },
-      {
-        "title": "Revival of the Past: Sri Lanka’s Unfinished Business in Parliament - Daily Sun",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OUlE1eXVKQWtrX3VqN1dMTFNFUVdhTGRPcGhRRFA3ellEOHIwTUg2WkZkeXJYQXNJZmpsNkJlcTR5WVA0NGNha3dpMkFSVmJmVmc?oc=5",
-        "source": "Daily Sun",
-        "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-        "ts": 1797357600000
-      },
-      {
-        "title": "A Century In The Making: Strathspey Estate Approaches 100 Years Of Tea - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jTzc0NXU5eDloS3ZBQmVBRG45N3pnSTBuM2l0OVBIVWZDTFVBOUNwNzN3TkdJQjl1alhJ?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 17 Dec 2026 04:58:20 GMT",
-        "ts": 1797483500000
-      },
-      {
-        "title": "Akbar Brothers brings a Century of Ceylon Tea Heritage to Sri Lanka Expo 2027 - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN195TW5ZRGpGUDlJaVFqZlNQd0gxSGlTSDhZazlMRzVHdG9ZNVFiQ180VHRKbXIzVzJLN2pYS3VkR3U3WGgtRzV1X0p6eHJBX0MxdHU1MV9HNmhJLUwwb21CSUFRckFybDBMZ29uTW9ER2ZyaWY5c1htLUVVOFZwWTkxa1VvM184VUdYUUlqeVNoc3l1T3VFSWRZNmpkWUpueDNaY1lFQTlMZklQdVBNdQ?oc=5",
-        "source": "Newswire",
-        "pubDate": "Thu, 17 Dec 2026 05:10:01 GMT",
-        "ts": 1797484201000
-      },
-      {
-        "title": "Montana Governor Greg Gianforte to Visit Sri Lanka, Strengthening Agricultural Trade and Security Cooperation - U.S. Embassy in Sri Lanka (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGlHUUdpdWdJRS1iREp5QXY4SzBiV0diOEpTUXlrSkd2QlppYTBlX3hMQzVzLUJmM0t1QmdxUi1MWWNlSEZKMENHUko2ZVJkVko1a0tPc3AwYnhGZWJUeXJ0dHZjR0F5ZDYyN0VOYnZrc2RCNGs2UjBBdFFkd3Y1M3d3?oc=5",
-        "source": "U.S. Embassy in Sri Lanka (.gov)",
-        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "ts": 1791442800000
-      },
-      {
-        "title": "BizWatch Introduces Sri Lanka’s First ‘Talking Biz Magazine’ Concept to Transform Business Storytelling - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHdyWXl3bmRZWGFUZ1N3MF9yOWl5aHlvamhfdnZQS3ZwWVVwcWU4cEI3dzNVT01nelBadkc0a2VGaDZDd0xQa3JIS21jMnJvQmVuVkZsV1dTRE44ZU1YeXREdGQzWnB4S3BwcWxXZ3RtS200WVY5aTQtYTh5WHRkM24zY3kyWnZIQ3ZMZUdZSHpQTjhla0Q5ckk3N3dnbTk5SWdCWlA1cnI3N3hZR3pkRFRNc1lESGtTS19kQWFxSGh4QVJVTzBUSGlQZW1WdTJOLUNyRg?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Wed, 16 Dec 2026 10:38:00 GMT",
-        "ts": 1797417480000
-      },
-      {
-        "title": "Company registration delays, ownership checks hurting Sri Lanka business: Ravi - EconomyNext",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVm5VOG1fVG8wQ2piM0x0Vm1mdnRMbDZaaFJkMjhhVHlMOGF0YnhxQzZBOGNfQW9Qbi10cm1zTW9kQk93cVF3cXZHUlFaU3lhTHNoVkZ3V3Y1R203aFhpZjNXMTJLcDN1MTRfTE9fUU1BX0c1SGtSZjJiaVlQbjJCVkl2djBRc0hfYnpSYWhQOVRFUDR3RDZIYm1sc1hLZW9ja2QtWHNLTTNCTFpE?oc=5",
-        "source": "EconomyNext",
-        "pubDate": "Sun, 13 Dec 2026 07:32:26 GMT",
-        "ts": 1797147146000
-      }
-    ],
-    "en:5": [
-      {
-        "title": "Sri Lanka’s Growing Entertainment Scene: Streaming, Music Festivals, and Digital Culture - Substream Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUNJVzdHMFpSWkp3SlRLdUhSMl9BNGxvWkVORmJMc2hJTFBNT3g5NXFhdHhSckJsdzBGQXc4NFB3RTlOQi1OUzBxM2x0T0h2enJCeGhoMHhqT2twV3pRblRDMjVzVGRWYy1aTHV3c2FFSloyRmZ6Nmk2QThIQ1oteFNoVV8xdEpQR1BIQ0t3N3YtOHVmLXY3YzZQTGQ3cF9heWxMR1lJRjJBZW90MloySDdtMlJFcTdiTHFWRnJMdG0?oc=5",
-        "source": "Substream Magazine",
-        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
-        "ts": 1782975600000
-      },
-      {
-        "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MV29pTUNzZ3NHYk1VTUlKR1Z6T3kxdTBSd3VCMFI1anprRXVoRW51QkRYMmJMVXYtbVBOUWc3TklsWW81a1pKWVpyLVNidDBsbXhZaFJR?oc=5",
-        "source": "Ada Derana Biz English",
-        "pubDate": "Tue, 15 Dec 2026 04:56:45 GMT",
-        "ts": 1797310605000
-      },
-      {
-        "title": "SIGN: End Cruel Elephant Chaining in Sri Lanka’s Festivals &amp; Tourism - Lady Freethinker",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2tsMl9ILXdNVUtIX1V6UnRzOVdxcldkaVNsUWEtNHFaR0lqWWJRaGJJVzg4TlBLTmc2VThWWWFlWGw3a3A4QXZNNHJ2dDB2SXdBUWh4UTVzdXBXVUlLOThQVExoWk5tdGdUYnRpTEQ2YU9JV05MWHlMd0taTmRLbDYxQzl0Sk1veFNSNXlVekdGdmRmSnc4STJWVlJ4QQ?oc=5",
-        "source": "Lady Freethinker",
-        "pubDate": "Mon, 01 Jun 2026 20:51:50 GMT",
-        "ts": 1780347110000
-      },
-      {
-        "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnNrVjd0YmF1Nk42dDZ0bWNUV3pjRkpMVmdlT3V0REltVmc0THRTa0RfYVFra1NzendRV2FQcXdxaVZTWl83WVFKNThXSWtUdTZVU0I0bGlaNUhpZm9LbHlpbG5SYTY4Q2tiTGpiSnJESDl4bTRLOEMyTzdRV0VxU0Zxek1fWmdLWmlvZXNUbm1DM21iV0w4YVRJaUlRWkRYanIxVktLSQ?oc=5",
-        "source": "World Casino News",
-        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "ts": 1792134000000
-      },
-      {
-        "title": "City Of Dreams Sri Lanka: Building South Asia’s Entertainment Hub - EconomyNext",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVQNGd1OW5XYU1ZNk1mSnZ0NEdyR01IQll0NUxQekcxaTdNOWhlSUZWakpDeGhqSVRwOWVfVFp3OFZQVF9QaHBtODBXTUgwdzNxVDlDeVhMTWR0Qkh0VmFyWXhHUjNtRDc5VTZiYlBXeUlyVEVPVzVnN2V5NElJRGdoNkplOUozXzBDWDIwZVM4dHIyX2tudkRLeXctclB4Qnc?oc=5",
-        "source": "EconomyNext",
-        "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
-        "ts": 1789628400000
-      },
-      {
-        "title": "Gatz at City of Dreams Sri Lanka brings live entertainment to the heart of Colombo - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcy0yVms2Z08yOEF3cmFublhQUHhQQzZteVcxSUpoU2V0elRvU3FiMWw4NjBQdWRuNk16RW9QbU5ydk5rM2VCRzl4MV85dlNxOUF0UHpZZ1RqaHpTbldzSXVRX3JmSktKYUJZNGtkakN3ZEdWOFByVGJSYjJicXdpNE1YWS16MzNDa2dMckVLMHlrZFI1aC1Sem53RXUtaWVWTVZQUmZn?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
-        "ts": 1788678000000
-      },
-      {
-        "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
-        "source": "Focus Gaming News",
-        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "ts": 1792134000000
-      },
-      {
-        "title": "Dancing Through the Decades returns to City of Dreams Sri Lanka this New Year’s Eve - Newswire",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXN5X0RtOEE3RlFNbVFKbC1hYUZGLXQwTWhrOGdpckdjX05LYUZPbWM2azB0aGZuSWRqUFNmNXpTUmhyVVhOSFZEZ0JsVlJvcDN5ZEJLd3VScjduQnNEWGhBUUtHVGMwX3QyTW03SEJGTklWSTVNNjFqUjFSNmZYdUtySHJ0ZW85QXh5OEVCWUczMnRnR3dwaFkzeHplYnZQS0R0LVFXQmZobUNNZmYwQlpZcVd1RDA?oc=5",
-        "source": "Newswire",
-        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "ts": 1795420800000
-      },
-      {
-        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
-        "ts": 1786258800000
-      },
-      {
-        "title": "Sri Lanka’s Biggest Christmas Show: Australian Circus Spectacular ‘Once Upon a Christmas’ Lands at City of Dreams This December - The Sunday Times, Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVWEwVVJOdTBvZU52YjRKRjZXTmxTMjVxR0hjUnhTS2J0cWpsRVZTMmxBa0RfMFYxdUhkblpJM3VGRHdpZmI1RF81Y01KRjEzTFJ5VVV2aS1pdUR3bVhUV0c2SnZ5VkpQb2RqUzF0aGx3SWVzMVF3VDIxUExDUnU0VTYzNmNpWEhPdmtYVHJIRzVKOTl1OXNTaWU3MDhVSTdMbnJYSklxVk0xTm9idkFPQzJ1aWNsYmxoSTJCMmExaUUwb25wNHdxbndvcWNyV3MzQlpObzJsWXM2cU0yZFBiSVJBWDdCdm5YZU5rcDhaSlc3aG9KSU5NWGhzeVluM3Jkamhn?oc=5",
-        "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "ts": 1796112000000
-      }
-    ],
-    "si:0": [
+    "en:0": [
       {
         "title": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata sign Stokes - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWJ6Z2I4Y3VVcS10Z3FXZElzS2pxWkdUR3gwX2tKUVdHVUtLMFNkcG5kU2t4MktWcVgtY2lOM1BSekFPN0hHWUVEVXpIWVM2RUZkbU10bjFjYV9GaUx5MEZUdmh0a3FsNmN4Z3FBSHIyQk56ZXAwRGVzT1RDQ2tYeTZtV2tDM2w2Z2UybkYyb0xuMDdycXN6VHE0ZmZsVFJfSk1XQkVhOTJxcEZ0Vm5RTmVpOW1COGtsclE?oc=5",
@@ -378,18 +17,11 @@
         "ts": 1797391980000
       },
       {
-        "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match - Yahoo Sports",
+        "title": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series - Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
         "source": "Yahoo Sports",
         "pubDate": "Wed, 16 Dec 2026 08:30:22 GMT",
         "ts": 1797409822000
-      },
-      {
-        "title": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series - San Francisco Chronicle",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlpYVjNxR0g0bDh5WlIzMkFRc1RsaU5SQUwtbm96UktsRWZQdnotdzlDeHhOXzg4RndHWlNKTVphMjRNQXFydVRRWXdXbVByVDg0ZWk4ZU5VdWxWWDdqOG9QUWtUeUVTSlVfQ0tndFBaWFBldnltRVpnZkVJSVg0UkxQcTRqMUtJbDQzMDEzRkdDU3Q0bDJpekZSTXg5N2h3?oc=5",
-        "source": "San Francisco Chronicle",
-        "pubDate": "Wed, 16 Dec 2026 20:49:30 GMT",
-        "ts": 1797454170000
       },
       {
         "title": "'Dew is no excuse': India's coach on Sri Lanka defeat - Rediff.com",
@@ -399,9 +31,9 @@
         "ts": 1797187944000
       },
       {
-        "title": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite - Bloomberg",
+        "title": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite - Bloomberg.com",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw?oc=5",
-        "source": "Bloomberg",
+        "source": "Bloomberg.com",
         "pubDate": "Tue, 15 Dec 2026 13:41:56 GMT",
         "ts": 1797342116000
       },
@@ -432,6 +64,374 @@
         "source": "CBS News",
         "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
         "ts": 1795766400000
+      },
+      {
+        "title": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDg0RERYTk96TnNVYUFfNjlNT2VDV3FsZV9GaEFCeGVKN2FOMmNnOFppVzBaM0VHcGJYcGtaZk1adU1GUnByQ1hsc3U4OWZKcVB6X3ZOcDhZZmxrMnZKM2lQZUpMSU44UGFaVGFPaGFkbVV2V0pCVnVNenZNcHNTOWc2Y0F1a1FVN3hlelZQMExoUk5XV09sUm5KdGdTTndfbHh6a3J2RjBFeXBoNVdQcl9mOGNrOW9s0gG-AUFVX3lxTE00Znkta2FIdUhaeDRxN1V0Slo2NWtKdm9zYjZBdl9VRkRmS2tSdkNOdFc1QkRCR2dEV3ZyQkdxTGZEenV1TWlNSmdRamlaZVFIYmQ3Zm4tX0JIM1FTS29nS3ZjXzM5NTVTemlWUlpLMGVoRHFTWHVoNE5BdDFsc1NHOWZsYllTa3dYQzBWQjJ4UF9zeVVEMlZ1bUsta1RnN2tER0NzZjMxRGQ5dHZpR3pLcFE4Y3RJeFQzQjU2YXc?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
+      }
+    ],
+    "en:1": [
+      {
+        "title": "Dates confirmed for Proteas’ WTC27 series against Sri Lanka - ICC",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUndoUjJ1Qjg5UDE1UnhXNGVNOWRUcjVMV1hLSlVpbHVITl9IbTBIWmMxNzk2azRqTGp0V2drdVl1MVBEMWRZVWtXdDh0c0ZMVExMX1dheE1lRDdGaHpqT2k3TDVvQ2U5SnZhUDAxTEdQV21ZbEtUcHRMdDI1YzROWnJxR0p6NGdoZno4bm0xMVF0V1ozVHNvWG5HOGlsYVl5b2VJYVNSSW5NcUtPT0QybmRmZDlYazZqeG0ybkxsR3h6YlRVOEE?oc=5",
+        "source": "ICC",
+        "pubDate": "Thu, 17 Dec 2026 00:07:21 GMT",
+        "ts": 1797466041000
+      },
+      {
+        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+        "source": "BBC",
+        "pubDate": "Fri, 11 Dec 2026 17:03:26 GMT",
+        "ts": 1797008606000
+      },
+      {
+        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
+        "source": "Howl.Link",
+        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
+        "ts": 1797483504000
+      },
+      {
+        "title": "Sri Lanka steps up maritime engagement with China, discusses security cooperation - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdUo0aXhwa0dYMF9DWXVHQmhYcHlFZWlkSk16QU9hVEdFVldCTGIxUHNjamd3TTFHUWxyVC1jUGxQSUJhRi13N1dyZEJIcjI1S3pFeTZ4b0dJYnhBX3RoaHJWQzFadmtaY0daZFUxZ0UwUGRDV3dYVm1lLWtsdFJSUDdEQS1OTUotLXN1LWQzQWVZZXJYS05WakNYRHZEVzI3N1ZXcjJBT3NvaGpPZXEyV2FaNWxUYkVrckl2ckV6ekdvdmpMb0czTXVlVkhvYzRTbmJPNUk2U0ZhODNQU0VWVGhKeGViQThNUmtTUHN4ejR0SXJz0gH6AUFVX3lxTE84QkY1NzRlV0JJdTkySFNtUkJ6NjR1MGwzcU9RNGVVSjdmYTNIRUxOaDVSVUg1dGZLZkdOaW9GSjhYY2NWSVVkVXlXLWdWTHR3MTlmWUVSenNRMHRLWllrYmNpdnppeVNMbVdTOThsSGk0UlV6SHJzSVEzN1EyWjF2bHNqa1pfT3UtTkNLRkFoZHJvZlB0NEVibUpDVnRldGp1Njd5OTM3TkJtYzV1clZFQkI5Z1R6bGpmYkVsSVlDSHFqczhPREQ5TkoyV0tVQS1qVDJxcUhjaDdOSVN4Y1JJalRtLXY2RGhaaFdEcWZCRURQbWFSMU0zY3c?oc=5",
+        "source": "The Times of India",
+        "pubDate": "Wed, 16 Dec 2026 16:29:00 GMT",
+        "ts": 1797438540000
+      },
+      {
+        "title": "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory - The Straits Times",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEZrMzZQeHFqVVVyZjJKOFpwbUp5RlF2SngwTVJhZXRwQ1M1UUJEWnlJdElqZFBqNklvMjR5NWpWYmVKdWxhVHZzTVdRSGl3Q0luVzlCWTBQSzVlS3VzRmVCaXhfZHBkVEp4cExLZmlHODRMMjZrYUhjb19JTUF5aXZCelUxS0kyWk5OcHdDX2J1Rmdsd1Qwdjd5MnRsVVRSOUp3V3lidW1xUUpoU3dHbXZZQlNXQTA?oc=5",
+        "source": "The Straits Times",
+        "pubDate": "Thu, 17 Dec 2026 05:33:00 GMT",
+        "ts": 1797485580000
+      },
+      {
+        "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
+        "ts": 1783666800000
+      },
+      {
+        "title": "1st Time In History: Rohit Sharma Achieves Sensational Feat, Breaks World Record Against Sri Lanka - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTEN6MXI1b3p5TFZuZTg5QkYxaVFjNEtsenEteDJ2Uk1xWjFMRkdyUlFjVG5Ub2Frck5ReVZ0VnZIU1BQRlg3bEFYcFhmSkMxWEUyOWZaRVNwcENmQzl2Z0Q2RkRncWVkVS1nSnp1UEZtUmlzY1ZlS0JaT2FtS0N2U1Rfc3RVWHpGRnFyQy1RN3ZBQ2pvUlVrRVdtLWZtVmJLdEd5QkkxSWtpMTA4YjJOc2FXaGo1b2RCY0Rjd2ZyVklwT3Q0UzFOTFY2TUhhajVJLUxqYnJHUlVGZmRBVjZabjF2WDZ3OENoQ1NIQw?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Thu, 17 Dec 2026 04:52:14 GMT",
+        "ts": 1797483134000
+      },
+      {
+        "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
+        "source": "Nature World News",
+        "pubDate": "Tue, 08 Dec 2026 18:31:45 GMT",
+        "ts": 1796754705000
+      },
+      {
+        "title": "Global experts gather in Sri Lanka for historic first World Congress on Snakes - Mongabay",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkRZVmZFazBMSU1ZMlJOV01heHJYR3F0blNHbVpmN2tnakN1V2JoclhEYVJkMzVlS3lhaXpXejduNE5FT1V2ZFdONUZ0MkRsMUJMNVZxVWI1YUxOR2xxMkRJZXIwMjZYS1NRUzVYMUUtN25WNVhUMzVRMlpRejZPdzhCazN0ZGg4TU92cWR0aGQyVHJ0RHVDR2ZzQ2twQmhFd1hvYlBsZkgzUDVIWkpqelVHY9IBuAFBVV95cUxPQ3V6UlE2WEp1eDR1MkJkR2tyS2U4MW5neHRWaS0tQUZQVnJkUGZCUFhDZ0pJR2V4WHFLNk5iY3F0VTJHcGZmS3BNZXplNUNab1BsQ0stS1BRX1RqWklzWm5UZ0tzZk1qdzdCWWc4dTBLa0ZiOFRqbFRleEMxai1Ld0pQaUk2aHBtWk5BaTlCckNDMWhsZEoxWHdTTjVNczRUSUpOTzdqakI4X0ZEUVhMZjd5bHZSUkIw?oc=5",
+        "source": "Mongabay",
+        "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "ts": 1790751600000
+      },
+      {
+        "title": "Sri Lanka to decide on fresh IMF programme within two weeks: Dissanayake | Hindustan Times - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUlExalVQWEVxQTRjU0NMTkR4SUNNbldPTDZrZDdLT1BxUTR6cmhjLVFqZDlpUlIxMDZQTFpwbjhtckVjeXNManR3dWtPRjNSMC1LRV8wOWpXRHlwMDNZWm9samtfM2Z0UUpwc3VyanVFSHdSR09LdklnTV9iVVRmbWJBN2pnZFcyd0kxakVaSzFVaGFUc3NjU25wSlpjZ2FHQll3aHJLWWVmZVpOQVVNLXRsQ1ZNekZmd0ZheGlOOF9VVUdyWGlkS0lOLTZ5ZkZwN3B1TlZHeXlYUdIB3wFBVV95cUxOc1drbFdpWHpkWUt6NlZMNFo2V3ZBY1lncVhtRUt0UGdTU3YtaWNEaVhqS3NWN1dCRlhXcjRHVUhhRjRXTmV1WVpYQnZLQnl4Uk5ONDU2ZnYwS0tkYURZMnREbWhJYzV2UFdWUmlpLUlJcHBsQ1lsOW90VjZxNWx3VVBpYUNUbWhvWGJxYU9wNi1oVmtOT1RGX0NrVk9QSlUtRk12WkV3VUI3Y0l6dWVMU0ROQlVOczh5WFcyVUJoVXF2OFhucjZ6YWM4MWxtbmhfeUdVdksxWGpfclZabzhF?oc=5",
+        "source": "Hindustan Times",
+        "pubDate": "Mon, 14 Dec 2026 18:39:01 GMT",
+        "ts": 1797273541000
+      }
+    ],
+    "en:2": [],
+    "en:3": [
+      {
+        "title": "YSALI Workshop Explores Digital Infrastructure and Technology - University of Nebraska at Omaha",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWEJrUWxTNzhXcS01NDVwbmRwT0FuTWU0VmkxUnhZRm1pY1kxT21kRW41aV9UMGNQN0hQUzRmUkFNVy1OMEtzdTZweW9fRmNrenJmWGZIWnpnZzE0eS1FYjhIQnEzNS04eGRXcGlzbjRsZWx6czl2aXptdkNGOFl4Z3FiQVBCU05qdTRLRjVuZFo2WndheUw4WG1pSlVzMVM5SEt6NDNn?oc=5",
+        "source": "University of Nebraska at Omaha",
+        "pubDate": "Fri, 11 Dec 2026 16:59:14 GMT",
+        "ts": 1797008354000
+      },
+      {
+        "title": "Quality Higher Education Is Key to Jobs and Prosperity: Here Is How Sri Lanka Did it - World Bank Group",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVdHNU1UQ1RycG5lQlhQd28yY3puSFBkOXhxeXAtZGN3c3pybElCVUVGaGFneXBrYzNfcnAxbmlLWjJsY3BUdGRoNEFhMkJjbzJVUjAzOE9udnhhT1djelZmZVV2Y0NfUjFjU3VrcWhfSUxfRkxHYmJqOFFsdGI3b1ptRmtRa1g0UHJOMHhWaV9XN1NUZ1lhTzFUSlBJb1lYdlpuUEdjOGFHNG5SV1VPTWNoNmhFVHpIZWtteEZXUHBvOWlVRFBzd2pfNA?oc=5",
+        "source": "World Bank Group",
+        "pubDate": "Fri, 08 May 2026 06:35:47 GMT",
+        "ts": 1778222147000
+      },
+      {
+        "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVHRZWFRjS1JUSUFfS2ZMTDF2VGp5ekFlaUJ4NzA4ZHVBZTN6dnJoQU5Ha1d4Y3lzeFNoYWtQQ0hKREdMeldGbS1HYm55anVkZW1pSEJGOF9EYTdNU0FWRGpwY1VtcVhfX1dGTXc2dDY1RHhxb3B0ekItQS1vOGJGaTJjZTNwcHFzUGtWY2FUeU1Pc0FON1V6ZHhJTXh0c0NsRUhjZFQ1RkVOLVdEaV80NzNXSkFtUGt4Q3l3ZnNlTjR4VFFnckEtbjVpWHkxaDNtMURmcUplZ3NxTW8?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Mon, 14 Dec 2026 03:49:53 GMT",
+        "ts": 1797220193000
+      },
+      {
+        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
+        "source": "WION",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
+      },
+      {
+        "title": "Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust - Daily FT",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ09CN0dsRmp2TFd6eWJtYWQ1SU5IUTRXTlI4a3FhcHBmQmhTVUJPbmo2ZWUteXItX1lkRm45Q2xxRWY0SUVyaEx2bHRqV2JjQTJhcGoyY3IzZWxNM2ZmbHBxSE4xeVFVQnJ1aFc5el9lUm5HNFdrQ3BiZG1YM1JkZ0c3MzVPWnZUWGdKWFhvaHhYa01ZeUNybWVsWnlZY2E0UzBJRnlhTWlnNGZaSlU1clhFYmhpeUpHaHJ3a3JSYw?oc=5",
+        "source": "Daily FT",
+        "pubDate": "Wed, 16 Dec 2026 23:24:03 GMT",
+        "ts": 1797463443000
+      },
+      {
+        "title": "Intex Partners with Sri Lanka Cricket Once Again, Marks Sixth International Cricket Association in 2026 - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHA2bm1qbUJVQ0ZuTThSczV1bGhIc2RsY0U0bkFKRE9PQ2h1a3dNMUJfdV82NEY5bm94WlVXR21jdDk4THNEQXphSndpVzA4a292RkdtNGlIZE4zVVpPOC1mdGE3dGNPVnRLdFZHX2tZVEkzeTBPZmdpYVd3OFJEdzlQd2RtUmpNTXRhYWhmZnlnVFl6SXdndVl0S1JlTEFqMWQzYWh4dW9RUXNrclVQNFo4VkV4RDN6NjIweV9TX1JMMFdNX0FlY3Z6akdXOFVES3N3Q3pOVXUzd3RxeTQ1M1ZqNkd4R2w1ZEE?oc=5",
+        "source": "ANI News",
+        "pubDate": "Mon, 14 Dec 2026 12:30:47 GMT",
+        "ts": 1797251447000
+      },
+      {
+        "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVDB3Q3NXd0szUU15dXpseGczb21tWTZrY2NoaF9tcldvUV9JVjU3Nk5QSlJCR1Fqd3kxSHNraHlFbXJBS0xNaEZVMHpqMGEyeGctUzczTXBQQVJpQjA4ZkdhWER2OXFIWlF3dzU2U29UU3Z3cVhaUVJ2M1dndFVVSkx4XzhHejh2RGw5OGRhWlQ0dTVSVGY0MHlCaDdteXRpdFZseTVDa0sxcG9PVVZYd0MxV2pFLWxrVVpTeVNiSkVfV1Y2UGZfQmdKQdIB0gFBVV95cUxOc1VfZ0V2X1N3bC1tMjB4STF5UGNIMzA4S08wbnQ2VTNJZE55eG54RWY1N0F3bnlPenRYZTdFVVo1SV91UVdoOEdHWDYxT0tpQU1vazdvWlJXLW5SRXJwUkRja1FUSl9rYXVxalFSNWtyMzc5d1ExRHJBaENkanUxT2pRdlV5dVRiUzBQbUUzS1hiR0lLUldkN29NVHdHQVA5VjVPSnFUdWZwZWw2SnZTOW5pdnU1M3dXUWVObUVZZExxQnlhdkdFLXBGX2dPRW5WX3c?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Thu, 10 Dec 2026 12:06:41 GMT",
+        "ts": 1796904401000
+      },
+      {
+        "title": "National Innovation Index Framework (SLINDEX) launched - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zUW81Q1JZejRBUV9QZko4Znctd1kxdXpKc1dKdm9fUnFQeHMtT1ZLemN3SFhRanlRZWxYWFA4ZU55bUJIV05PMzRSUGR3SXIyS3lEeEYyU0VwMjhsVnNwZlJkeWJaQ3RRbExnZXZlUXdjN2QwZ1RxaWwwYw?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Thu, 17 Dec 2026 03:00:00 GMT",
+        "ts": 1797476400000
+      },
+      {
+        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
+        "source": "Organiser",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "ts": 1793343600000
+      },
+      {
+        "title": "Sri Lanka, BIMSTEC Secretariat agree on establishing technology transfer facility - daily-sun.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGZjXzNXYTFoS1IxcmkwMUVsZks1M1J6LVNjZlJwcjgyUU91U0ZEZUZFUDB1Mjl4dzZQWjZMeGRFT2pSZVY0bXVvZ25TQ1B4c21KVkJwTFpqQlk5blNEcjNiNV9hN2VpYkJXcm83SklWZGRwTWtNTU9JUXZpZ0V6RkFSTy1IUXp0R3VwRHNxNUpuMUJDdEJBa0RXc2l4Z3JXV3oydzEtc0piS0REN28tT2Z5RXByMXNuUlAtS1lzUjliZw?oc=5",
+        "source": "daily-sun.com",
+        "pubDate": "Sun, 13 Sep 2026 07:00:00 GMT",
+        "ts": 1789282800000
+      }
+    ],
+    "en:4": [
+      {
+        "title": "Press article: McLarens Apex Racing on the podium at Sri Lanka’s first 24-hour karting race - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UelhvRUxkaHI1bkQtRll5UDRrT1FTVGc2Rm5hV2lDWjZST0p6UnZVd0tnN1pXWnY2VzVV?oc=5",
+        "source": "Howl.Link",
+        "pubDate": "Thu, 17 Dec 2026 06:09:22 GMT",
+        "ts": 1797487762000
+      },
+      {
+        "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper - Magzter",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjdFNU9sc0RIbDNCcUY1U0FXLTE0VUVaalJfVHZoUy0wQ3hHWk1QSThPZ09xLTNRUC0yNndPbURtODEtWHFyNFFDOUF1SHNxU1gxZ21xd3JFWS1Jb1VobnRpTFBqd1pjNFNKVTZtTVRUMGR0N3pOWGJ0TndXM25uUGtUekZOOFJvMXZwSFhDazZSeTh1blZ6VllFX1ZSVllrOWRTcmFpeUZYUmNMU0tvRnlzdVhscnVnLUF6MnNVUQ?oc=5",
+        "source": "Magzter",
+        "pubDate": "Tue, 15 Dec 2026 05:58:39 GMT",
+        "ts": 1797314319000
+      },
+      {
+        "title": "Revival of the Past: Sri Lanka’s Unfinished Business in Parliament - Daily Sun",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OUlE1eXVKQWtrX3VqN1dMTFNFUVdhTGRPcGhRRFA3ellEOHIwTUg2WkZkeXJYQXNJZmpsNkJlcTR5WVA0NGNha3dpMkFSVmJmVmc?oc=5",
+        "source": "Daily Sun",
+        "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "ts": 1797357600000
+      },
+      {
+        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
+        "source": "Howl.Link",
+        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
+        "ts": 1797483504000
+      },
+      {
+        "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
+        "source": "CNN",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
+      },
+      {
+        "title": "Hamilton wins US bond ruling against Sri Lanka - Daily Mirror - Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTG53NGtHb1JwbUhVNUR6VUpzZ1R6d1JsN2dTYmRMZ1JtWnlha2x5VWFGcEhOaHplRnltb2ljRUoxWHI5dEt1QXh3XzRDdlNId0UzR0VkcnJYZ1VXQlNGYzZMbVktSUYzUkRuR3ZhNHFTWEY2eXJfYzZRbUZPTUM3V0RPQjRiWGZXc2QtNk96eHZvQUtTRi1TbA?oc=5",
+        "source": "Daily Mirror - Sri Lanka",
+        "pubDate": "Thu, 17 Dec 2026 06:30:00 GMT",
+        "ts": 1797489000000
+      },
+      {
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
+      },
+      {
+        "title": "Akbar Brothers brings a Century of Ceylon Tea Heritage to Sri Lanka Expo 2027 - Newswire",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN195TW5ZRGpGUDlJaVFqZlNQd0gxSGlTSDhZazlMRzVHdG9ZNVFiQ180VHRKbXIzVzJLN2pYS3VkR3U3WGgtRzV1X0p6eHJBX0MxdHU1MV9HNmhJLUwwb21CSUFRckFybDBMZ29uTW9ER2ZyaWY5c1htLUVVOFZwWTkxa1VvM184VUdYUUlqeVNoc3l1T3VFSWRZNmpkWUpueDNaY1lFQTlMZklQdVBNdQ?oc=5",
+        "source": "Newswire",
+        "pubDate": "Thu, 17 Dec 2026 05:10:01 GMT",
+        "ts": 1797484201000
+      },
+      {
+        "title": "BizWatch Introduces Sri Lanka’s First ‘Talking Biz Magazine’ Concept to Transform Business Storytelling - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHdyWXl3bmRZWGFUZ1N3MF9yOWl5aHlvamhfdnZQS3ZwWVVwcWU4cEI3dzNVT01nelBadkc0a2VGaDZDd0xQa3JIS21jMnJvQmVuVkZsV1dTRE44ZU1YeXREdGQzWnB4S3BwcWxXZ3RtS200WVY5aTQtYTh5WHRkM24zY3kyWnZIQ3ZMZUdZSHpQTjhla0Q5ckk3N3dnbTk5SWdCWlA1cnI3N3hZR3pkRFRNc1lESGtTS19kQWFxSGh4QVJVTzBUSGlQZW1WdTJOLUNyRg?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Wed, 16 Dec 2026 10:38:00 GMT",
+        "ts": 1797417480000
+      },
+      {
+        "title": "Sri Lanka Invites Georgian Businesses to Explore Trade and Investment Opportunities at SLEXPO 2027 - Ministry of Foreign Affairs, Foreign Employment &amp; Tourism",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTJlNHVkRVMtSWpvMHEtS1dFWGF6aUlsY3YzZ2kyX3BYSnRKR05XNEdSdlNTTFh0Z1p3ZURXelh1RlE4R1prVndNZUg0eWZndnlqdjdybThVTHNkZkw3ZjFoeFJnOFVUYmlmM0hSLXR6SHloUzUzMmNNR0E0MlR0eVZIbGZKaDQ5RXpwWjJHcWNwY19fNEwxZlBLYzhDamZHMnZDMXRJQnpWR2d2UkNDSXBrSUpJdXNrRGtmTXN3RQ?oc=5",
+        "source": "Ministry of Foreign Affairs, Foreign Employment &amp; Tourism",
+        "pubDate": "Fri, 11 Dec 2026 13:13:38 GMT",
+        "ts": 1796994818000
+      }
+    ],
+    "en:5": [
+      {
+        "title": "Sri Lanka’s Growing Entertainment Scene: Streaming, Music Festivals, and Digital Culture - Substream Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUNJVzdHMFpSWkp3SlRLdUhSMl9BNGxvWkVORmJMc2hJTFBNT3g5NXFhdHhSckJsdzBGQXc4NFB3RTlOQi1OUzBxM2x0T0h2enJCeGhoMHhqT2twV3pRblRDMjVzVGRWYy1aTHV3c2FFSloyRmZ6Nmk2QThIQ1oteFNoVV8xdEpQR1BIQ0t3N3YtOHVmLXY3YzZQTGQ3cF9heWxMR1lJRjJBZW90MloySDdtMlJFcTdiTHFWRnJMdG0?oc=5",
+        "source": "Substream Magazine",
+        "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT",
+        "ts": 1782975600000
+      },
+      {
+        "title": "Sri Lanka’s Biggest Christmas Show: Australian Circus Spectacular ‘Once Upon a Christmas’ Lands at City of Dreams This December - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVWEwVVJOdTBvZU52YjRKRjZXTmxTMjVxR0hjUnhTS2J0cWpsRVZTMmxBa0RfMFYxdUhkblpJM3VGRHdpZmI1RF81Y01KRjEzTFJ5VVV2aS1pdUR3bVhUV0c2SnZ5VkpQb2RqUzF0aGx3SWVzMVF3VDIxUExDUnU0VTYzNmNpWEhPdmtYVHJIRzVKOTl1OXNTaWU3MDhVSTdMbnJYSklxVk0xTm9idkFPQzJ1aWNsYmxoSTJCMmExaUUwb25wNHdxbndvcWNyV3MzQlpObzJsWXM2cU0yZFBiSVJBWDdCdm5YZU5rcDhaSlc3aG9KSU5NWGhzeVluM3Jkamhn?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "ts": 1796112000000
+      },
+      {
+        "title": "Dancing Through the Decades returns to City of Dreams Sri Lanka this New Year’s Eve - Newswire",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXN5X0RtOEE3RlFNbVFKbC1hYUZGLXQwTWhrOGdpckdjX05LYUZPbWM2azB0aGZuSWRqUFNmNXpTUmhyVVhOSFZEZ0JsVlJvcDN5ZEJLd3VScjduQnNEWGhBUUtHVGMwX3QyTW03SEJGTklWSTVNNjFqUjFSNmZYdUtySHJ0ZW85QXh5OEVCWUczMnRnR3dwaFkzeHplYnZQS0R0LVFXQmZobUNNZmYwQlpZcVd1RDA?oc=5",
+        "source": "Newswire",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "ts": 1795420800000
+      },
+      {
+        "title": "SriLankan Airlines reclaims APEX entertainment award and keeps four-star rating - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUw5b2xlRW1jYjFmUEotakFEdFpfWTVwQU9WT1hicjBwbFpVMThham84VUtMUHVacU1KVTFpcUs1allrYXVZZTAtSHIyenFfbTRWVl9aWVRxOFRteFR3NFN2VjVhUVpGTWVIWkRvbG41X19vbFU3b0ZaenRkSGs1RXhKQVJPbGtXOVgwTDhiR3NqclY0cF92emhlbld1djA?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "ts": 1795420800000
+      },
+      {
+        "title": "City Of Dreams Sri Lanka: Building South Asia’s Entertainment Hub - EconomyNext",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVQNGd1OW5XYU1ZNk1mSnZ0NEdyR01IQll0NUxQekcxaTdNOWhlSUZWakpDeGhqSVRwOWVfVFp3OFZQVF9QaHBtODBXTUgwdzNxVDlDeVhMTWR0Qkh0VmFyWXhHUjNtRDc5VTZiYlBXeUlyVEVPVzVnN2V5NElJRGdoNkplOUozXzBDWDIwZVM4dHIyX2tudkRLeXctclB4Qnc?oc=5",
+        "source": "EconomyNext",
+        "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
+        "ts": 1789628400000
+      },
+      {
+        "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
+        "source": "Focus Gaming News",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "ts": 1792134000000
+      },
+      {
+        "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnNrVjd0YmF1Nk42dDZ0bWNUV3pjRkpMVmdlT3V0REltVmc0THRTa0RfYVFra1NzendRV2FQcXdxaVZTWl83WVFKNThXSWtUdTZVU0I0bGlaNUhpZm9LbHlpbG5SYTY4Q2tiTGpiSnJESDl4bTRLOEMyTzdRV0VxU0Zxek1fWmdLWmlvZXNUbm1DM21iV0w4YVRJaUlRWkRYanIxVktLSQ?oc=5",
+        "source": "World Casino News",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "ts": 1792134000000
+      },
+      {
+        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
+        "ts": 1786258800000
+      },
+      {
+        "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX210SEU3V0RiOFhvZmlJVTZxMTViZUhzXzk2SDliVndpNUcxUUI4UW9iMmtwR2JkN0J4QkM2Zjl4LUJpZC1YX0FvQk9RSGpJbDE5cWpoTGNaZERUMGVkZll1SWRybVpCZ3hIelBSVzlVVXY0VjJZWWwyczNkbm9tSFF0TmU4NHBGSUZpemQtT01XTld2a09QUnlldFZkZFZuQnRMYXZHU09BYnFhTkZfNi1MbmdtLXlZYWc?oc=5",
+        "source": "Newsfirst.",
+        "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
+        "ts": 1794643200000
+      },
+      {
+        "title": "Licensing system for music royalties temporarily suspended - Sri Lanka Mirror",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFBJSjRBNm5VdUp1SlAxeDVHem4wT0JHX0Z0WU1nSl9PcFF2ekVxSFQ0NkVkVV82cnAtSGxtczhHWmlGRXRybWd5eFROQ2pIUC1waFdNbzA0eUZfTUpQU200Z3RTQm5sSXBxaVktTUk5VWZtZHFFYTZZYmRCNC1IcENxd056LVVRS0x1TDVtbFN4TnJDMDlhbzJ2elllNU8tblIwdkw2OUVibDA1WlZv?oc=5",
+        "source": "Sri Lanka Mirror",
+        "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
+        "ts": 1790578800000
+      }
+    ],
+    "si:0": [
+      {
+        "title": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata sign Stokes - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWJ6Z2I4Y3VVcS10Z3FXZElzS2pxWkdUR3gwX2tKUVdHVUtLMFNkcG5kU2t4MktWcVgtY2lOM1BSekFPN0hHWUVEVXpIWVM2RUZkbU10bjFjYV9GaUx5MEZUdmh0a3FsNmN4Z3FBSHIyQk56ZXAwRGVzT1RDQ2tYeTZtV2tDM2w2Z2UybkYyb0xuMDdycXN6VHE0ZmZsVFJfSk1XQkVhOTJxcEZ0Vm5RTmVpOW1COGtsclE?oc=5",
+        "source": "Reuters",
+        "pubDate": "Wed, 16 Dec 2026 11:33:59 GMT",
+        "ts": 1797420839000
+      },
+      {
+        "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "source": "Bloomberg.com",
+        "pubDate": "Wed, 16 Dec 2026 03:33:00 GMT",
+        "ts": 1797391980000
+      },
+      {
+        "title": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Wed, 16 Dec 2026 08:30:22 GMT",
+        "ts": 1797409822000
+      },
+      {
+        "title": "'Dew is no excuse': India's coach on Sri Lanka defeat - Rediff.com",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlJDZmJXMllKR3IzdjVuYVp5OG83Tk9iOHdpSGw0dVFOSW1qUWloRlhHd21Mb3FSZnotbEU5NWpJN3pWU0lSSGljcDBzNzg1RzNHYnhUdVM5NWJwUXk1UHJYZk8xQmV1V21EZGVoa054SElqT1NNY0VMX0FzeDlLQy1FVlZobTZfZTMtbjFDUGYza2N0OTdyZlAtM3gxS1FCUlHSAaQBQVVfeXFMT0VYVlp1TnRBWTlveV9KQ3F6aE1RZnVCUEZDR3U2YjA1SlVNRjZFNExUdmhQNzlrcUp3RC0yNzlYQ0ZvT0VxVExRSHgxNUU0R1NWNTRUNi1OOVZsbjhPMW5VY3NicXJmVjgzbGpsdFpERXNwRGx2SkUxSWYtcEVhaThBM1VNLWFUUkx2Ny1maXd2V0pVcXNoMWdCRlNKNkh5Yjc2dHk?oc=5",
+        "source": "Rediff.com",
+        "pubDate": "Sun, 13 Dec 2026 18:52:24 GMT",
+        "ts": 1797187944000
+      },
+      {
+        "title": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw?oc=5",
+        "source": "Bloomberg.com",
+        "pubDate": "Tue, 15 Dec 2026 13:41:56 GMT",
+        "ts": 1797342116000
+      },
+      {
+        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+        "source": "BBC",
+        "pubDate": "Fri, 11 Dec 2026 17:03:26 GMT",
+        "ts": 1797008606000
+      },
+      {
+        "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death - The Japan Times",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXpiT2xKbTEwampzM25FT0N3b21EMTJiN0pBLUk0b0xLYjNBT19aS3UxTjl0MG5HNHJYMlVRNzFUalU4QlluelRGX2pNRVJKSEdJMVVVMlVXdnBLenQtWDYyQjZZaWNVZl9vb3EtdWVIUnQ1eU1yaER2SlZRcnM2M193T0hDRXFYLW0tVTd4T2ZIVWJjQUd3ZEtVZmw?oc=5",
+        "source": "The Japan Times",
+        "pubDate": "Fri, 11 Dec 2026 08:41:00 GMT",
+        "ts": 1796978460000
+      },
+      {
+        "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg4TG9pNTJCUFhKOTlmV0NTblI1SGF1QkFxcG14OVA4eWhzSUEwXzduRnZsbDVxVkg1Q055c3FxWHFGei15OHZXSVJ6MFI0MDVYdEZyeWtLZ2dQRXFQMmJrT1RkM29FSTBPaEZCamhZMmdlaXR2NVNYZ0c5aWwyTEpVT09BaV9UN3RuUWNXNW1GUjFOVUdMNF81Y19rOGpscDZpWnRSQkpJcElocU1rcDVzaFNqelVJQTNONnlHcw?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
+      },
+      {
+        "title": "Murder suspect crashes into elephant while fleeing police in Sri Lanka - CBS News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZW1icFFyUHlJOEdUQk05OVBUbl9qVkdoRU5ibEJzMjlsZ3dqZlNJaVBrUG1WZzloTVBkQ3gtLUthenNsbm05OGZocFJlcTg2dUk3M0dVTVNDT1NqRzFuZEZKT3U3Q21mMzJlMWRRYTRSVzFrUjZFQ0lEekxrZW96WEduQkVNV1NvR3lGRFh6Zw?oc=5",
+        "source": "CBS News",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "ts": 1795766400000
+      },
+      {
+        "title": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDg0RERYTk96TnNVYUFfNjlNT2VDV3FsZV9GaEFCeGVKN2FOMmNnOFppVzBaM0VHcGJYcGtaZk1adU1GUnByQ1hsc3U4OWZKcVB6X3ZOcDhZZmxrMnZKM2lQZUpMSU44UGFaVGFPaGFkbVV2V0pCVnVNenZNcHNTOWc2Y0F1a1FVN3hlelZQMExoUk5XV09sUm5KdGdTTndfbHh6a3J2RjBFeXBoNVdQcl9mOGNrOW9s0gG-AUFVX3lxTE00Znkta2FIdUhaeDRxN1V0Slo2NWtKdm9zYjZBdl9VRkRmS2tSdkNOdFc1QkRCR2dEV3ZyQkdxTGZEenV1TWlNSmdRamlaZVFIYmQ3Zm4tX0JIM1FTS29nS3ZjXzM5NTVTemlWUlpLMGVoRHFTWHVoNE5BdDFsc1NHOWZsYllTa3dYQzBWQjJ4UF9zeVVEMlZ1bUsta1RnN2tER0NzZjMxRGQ5dHZpR3pLcFE4Y3RJeFQzQjU2YXc?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
       }
     ],
     "si:1": [
@@ -464,18 +464,18 @@
         "ts": 1797438540000
       },
       {
+        "title": "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory - The Straits Times",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEZrMzZQeHFqVVVyZjJKOFpwbUp5RlF2SngwTVJhZXRwQ1M1UUJEWnlJdElqZFBqNklvMjR5NWpWYmVKdWxhVHZzTVdRSGl3Q0luVzlCWTBQSzVlS3VzRmVCaXhfZHBkVEp4cExLZmlHODRMMjZrYUhjb19JTUF5aXZCelUxS0kyWk5OcHdDX2J1Rmdsd1Qwdjd5MnRsVVRSOUp3V3lidW1xUUpoU3dHbXZZQlNXQTA?oc=5",
+        "source": "The Straits Times",
+        "pubDate": "Thu, 17 Dec 2026 05:33:00 GMT",
+        "ts": 1797485580000
+      },
+      {
         "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRVlkSkdNUnItRjlkU1JYS18zS3B2MDJkcl9DMTF3dkhsM3A4ZnY2QTZ2U0VVMWwzS0JxWWxqTTJPWTJ5UDhhSkI3LVVHbkRhT2J2b0kxWQ?oc=5",
         "source": "UN News",
         "pubDate": "Fri, 10 Jul 2026 07:00:00 GMT",
         "ts": 1783666800000
-      },
-      {
-        "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
-        "source": "Nature World News",
-        "pubDate": "Tue, 08 Dec 2026 18:31:45 GMT",
-        "ts": 1796754705000
       },
       {
         "title": "1st Time In History: Rohit Sharma Achieves Sensational Feat, Breaks World Record Against Sri Lanka - NDTV Sports",
@@ -485,11 +485,11 @@
         "ts": 1797483134000
       },
       {
-        "title": "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory - The Straits Times",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEZrMzZQeHFqVVVyZjJKOFpwbUp5RlF2SngwTVJhZXRwQ1M1UUJEWnlJdElqZFBqNklvMjR5NWpWYmVKdWxhVHZzTVdRSGl3Q0luVzlCWTBQSzVlS3VzRmVCaXhfZHBkVEp4cExLZmlHODRMMjZrYUhjb19JTUF5aXZCelUxS0kyWk5OcHdDX2J1Rmdsd1Qwdjd5MnRsVVRSOUp3V3lidW1xUUpoU3dHbXZZQlNXQTA?oc=5",
-        "source": "The Straits Times",
-        "pubDate": "Thu, 17 Dec 2026 05:33:00 GMT",
-        "ts": 1797485580000
+        "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
+        "source": "Nature World News",
+        "pubDate": "Tue, 08 Dec 2026 18:31:45 GMT",
+        "ts": 1796754705000
       },
       {
         "title": "Global experts gather in Sri Lanka for historic first World Congress on Snakes - Mongabay",
@@ -508,18 +508,18 @@
     ],
     "si:2": [
       {
-        "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Wed, 16 Dec 2026 08:30:22 GMT",
-        "ts": 1797409822000
-      },
-      {
         "title": "India Sri Lanka Cricket - Idaho Press",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWtqY25YSU5Ja2tpdFRoaU4xVjZrTnhyRm0wdGNjNERGSnNGRWhielhpT0NPemZvbHY0Q2owdFRRbW1CdE1zSVgxcERhUGE4WXZlVkhLVEMtM2luaDg1UGJUc1Vfc1k1TklMaFMyakU2N00xMElsU2JtVXh1WmlTOFFrUlVRbDRDZWIwcjhVRl9rb1ZLZXZBckoyN2VONE5LQUxSNkFuTm5wcDNOZHFkU0VrdUM?oc=5",
         "source": "Idaho Press",
         "pubDate": "Wed, 16 Dec 2026 11:07:57 GMT",
         "ts": 1797419277000
+      },
+      {
+        "title": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Wed, 16 Dec 2026 08:30:22 GMT",
+        "ts": 1797409822000
       },
       {
         "title": "India Sri Lanka Cricket - WV News",
@@ -529,11 +529,18 @@
         "ts": 1797418500000
       },
       {
+        "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkx2UUU0TEtMb1JUZkFFMlRKRzhERDhkRzNlYmlTcWZVV3ZwNDd1U05hQTQtVklfVW5CdndmZl9pUzlxTGk2VEFaOWU4X2pZUUJ5SHFWTEtncWM1eVpPbVMtem1KTjhSZzAtUmJBYmF3X0ZiNGVEeGFwMmxtWVlZbTc3ekdrZGo1bWQxaWtJMWUycTZYQUR6SFg2aXMyenFSbU5CNjlLdW1qX09iRGN2WkJ5V1JOaXpyb2RQU1hKMWVudEFidDlzQWdnZEtydWVqalVr?oc=5",
+        "source": "ESPN",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "ts": 1796630400000
+      },
+      {
         "title": "Virat Kohli, Gautam Gambhir Avoid Handshake After India's Big Win Over Sri Lanka. Watch - NDTV Sports",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0cxaVpkc1dLMUdKMEc0NUxuNXpQTEpMY1hNNEVtbkdvZFJBTGRZdVVVVV9vbC1rSzRWeG0zX0xFLVotV1BXZ3FKZmU5bVluRE1GQmM4TzB2eXpYa3JodGxGVEN1TE8tUVZJYjBFd2llNFdScGJUclEtOWVaTlNuc1ZVNVM3R21ZSFhJaFlvZXFia1RxQTBjV0NSeUs1dE1Sa0dTLU5TeDNfUGVNRmZ3SG9BeUFvWm45RXhxVmM5Vk42ejh2Z1dldDB6QjljZXc?oc=5",
         "source": "NDTV Sports",
-        "pubDate": "Thu, 17 Dec 2026 04:37:08 GMT",
-        "ts": 1797482228000
+        "pubDate": "Thu, 17 Dec 2026 01:35:50 GMT",
+        "ts": 1797471350000
       },
       {
         "title": "Where to watch India vs. Sri Lanka free live stream, TV channel, start time for 2nd ODI match - Yahoo Sports",
@@ -569,13 +576,6 @@
         "source": "Yahoo Sports",
         "pubDate": "Mon, 14 Dec 2026 06:28:00 GMT",
         "ts": 1797229680000
-      },
-      {
-        "title": "Rohit Sharma's Majestic 179 Helps India Level ODI Series With 96-Run Win Over Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGFuNVpPcUFJRjZ6TWFQR3BJb1FNdjY2U0U1dEczMV9DSXo1YTVQRTg1QTROWkRjcFhlREFuakV1LUZmbC1jMVRNY2pBc3RlY1JFMG9fWEh0NW9QTFpCbFl4X2RRNDMyMlhkTWVHSmgwMHJyMjA1YW1JUm5IR2pPODYzd1B3Mko0MExqZUY3am9VdllkalJfd0E3SHpGdHlEOEF3SDZhQXRFNE9vOVBYalN0WGh6ZXBuU2VNakJGbXdNSG1XVFI2WjZfQTdrZUVvS2FpNUptR0pXOGMyRUw0?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Wed, 16 Dec 2026 16:52:26 GMT",
-        "ts": 1797439946000
       }
     ],
     "si:3": [
@@ -587,6 +587,13 @@
         "ts": 1797008354000
       },
       {
+        "title": "Quality Higher Education Is Key to Jobs and Prosperity: Here Is How Sri Lanka Did it - World Bank Group",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVdHNU1UQ1RycG5lQlhQd28yY3puSFBkOXhxeXAtZGN3c3pybElCVUVGaGFneXBrYzNfcnAxbmlLWjJsY3BUdGRoNEFhMkJjbzJVUjAzOE9udnhhT1djelZmZVV2Y0NfUjFjU3VrcWhfSUxfRkxHYmJqOFFsdGI3b1ptRmtRa1g0UHJOMHhWaV9XN1NUZ1lhTzFUSlBJb1lYdlpuUEdjOGFHNG5SV1VPTWNoNmhFVHpIZWtteEZXUHBvOWlVRFBzd2pfNA?oc=5",
+        "source": "World Bank Group",
+        "pubDate": "Fri, 08 May 2026 06:35:47 GMT",
+        "ts": 1778222147000
+      },
+      {
         "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna - Colombo Gazette",
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVHRZWFRjS1JUSUFfS2ZMTDF2VGp5ekFlaUJ4NzA4ZHVBZTN6dnJoQU5Ha1d4Y3lzeFNoYWtQQ0hKREdMeldGbS1HYm55anVkZW1pSEJGOF9EYTdNU0FWRGpwY1VtcVhfX1dGTXc2dDY1RHhxb3B0ekItQS1vOGJGaTJjZTNwcHFzUGtWY2FUeU1Pc0FON1V6ZHhJTXh0c0NsRUhjZFQ1RkVOLVdEaV80NzNXSkFtUGt4Q3l3ZnNlTjR4VFFnckEtbjVpWHkxaDNtMURmcUplZ3NxTW8?oc=5",
         "source": "Colombo Gazette",
@@ -594,32 +601,18 @@
         "ts": 1797220193000
       },
       {
-        "title": "Triple Helix Sri Lanka report sets out recommendations across four key technology sectors - Daily FT",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVRqRENqNElfMl9kdGJpYXF5NThGUHE5M1VXU3RGcG1GU2FtNXBoWm9jZVF6eXNYRVh0UFcxRGhvNUp0MWFiWjM2a0ItZXhuQ3hNREpkZUVja0hMUDdzeDgzN1BjcTY2TXZfZGZNSXdleU5femZiRkVmWWtrVUFMamt6TWZVS1hrdXE0Z1VGcVk4YmVQcGdVUU5iZXRJVTBuQThRaG43QVZVQ1VCSVc1ZmZzb29GR2JRcEhCVEpELXd0aURL?oc=5",
+        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
+        "source": "WION",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
+      },
+      {
+        "title": "Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust - Daily FT",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ09CN0dsRmp2TFd6eWJtYWQ1SU5IUTRXTlI4a3FhcHBmQmhTVUJPbmo2ZWUteXItX1lkRm45Q2xxRWY0SUVyaEx2bHRqV2JjQTJhcGoyY3IzZWxNM2ZmbHBxSE4xeVFVQnJ1aFc5el9lUm5HNFdrQ3BiZG1YM1JkZ0c3MzVPWnZUWGdKWFhvaHhYa01ZeUNybWVsWnlZY2E0UzBJRnlhTWlnNGZaSlU1clhFYmhpeUpHaHJ3a3JSYw?oc=5",
         "source": "Daily FT",
-        "pubDate": "Fri, 11 Dec 2026 02:20:21 GMT",
-        "ts": 1796955621000
-      },
-      {
-        "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVDB3Q3NXd0szUU15dXpseGczb21tWTZrY2NoaF9tcldvUV9JVjU3Nk5QSlJCR1Fqd3kxSHNraHlFbXJBS0xNaEZVMHpqMGEyeGctUzczTXBQQVJpQjA4ZkdhWER2OXFIWlF3dzU2U29UU3Z3cVhaUVJ2M1dndFVVSkx4XzhHejh2RGw5OGRhWlQ0dTVSVGY0MHlCaDdteXRpdFZseTVDa0sxcG9PVVZYd0MxV2pFLWxrVVpTeVNiSkVfV1Y2UGZfQmdKQdIB0gFBVV95cUxOc1VfZ0V2X1N3bC1tMjB4STF5UGNIMzA4S08wbnQ2VTNJZE55eG54RWY1N0F3bnlPenRYZTdFVVo1SV91UVdoOEdHWDYxT0tpQU1vazdvWlJXLW5SRXJwUkRja1FUSl9rYXVxalFSNWtyMzc5d1ExRHJBaENkanUxT2pRdlV5dVRiUzBQbUUzS1hiR0lLUldkN29NVHdHQVA5VjVPSnFUdWZwZWw2SnZTOW5pdnU1M3dXUWVObUVZZExxQnlhdkdFLXBGX2dPRW5WX3c?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Thu, 10 Dec 2026 12:06:41 GMT",
-        "ts": 1796904401000
-      },
-      {
-        "title": "Indian fintech 86400 enters Sri Lanka partners local firms to expand digital payments infrastructure - The Week",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEdBMXlFeEVhU00zTmNBaWlfRWQxQXBpMzRENVFuQ0NKU25DWEJYVVhSTlVMWDFYTThBMzdIYkhDRWRVeVBjWXp5ckpwY29xZUtYVTZEZ2dsVkhBQ3JQVkNoaW40UWxwMjgxRk9XdVhsbllIZFd1SjZVWnNjLXVfaGVjbE9oVW1pR1ByUklEa3lYeFhLS3RxTlV1Q3NWY2JtbVFuRXZVdW45SGYxT2F5eDlEblp1MnJJLXp2VHJTamUyWGZ6c3ZxeVhjWE9LRVU1RFBwX2lXalBIRUJLc3dwcFlWNmpHUnZ5VFl4UnlJdl9IRTjSAfgBQVVfeXFMT1hIblh4WWZSUzJZX0tfYXBtaGJRMmR4aWZPaEFaaURPUXVyNFE5Nzl6ZHh6MEQ1cWhLcThsOG54b195YWpJRjI5Y3FOcm9NOE16ZkxxUXlKVmp0YzBDYWtQZ1ZTWmdJcTh0RlZPUlV0b0NHUVRNZ3pGMlpaclVrcWIxTTdmNmwxaDJ6MzN1YVJad3FvUDJhbmVCLXE3N0dFQVRPU29VWFR0X3BXUkpPcUF0WUxYNXpJUGlPb0VSMmxZa19aVThvX3c5UlBTYXVlNkZrZnJtZmp6a2IwZDJyRHdlT0lOMXJsWWN4WjY3Q0xZa0tPSnBHYWU?oc=5",
-        "source": "The Week",
-        "pubDate": "Tue, 15 Dec 2026 14:47:20 GMT",
-        "ts": 1797346040000
-      },
-      {
-        "title": "National Innovation Index Framework (SLINDEX) launched - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zUW81Q1JZejRBUV9QZko4Znctd1kxdXpKc1dKdm9fUnFQeHMtT1ZLemN3SFhRanlRZWxYWFA4ZU55bUJIV05PMzRSUGR3SXIyS3lEeEYyU0VwMjhsVnNwZlJkeWJaQ3RRbExnZXZlUXdjN2QwZ1RxaWwwYw?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Thu, 17 Dec 2026 03:00:00 GMT",
-        "ts": 1797476400000
+        "pubDate": "Wed, 16 Dec 2026 23:24:03 GMT",
+        "ts": 1797463443000
       },
       {
         "title": "Intex Partners with Sri Lanka Cricket Once Again, Marks Sixth International Cricket Association in 2026 - ANI News",
@@ -629,34 +622,41 @@
         "ts": 1797251447000
       },
       {
-        "title": "India in FTA talks with 6 countries, including Australia, Sri Lanka, Peru, Chile &amp; Israel: Commerce Ministry - DD News",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzFWTzVNc3cySHRTRkdPVEZLRzUzVktQbFFqcmNZa01mN3AtRVJRWTNjb0tFY056eUlidUF4cXpSZnlneVdTUm16ODcydnFCbnlLUTZGSTBNR2M2dkE1N29jazF2TnRQT3VhTGx3VEt4ODJMVzF6bk9sZEJkbHhVNEQ5X3pka1RwMzB1VV93Vll5OW5QZXhTT1ZoYl9KTC1OYzRGMDFIVWxUQTM1WktKVXVHTTRyMzRyWTNMTU9lQkNPQjF1Y1E?oc=5",
-        "source": "DD News",
-        "pubDate": "Tue, 15 Dec 2026 18:50:44 GMT",
-        "ts": 1797360644000
+        "title": "Infosys to implement Sri Lanka’s digital identity project Colombo - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVDB3Q3NXd0szUU15dXpseGczb21tWTZrY2NoaF9tcldvUV9JVjU3Nk5QSlJCR1Fqd3kxSHNraHlFbXJBS0xNaEZVMHpqMGEyeGctUzczTXBQQVJpQjA4ZkdhWER2OXFIWlF3dzU2U29UU3Z3cVhaUVJ2M1dndFVVSkx4XzhHejh2RGw5OGRhWlQ0dTVSVGY0MHlCaDdteXRpdFZseTVDa0sxcG9PVVZYd0MxV2pFLWxrVVpTeVNiSkVfV1Y2UGZfQmdKQdIB0gFBVV95cUxOc1VfZ0V2X1N3bC1tMjB4STF5UGNIMzA4S08wbnQ2VTNJZE55eG54RWY1N0F3bnlPenRYZTdFVVo1SV91UVdoOEdHWDYxT0tpQU1vazdvWlJXLW5SRXJwUkRja1FUSl9rYXVxalFSNWtyMzc5d1ExRHJBaENkanUxT2pRdlV5dVRiUzBQbUUzS1hiR0lLUldkN29NVHdHQVA5VjVPSnFUdWZwZWw2SnZTOW5pdnU1M3dXUWVObUVZZExxQnlhdkdFLXBGX2dPRW5WX3c?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Thu, 10 Dec 2026 12:06:41 GMT",
+        "ts": 1796904401000
       },
       {
-        "title": "WIA Systems Inc. Marks 10 Years as a Global Enterprise Technology Partner, with Sri Lanka at the Heart of Its Growth - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2xYTlRUWkI3SklVYlpPMnBfUE9OSG1MWnp2RU0tNzlhRTRDV2J2NDd6RDV2ZHJWbDlRbUdKUFZ2bUtzMm5PaWpWZm9JZUJ6RGlDWEZVRzlhMy13QnA5ZTNJRlJ6Ml9ETGs2ZzFOSkVJa1ZTdGlObWVrWGQwNTVKdGhJeXJYeEM4YlFlaHdzOVVxdy1XSjVnYVZIZlRLTG5TbnE3S0FwZ1gtQkVrczdFN3pVenZwNlFVMHpvUDEzUHkwdU9DSjg5Q2sxVjVZOENja2ZBY2t6NkdweGpSeC1iS2lCbTlXbms?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Tue, 15 Dec 2026 08:37:34 GMT",
-        "ts": 1797323854000
+        "title": "National Innovation Index Framework (SLINDEX) launched - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zUW81Q1JZejRBUV9QZko4Znctd1kxdXpKc1dKdm9fUnFQeHMtT1ZLemN3SFhRanlRZWxYWFA4ZU55bUJIV05PMzRSUGR3SXIyS3lEeEYyU0VwMjhsVnNwZlJkeWJaQ3RRbExnZXZlUXdjN2QwZ1RxaWwwYw?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Thu, 17 Dec 2026 03:00:00 GMT",
+        "ts": 1797476400000
       },
       {
-        "title": "WION Digital Sri Lanka Summit: Experts discuss cybersecurity, India partnership, digital growth and AI - شبكة تواصل الإخبارية",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LVmdackpJaV9tZmlNR0ZWUEFJekVXRFJlRFJPek45bEZrSlRUM3pmajc0TkRSUVI4QmQwTW1ZYVBDZEh2UC1zZ2t6SzV2bG4yVTRz?oc=5",
-        "source": "شبكة تواصل الإخبارية",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "ts": 1795680000000
+        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
+        "source": "Organiser",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "ts": 1793343600000
+      },
+      {
+        "title": "Sri Lanka, BIMSTEC Secretariat agree on establishing technology transfer facility - daily-sun.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGZjXzNXYTFoS1IxcmkwMUVsZks1M1J6LVNjZlJwcjgyUU91U0ZEZUZFUDB1Mjl4dzZQWjZMeGRFT2pSZVY0bXVvZ25TQ1B4c21KVkJwTFpqQlk5blNEcjNiNV9hN2VpYkJXcm83SklWZGRwTWtNTU9JUXZpZ0V6RkFSTy1IUXp0R3VwRHNxNUpuMUJDdEJBa0RXc2l4Z3JXV3oydzEtc0piS0REN28tT2Z5RXByMXNuUlAtS1lzUjliZw?oc=5",
+        "source": "daily-sun.com",
+        "pubDate": "Sun, 13 Sep 2026 07:00:00 GMT",
+        "ts": 1789282800000
       }
     ],
     "si:4": [
       {
-        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
+        "title": "Press article: McLarens Apex Racing on the podium at Sri Lanka’s first 24-hour karting race - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UelhvRUxkaHI1bkQtRll5UDRrT1FTVGc2Rm5hV2lDWjZST0p6UnZVd0tnN1pXWnY2VzVV?oc=5",
         "source": "Howl.Link",
-        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
-        "ts": 1797483504000
+        "pubDate": "Thu, 17 Dec 2026 06:09:22 GMT",
+        "ts": 1797487762000
       },
       {
         "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper - Magzter",
@@ -666,11 +666,18 @@
         "ts": 1797314319000
       },
       {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
+        "title": "Revival of the Past: Sri Lanka’s Unfinished Business in Parliament - Daily Sun",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OUlE1eXVKQWtrX3VqN1dMTFNFUVdhTGRPcGhRRFA3ellEOHIwTUg2WkZkeXJYQXNJZmpsNkJlcTR5WVA0NGNha3dpMkFSVmJmVmc?oc=5",
+        "source": "Daily Sun",
+        "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "ts": 1797357600000
+      },
+      {
+        "title": "Roopa Hala Partners with Tissa Nagodavithana Films to Expand Global Access to Sri Lankan Cinema - Howl.Link",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aQnZHQXJ3R1I0aHpSRkdzZHVHbzhob25jbER2TzhxWE9QWUE5QUpqWi1CVVNGWHVQejdN?oc=5",
+        "source": "Howl.Link",
+        "pubDate": "Thu, 17 Dec 2026 04:58:24 GMT",
+        "ts": 1797483504000
       },
       {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
@@ -680,18 +687,18 @@
         "ts": 1795593600000
       },
       {
-        "title": "Revival of the Past: Sri Lanka’s Unfinished Business in Parliament - Daily Sun",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OUlE1eXVKQWtrX3VqN1dMTFNFUVdhTGRPcGhRRFA3ellEOHIwTUg2WkZkeXJYQXNJZmpsNkJlcTR5WVA0NGNha3dpMkFSVmJmVmc?oc=5",
-        "source": "Daily Sun",
-        "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
-        "ts": 1797357600000
+        "title": "Hamilton wins US bond ruling against Sri Lanka - Daily Mirror - Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTG53NGtHb1JwbUhVNUR6VUpzZ1R6d1JsN2dTYmRMZ1JtWnlha2x5VWFGcEhOaHplRnltb2ljRUoxWHI5dEt1QXh3XzRDdlNId0UzR0VkcnJYZ1VXQlNGYzZMbVktSUYzUkRuR3ZhNHFTWEY2eXJfYzZRbUZPTUM3V0RPQjRiWGZXc2QtNk96eHZvQUtTRi1TbA?oc=5",
+        "source": "Daily Mirror - Sri Lanka",
+        "pubDate": "Thu, 17 Dec 2026 06:30:00 GMT",
+        "ts": 1797489000000
       },
       {
-        "title": "A Century In The Making: Strathspey Estate Approaches 100 Years Of Tea - Howl.Link",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jTzc0NXU5eDloS3ZBQmVBRG45N3pnSTBuM2l0OVBIVWZDTFVBOUNwNzN3TkdJQjl1alhJ?oc=5",
-        "source": "Howl.Link",
-        "pubDate": "Thu, 17 Dec 2026 04:58:20 GMT",
-        "ts": 1797483500000
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       },
       {
         "title": "Akbar Brothers brings a Century of Ceylon Tea Heritage to Sri Lanka Expo 2027 - Newswire",
@@ -701,13 +708,6 @@
         "ts": 1797484201000
       },
       {
-        "title": "Montana Governor Greg Gianforte to Visit Sri Lanka, Strengthening Agricultural Trade and Security Cooperation - U.S. Embassy in Sri Lanka (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGlHUUdpdWdJRS1iREp5QXY4SzBiV0diOEpTUXlrSkd2QlppYTBlX3hMQzVzLUJmM0t1QmdxUi1MWWNlSEZKMENHUko2ZVJkVko1a0tPc3AwYnhGZWJUeXJ0dHZjR0F5ZDYyN0VOYnZrc2RCNGs2UjBBdFFkd3Y1M3d3?oc=5",
-        "source": "U.S. Embassy in Sri Lanka (.gov)",
-        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "ts": 1791442800000
-      },
-      {
         "title": "BizWatch Introduces Sri Lanka’s First ‘Talking Biz Magazine’ Concept to Transform Business Storytelling - Colombo Gazette",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcHdyWXl3bmRZWGFUZ1N3MF9yOWl5aHlvamhfdnZQS3ZwWVVwcWU4cEI3dzNVT01nelBadkc0a2VGaDZDd0xQa3JIS21jMnJvQmVuVkZsV1dTRE44ZU1YeXREdGQzWnB4S3BwcWxXZ3RtS200WVY5aTQtYTh5WHRkM24zY3kyWnZIQ3ZMZUdZSHpQTjhla0Q5ckk3N3dnbTk5SWdCWlA1cnI3N3hZR3pkRFRNc1lESGtTS19kQWFxSGh4QVJVTzBUSGlQZW1WdTJOLUNyRg?oc=5",
         "source": "Colombo Gazette",
@@ -715,11 +715,11 @@
         "ts": 1797417480000
       },
       {
-        "title": "Company registration delays, ownership checks hurting Sri Lanka business: Ravi - EconomyNext",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVm5VOG1fVG8wQ2piM0x0Vm1mdnRMbDZaaFJkMjhhVHlMOGF0YnhxQzZBOGNfQW9Qbi10cm1zTW9kQk93cVF3cXZHUlFaU3lhTHNoVkZ3V3Y1R203aFhpZjNXMTJLcDN1MTRfTE9fUU1BX0c1SGtSZjJiaVlQbjJCVkl2djBRc0hfYnpSYWhQOVRFUDR3RDZIYm1sc1hLZW9ja2QtWHNLTTNCTFpE?oc=5",
-        "source": "EconomyNext",
-        "pubDate": "Sun, 13 Dec 2026 07:32:26 GMT",
-        "ts": 1797147146000
+        "title": "Sri Lanka Invites Georgian Businesses to Explore Trade and Investment Opportunities at SLEXPO 2027 - Ministry of Foreign Affairs, Foreign Employment &amp; Tourism",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTJlNHVkRVMtSWpvMHEtS1dFWGF6aUlsY3YzZ2kyX3BYSnRKR05XNEdSdlNTTFh0Z1p3ZURXelh1RlE4R1prVndNZUg0eWZndnlqdjdybThVTHNkZkw3ZjFoeFJnOFVUYmlmM0hSLXR6SHloUzUzMmNNR0E0MlR0eVZIbGZKaDQ5RXpwWjJHcWNwY19fNEwxZlBLYzhDamZHMnZDMXRJQnpWR2d2UkNDSXBrSUpJdXNrRGtmTXN3RQ?oc=5",
+        "source": "Ministry of Foreign Affairs, Foreign Employment &amp; Tourism",
+        "pubDate": "Fri, 11 Dec 2026 13:13:38 GMT",
+        "ts": 1796994818000
       }
     ],
     "si:5": [
@@ -731,46 +731,11 @@
         "ts": 1782975600000
       },
       {
-        "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MV29pTUNzZ3NHYk1VTUlKR1Z6T3kxdTBSd3VCMFI1anprRXVoRW51QkRYMmJMVXYtbVBOUWc3TklsWW81a1pKWVpyLVNidDBsbXhZaFJR?oc=5",
-        "source": "Ada Derana Biz English",
-        "pubDate": "Tue, 15 Dec 2026 04:56:45 GMT",
-        "ts": 1797310605000
-      },
-      {
-        "title": "SIGN: End Cruel Elephant Chaining in Sri Lanka’s Festivals &amp; Tourism - Lady Freethinker",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2tsMl9ILXdNVUtIX1V6UnRzOVdxcldkaVNsUWEtNHFaR0lqWWJRaGJJVzg4TlBLTmc2VThWWWFlWGw3a3A4QXZNNHJ2dDB2SXdBUWh4UTVzdXBXVUlLOThQVExoWk5tdGdUYnRpTEQ2YU9JV05MWHlMd0taTmRLbDYxQzl0Sk1veFNSNXlVekdGdmRmSnc4STJWVlJ4QQ?oc=5",
-        "source": "Lady Freethinker",
-        "pubDate": "Mon, 01 Jun 2026 20:51:50 GMT",
-        "ts": 1780347110000
-      },
-      {
-        "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnNrVjd0YmF1Nk42dDZ0bWNUV3pjRkpMVmdlT3V0REltVmc0THRTa0RfYVFra1NzendRV2FQcXdxaVZTWl83WVFKNThXSWtUdTZVU0I0bGlaNUhpZm9LbHlpbG5SYTY4Q2tiTGpiSnJESDl4bTRLOEMyTzdRV0VxU0Zxek1fWmdLWmlvZXNUbm1DM21iV0w4YVRJaUlRWkRYanIxVktLSQ?oc=5",
-        "source": "World Casino News",
-        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "ts": 1792134000000
-      },
-      {
-        "title": "City Of Dreams Sri Lanka: Building South Asia’s Entertainment Hub - EconomyNext",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVQNGd1OW5XYU1ZNk1mSnZ0NEdyR01IQll0NUxQekcxaTdNOWhlSUZWakpDeGhqSVRwOWVfVFp3OFZQVF9QaHBtODBXTUgwdzNxVDlDeVhMTWR0Qkh0VmFyWXhHUjNtRDc5VTZiYlBXeUlyVEVPVzVnN2V5NElJRGdoNkplOUozXzBDWDIwZVM4dHIyX2tudkRLeXctclB4Qnc?oc=5",
-        "source": "EconomyNext",
-        "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
-        "ts": 1789628400000
-      },
-      {
-        "title": "Gatz at City of Dreams Sri Lanka brings live entertainment to the heart of Colombo - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcy0yVms2Z08yOEF3cmFublhQUHhQQzZteVcxSUpoU2V0elRvU3FiMWw4NjBQdWRuNk16RW9QbU5ydk5rM2VCRzl4MV85dlNxOUF0UHpZZ1RqaHpTbldzSXVRX3JmSktKYUJZNGtkakN3ZEdWOFByVGJSYjJicXdpNE1YWS16MzNDa2dMckVLMHlrZFI1aC1Sem53RXUtaWVWTVZQUmZn?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
-        "ts": 1788678000000
-      },
-      {
-        "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
-        "source": "Focus Gaming News",
-        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-        "ts": 1792134000000
+        "title": "Sri Lanka’s Biggest Christmas Show: Australian Circus Spectacular ‘Once Upon a Christmas’ Lands at City of Dreams This December - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVWEwVVJOdTBvZU52YjRKRjZXTmxTMjVxR0hjUnhTS2J0cWpsRVZTMmxBa0RfMFYxdUhkblpJM3VGRHdpZmI1RF81Y01KRjEzTFJ5VVV2aS1pdUR3bVhUV0c2SnZ5VkpQb2RqUzF0aGx3SWVzMVF3VDIxUExDUnU0VTYzNmNpWEhPdmtYVHJIRzVKOTl1OXNTaWU3MDhVSTdMbnJYSklxVk0xTm9idkFPQzJ1aWNsYmxoSTJCMmExaUUwb25wNHdxbndvcWNyV3MzQlpObzJsWXM2cU0yZFBiSVJBWDdCdm5YZU5rcDhaSlc3aG9KSU5NWGhzeVluM3Jkamhn?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "ts": 1796112000000
       },
       {
         "title": "Dancing Through the Decades returns to City of Dreams Sri Lanka this New Year’s Eve - Newswire",
@@ -780,6 +745,34 @@
         "ts": 1795420800000
       },
       {
+        "title": "SriLankan Airlines reclaims APEX entertainment award and keeps four-star rating - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUw5b2xlRW1jYjFmUEotakFEdFpfWTVwQU9WT1hicjBwbFpVMThham84VUtMUHVacU1KVTFpcUs1allrYXVZZTAtSHIyenFfbTRWVl9aWVRxOFRteFR3NFN2VjVhUVpGTWVIWkRvbG41X19vbFU3b0ZaenRkSGs1RXhKQVJPbGtXOVgwTDhiR3NqclY0cF92emhlbld1djA?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "ts": 1795420800000
+      },
+      {
+        "title": "City Of Dreams Sri Lanka: Building South Asia’s Entertainment Hub - EconomyNext",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVQNGd1OW5XYU1ZNk1mSnZ0NEdyR01IQll0NUxQekcxaTdNOWhlSUZWakpDeGhqSVRwOWVfVFp3OFZQVF9QaHBtODBXTUgwdzNxVDlDeVhMTWR0Qkh0VmFyWXhHUjNtRDc5VTZiYlBXeUlyVEVPVzVnN2V5NElJRGdoNkplOUozXzBDWDIwZVM4dHIyX2tudkRLeXctclB4Qnc?oc=5",
+        "source": "EconomyNext",
+        "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
+        "ts": 1789628400000
+      },
+      {
+        "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
+        "source": "Focus Gaming News",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "ts": 1792134000000
+      },
+      {
+        "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnNrVjd0YmF1Nk42dDZ0bWNUV3pjRkpMVmdlT3V0REltVmc0THRTa0RfYVFra1NzendRV2FQcXdxaVZTWl83WVFKNThXSWtUdTZVU0I0bGlaNUhpZm9LbHlpbG5SYTY4Q2tiTGpiSnJESDl4bTRLOEMyTzdRV0VxU0Zxek1fWmdLWmlvZXNUbm1DM21iV0w4YVRJaUlRWkRYanIxVktLSQ?oc=5",
+        "source": "World Casino News",
+        "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
+        "ts": 1792134000000
+      },
+      {
         "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
         "source": "Colombo Gazette",
@@ -787,11 +780,18 @@
         "ts": 1786258800000
       },
       {
-        "title": "Sri Lanka’s Biggest Christmas Show: Australian Circus Spectacular ‘Once Upon a Christmas’ Lands at City of Dreams This December - The Sunday Times, Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVWEwVVJOdTBvZU52YjRKRjZXTmxTMjVxR0hjUnhTS2J0cWpsRVZTMmxBa0RfMFYxdUhkblpJM3VGRHdpZmI1RF81Y01KRjEzTFJ5VVV2aS1pdUR3bVhUV0c2SnZ5VkpQb2RqUzF0aGx3SWVzMVF3VDIxUExDUnU0VTYzNmNpWEhPdmtYVHJIRzVKOTl1OXNTaWU3MDhVSTdMbnJYSklxVk0xTm9idkFPQzJ1aWNsYmxoSTJCMmExaUUwb25wNHdxbndvcWNyV3MzQlpObzJsWXM2cU0yZFBiSVJBWDdCdm5YZU5rcDhaSlc3aG9KSU5NWGhzeVluM3Jkamhn?oc=5",
-        "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "ts": 1796112000000
+        "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX210SEU3V0RiOFhvZmlJVTZxMTViZUhzXzk2SDliVndpNUcxUUI4UW9iMmtwR2JkN0J4QkM2Zjl4LUJpZC1YX0FvQk9RSGpJbDE5cWpoTGNaZERUMGVkZll1SWRybVpCZ3hIelBSVzlVVXY0VjJZWWwyczNkbm9tSFF0TmU4NHBGSUZpemQtT01XTld2a09QUnlldFZkZFZuQnRMYXZHU09BYnFhTkZfNi1MbmdtLXlZYWc?oc=5",
+        "source": "Newsfirst.",
+        "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
+        "ts": 1794643200000
+      },
+      {
+        "title": "Licensing system for music royalties temporarily suspended - Sri Lanka Mirror",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFBJSjRBNm5VdUp1SlAxeDVHem4wT0JHX0Z0WU1nSl9PcFF2ekVxSFQ0NkVkVV82cnAtSGxtczhHWmlGRXRybWd5eFROQ2pIUC1waFdNbzA0eUZfTUpQU200Z3RTQm5sSXBxaVktTUk5VWZtZHFFYTZZYmRCNC1IcENxd056LVVRS0x1TDVtbFN4TnJDMDlhbzJ2elllNU8tblIwdkw2OUVibDA1WlZv?oc=5",
+        "source": "Sri Lanka Mirror",
+        "pubDate": "Mon, 28 Sep 2026 07:00:00 GMT",
+        "ts": 1790578800000
       }
     ]
   }
