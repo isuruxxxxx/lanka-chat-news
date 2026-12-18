@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:36:25.932Z",
+  "updatedAt": "2026-12-18T23:30:43.561Z",
   "feeds": {
     "en:0": [
       {
@@ -233,25 +233,11 @@
         "ts": 1797345740000
       },
       {
-        "title": "Quality Higher Education Is Key to Jobs and Prosperity: Here Is How Sri Lanka Did it - World Bank Group",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVdHNU1UQ1RycG5lQlhQd28yY3puSFBkOXhxeXAtZGN3c3pybElCVUVGaGFneXBrYzNfcnAxbmlLWjJsY3BUdGRoNEFhMkJjbzJVUjAzOE9udnhhT1djelZmZVV2Y0NfUjFjU3VrcWhfSUxfRkxHYmJqOFFsdGI3b1ptRmtRa1g0UHJOMHhWaV9XN1NUZ1lhTzFUSlBJb1lYdlpuUEdjOGFHNG5SV1VPTWNoNmhFVHpIZWtteEZXUHBvOWlVRFBzd2pfNA?oc=5",
-        "source": "World Bank Group",
-        "pubDate": "Fri, 08 May 2026 06:35:47 GMT",
-        "ts": 1778222147000
-      },
-      {
         "title": "India's 86400 Enters Sri Lanka, Partners Local Firms to Expand Digital Payments Infrastructure. - CXO Digitalpulse",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLS0xOVV1V21PS1BDMkxIZEJrTGdUdUVPdE9aTWtfal91OWd6Ykw5WTdLYzhrVGR4UEhLLUNET1VHMU5WY0J2cmkwQ2NYMkl6YVVmTWN5LVgteEdYOGtHZUZXZkVUVzUtWXNPYnJQbU1VaXZ1LUxveTdKOUxybTczRGRCOWd1dFNTaUZzZUpLQnUwQmo0blBEcGRsY3FBd0ZzNVJjTzlHMFAycW5fVTd4WWU1WEpfX0FJSkYwUFpXamdKRXM?oc=5",
         "source": "CXO Digitalpulse",
         "pubDate": "Fri, 18 Dec 2026 06:53:01 GMT",
         "ts": 1797576781000
-      },
-      {
-        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
-        "source": "WION",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "ts": 1795680000000
       },
       {
         "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna - Colombo Gazette",
@@ -261,11 +247,11 @@
         "ts": 1797220193000
       },
       {
-        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
-        "source": "Organiser",
-        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-        "ts": 1793343600000
+        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
+        "source": "WION",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
       },
       {
         "title": "GVWT technology is now commercially deployed in Sri Lanka - Daily FT",
@@ -287,6 +273,20 @@
         "source": "The Week",
         "pubDate": "Tue, 15 Dec 2026 14:47:20 GMT",
         "ts": 1797346040000
+      },
+      {
+        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
+        "source": "Organiser",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "ts": 1793343600000
+      },
+      {
+        "title": "Chinese AI drama highlights technology partnership in Sri Lanka’s tea industry - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVZLYmQtWmsxRTAtR3lfaGU0cnFzSXZCX2NUaVZvaTNkV3I5bXAzOWhucW9xOWJXNC0zZTRUTzgwdXFaSi1zN0owSTRLQWRFdEpDRUd1b0dpWllFaFhidEFQM2dTTDYteWsyRHJsVnkzUk9yVXVuOFZVLW4za1M4bEIxcENQcG1CTm1fV3dUM28yN2xaY2V5bW1uc3htdXhqSnBsZEVJV2JISzJhdEVVb0ZNNDdDREFsNUpDMFk2bzFUY3ByX2c?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "ts": 1796630400000
       }
     ],
     "en:4": [
@@ -305,25 +305,11 @@
         "ts": 1797466209000
       },
       {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
-      },
-      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
-      },
-      {
-        "title": "Montana Governor Greg Gianforte to Visit Sri Lanka, Strengthening Agricultural Trade and Security Cooperation - U.S. Embassy in Sri Lanka (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGlHUUdpdWdJRS1iREp5QXY4SzBiV0diOEpTUXlrSkd2QlppYTBlX3hMQzVzLUJmM0t1QmdxUi1MWWNlSEZKMENHUko2ZVJkVko1a0tPc3AwYnhGZWJUeXJ0dHZjR0F5ZDYyN0VOYnZrc2RCNGs2UjBBdFFkd3Y1M3d3?oc=5",
-        "source": "U.S. Embassy in Sri Lanka (.gov)",
-        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "ts": 1791442800000
       },
       {
         "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper - Magzter",
@@ -347,18 +333,32 @@
         "ts": 1797624455000
       },
       {
-        "title": "Sri Lanka’s Economic and Geopolitical Balancing Act - Carnegie Endowment for International Peace",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVptd0FqQ2dUbl9xU1U3WGVmcm5RQlhTZTRqeTFMSHlSREs2bHFsLUluZFMzUXdXX0RDb2lEUEdQckUwUFY2UVBQNUtFQXBLY3hVdTBxQ1J3WWhhZ3Nyd1VXRFc0S3AycWlmWkdfQzhtSUFvSWRfV014akpKblFtMG9mTGRUM1lKemxjOWh3Y0RiSFN4T0NrMjJmX2psUQ?oc=5",
-        "source": "Carnegie Endowment for International Peace",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "ts": 1791270000000
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       },
       {
-        "title": "New bar ranking comes to Sri Lanka - The Spirits Business",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTVGUGZvUkVxb24tQUl0dEdqV0lTR0NIdmJLUDNfRERQdGpUX29WX0lpZnNBTXBPVWNnbXZGWkhORUN0Zm1MdDRsd25WUS13N09DQXVHLVVlZjhBV2NxTEVRU3F1R2FtRGFDcFRnRi1lUnJuanFxc2YwdkhOaUFGLVZnTjA?oc=5",
-        "source": "The Spirits Business",
-        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "ts": 1795593600000
+        "title": "Sri Lanka – Germany Business Council holds 27th Annual General Meeting - Daily FT",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVpWVmJ0WlF4WmJIakJpX2ZNN0FaYUt4Q3dJSlhYampPRHV1bV9reEhSZHZpeHBQTXR5SHhBOFVycFNPSnR2RTRHMkdUcWFDamRDcjVCTXNNdGthdUFoQnp5MlhlM3dfX3FSbmdwNDFQMTk0Rkl5TGp5TTg2Vm5UQTFFZDI5aldZbUFHR2psRHR2MG51a1NJdWxoLXRMSlp4Y1Z3TldMS2s?oc=5",
+        "source": "Daily FT",
+        "pubDate": "Fri, 18 Dec 2026 07:01:26 GMT",
+        "ts": 1797577286000
+      },
+      {
+        "title": "Company registration delays, ownership checks hurting Sri Lanka business: Ravi - EconomyNext",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVm5VOG1fVG8wQ2piM0x0Vm1mdnRMbDZaaFJkMjhhVHlMOGF0YnhxQzZBOGNfQW9Qbi10cm1zTW9kQk93cVF3cXZHUlFaU3lhTHNoVkZ3V3Y1R203aFhpZjNXMTJLcDN1MTRfTE9fUU1BX0c1SGtSZjJiaVlQbjJCVkl2djBRc0hfYnpSYWhQOVRFUDR3RDZIYm1sc1hLZW9ja2QtWHNLTTNCTFpE?oc=5",
+        "source": "EconomyNext",
+        "pubDate": "Sun, 13 Dec 2026 07:32:26 GMT",
+        "ts": 1797147146000
+      },
+      {
+        "title": "Sri Lanka and Ethiopia Strengthen Economic Ties through Inaugural Business Showcase in Addis Ababa - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObFJLeE1kbEpqNk81YS1vS2ZYNzd2VkVPbmhFSm5rNjcwYnJMR0tndC1QMS15Z1BpV0M3eC1nWXNSUlRSd3RxcW15Q1VmMlFFeExwUC11aHBBcjRqNXY1Z0d2aldKZng5dE5BeFk2SG56T1JVRDRTeWFHOVZHUGg4RUpVTXQzS3lGaDFJZUs5bUhFdF9uVEdDazlMN1U2cWZ3YmJhdjRCMzU1Z2ZnaS05eFdzWEo0QmlqNUxLMG0yOVc1ZXFtWE8xaU9ycVBuUEdoTkE?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Mon, 14 Dec 2026 10:04:56 GMT",
+        "ts": 1797242696000
       }
     ],
     "en:5": [
@@ -405,13 +405,6 @@
         "ts": 1788678000000
       },
       {
-        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
-        "ts": 1786258800000
-      },
-      {
         "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
         "source": "Focus Gaming News",
@@ -431,6 +424,13 @@
         "source": "Newswire",
         "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
         "ts": 1795420800000
+      },
+      {
+        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
+        "ts": 1786258800000
       }
     ],
     "si:0": [
@@ -665,25 +665,11 @@
         "ts": 1797345740000
       },
       {
-        "title": "Quality Higher Education Is Key to Jobs and Prosperity: Here Is How Sri Lanka Did it - World Bank Group",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVdHNU1UQ1RycG5lQlhQd28yY3puSFBkOXhxeXAtZGN3c3pybElCVUVGaGFneXBrYzNfcnAxbmlLWjJsY3BUdGRoNEFhMkJjbzJVUjAzOE9udnhhT1djelZmZVV2Y0NfUjFjU3VrcWhfSUxfRkxHYmJqOFFsdGI3b1ptRmtRa1g0UHJOMHhWaV9XN1NUZ1lhTzFUSlBJb1lYdlpuUEdjOGFHNG5SV1VPTWNoNmhFVHpIZWtteEZXUHBvOWlVRFBzd2pfNA?oc=5",
-        "source": "World Bank Group",
-        "pubDate": "Fri, 08 May 2026 06:35:47 GMT",
-        "ts": 1778222147000
-      },
-      {
         "title": "India's 86400 Enters Sri Lanka, Partners Local Firms to Expand Digital Payments Infrastructure. - CXO Digitalpulse",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLS0xOVV1V21PS1BDMkxIZEJrTGdUdUVPdE9aTWtfal91OWd6Ykw5WTdLYzhrVGR4UEhLLUNET1VHMU5WY0J2cmkwQ2NYMkl6YVVmTWN5LVgteEdYOGtHZUZXZkVUVzUtWXNPYnJQbU1VaXZ1LUxveTdKOUxybTczRGRCOWd1dFNTaUZzZUpLQnUwQmo0blBEcGRsY3FBd0ZzNVJjTzlHMFAycW5fVTd4WWU1WEpfX0FJSkYwUFpXamdKRXM?oc=5",
         "source": "CXO Digitalpulse",
         "pubDate": "Fri, 18 Dec 2026 06:53:01 GMT",
         "ts": 1797576781000
-      },
-      {
-        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
-        "source": "WION",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "ts": 1795680000000
       },
       {
         "title": "Sri Lanka - India Academic Cooperation Advances Geospatial Technology and Urban Sustainability at IIT Patna - Colombo Gazette",
@@ -693,11 +679,11 @@
         "ts": 1797220193000
       },
       {
-        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
-        "source": "Organiser",
-        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-        "ts": 1793343600000
+        "title": "WION Digital Sri Lanka Summit: ‘Technology to transform every sector as Sri Lanka restores fiscal stability,’ says deputy minister - WION",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQTB0TUtFak8yQ3NzMFhqaVBmX2NFM2ZWanM4NC1LOFpwamNqWGZ1bmMtak1DR0l2dTRKeUl1N0FfV0hYZktTWjBPTUJBTEdRdTVyZm5zeXhCNk5ROEJvdkZOdnViaEhEaF9PTjRiTUdTdllvN3hFaHphU3llNUtRUGNyamdYSThyZUNRVFd3Q29yWjVBaEY2aDd0QkRHeWpscFdUdXpjLTAxUDk1Z0ZSV2YxMlpnbkpaQzRZNWZFcXo2REljYVl0bUhCWUJ6amg3QkRKOEJ5cTNBbmZwN0FPbHJ3U0dwNkZMQjlQRU1PRmt5OWxQaFNST3dKS0ROTlnSAYQCQVVfeXFMT3l5MUFQMVI4WlVkUng1LWhpMm53LUxsVERadHFOajBVeGlWWnZlRnNXeFNicEtzTW1XVTZHS2ljNjAya2E2empBcGE3bjRBdEs1TDdhdElFR0VlU0FVeTNzWnVDYk42SjhjZ3gyWVFpVl9faThfWkJodkhkZW9TS0FYbHl4V3hYb2F1MjBITmR0SWF1eW52OGVmLVRhWDh2QVU4SUE2Z05KeWw4c0Uza0FqWTdvY3hYYURpV1lmZDFGc01ETExJY3l0eFl3UmtxYkwzS01acGE5TGVpaHdHV3UtbUk4N3pucjhBRXE2dGlmVi1CTElDMHZZR1Y0aFhVNEdLYUM?oc=5",
+        "source": "WION",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "ts": 1795680000000
       },
       {
         "title": "GVWT technology is now commercially deployed in Sri Lanka - Daily FT",
@@ -719,6 +705,20 @@
         "source": "The Week",
         "pubDate": "Tue, 15 Dec 2026 14:47:20 GMT",
         "ts": 1797346040000
+      },
+      {
+        "title": "India-Sri Lanka technology partnership gets a fresh boost: IIT &amp; Dialog Axiata to jointly develop innovative solutions - Organiser",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeGtZMGxEcGtmdS1uX0dHYWtTQUU2c2NvZlBOaUNTWDVXMHAzSFRCUUtVbDZZSlNnNzZEMEtlU1lIZWxQQ1RWc05MNFlVVktIdXNkb2tuS2Rwb3FRVlFOazNjSlI5WjFTNE5XWnEydjdYVjZxSDFRRlBwWEk0SnJvMnFZeE1LNVczRlhsb3Q0RGtPZzBqTFdlZVlxTXZ4amtWMmdnZF9JYWNheXc1ZFV2WHJZUlVoYTJQZnJVcmhFOW1lV1B1VnZoT3ktSkhEZGpTUUxqQjZqeFQwQVYwX1lqUXpTa0NyTXFRSWdVSUoxbjlZbHM5akJRctIB_gFBVV95cUxPTF9BWUIwRGN2eWpnTDRGdUtJT1kzUzJEakMxclpsMkVJTkNaNEYxNGNlcVViLS1rUTVldHhPUjJXRGt5d1RtYXM2cGxuRDFxSDdlVzcwZzNUcFFHMjNoem1qSmdaN2xPc3ZwLVg5cng4M0ZybE5KZC0zUElWYnZrNS1EMURfb3E5TTdRaERDUDV6U0o2N1hxV0J6VEFqRXBuUy0xSXZtQVlWNkZsZ1F3STNiVHlXcncyMksxaXRocHlPUXgyaVNJXzR2WHYtMGlNTzNFcHlKS0UtbXdCdHo4MkJGRm45QUF1WlQ2dzRhR3M2Tm1ZX21oS3RaOUVtdw?oc=5",
+        "source": "Organiser",
+        "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "ts": 1793343600000
+      },
+      {
+        "title": "Chinese AI drama highlights technology partnership in Sri Lanka’s tea industry - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVZLYmQtWmsxRTAtR3lfaGU0cnFzSXZCX2NUaVZvaTNkV3I5bXAzOWhucW9xOWJXNC0zZTRUTzgwdXFaSi1zN0owSTRLQWRFdEpDRUd1b0dpWllFaFhidEFQM2dTTDYteWsyRHJsVnkzUk9yVXVuOFZVLW4za1M4bEIxcENQcG1CTm1fV3dUM28yN2xaY2V5bW1uc3htdXhqSnBsZEVJV2JISzJhdEVVb0ZNNDdDREFsNUpDMFk2bzFUY3ByX2c?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+        "ts": 1796630400000
       }
     ],
     "si:4": [
@@ -737,25 +737,11 @@
         "ts": 1797466209000
       },
       {
-        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
-        "source": "ODI: Think change",
-        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-        "ts": 1791356400000
-      },
-      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
-      },
-      {
-        "title": "Montana Governor Greg Gianforte to Visit Sri Lanka, Strengthening Agricultural Trade and Security Cooperation - U.S. Embassy in Sri Lanka (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGlHUUdpdWdJRS1iREp5QXY4SzBiV0diOEpTUXlrSkd2QlppYTBlX3hMQzVzLUJmM0t1QmdxUi1MWWNlSEZKMENHUko2ZVJkVko1a0tPc3AwYnhGZWJUeXJ0dHZjR0F5ZDYyN0VOYnZrc2RCNGs2UjBBdFFkd3Y1M3d3?oc=5",
-        "source": "U.S. Embassy in Sri Lanka (.gov)",
-        "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-        "ts": 1791442800000
       },
       {
         "title": "Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | Daily FT - newspaper - Magzter",
@@ -779,18 +765,32 @@
         "ts": 1797624455000
       },
       {
-        "title": "Sri Lanka’s Economic and Geopolitical Balancing Act - Carnegie Endowment for International Peace",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVptd0FqQ2dUbl9xU1U3WGVmcm5RQlhTZTRqeTFMSHlSREs2bHFsLUluZFMzUXdXX0RDb2lEUEdQckUwUFY2UVBQNUtFQXBLY3hVdTBxQ1J3WWhhZ3Nyd1VXRFc0S3AycWlmWkdfQzhtSUFvSWRfV014akpKblFtMG9mTGRUM1lKemxjOWh3Y0RiSFN4T0NrMjJmX2psUQ?oc=5",
-        "source": "Carnegie Endowment for International Peace",
-        "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-        "ts": 1791270000000
+        "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmhEODdxXzlVb3IyRVUwbTdza0RsUDhNdF83VEZ3SXMtbkVad196VHNCUDBQc0ZWZTNvdmRoQTBYV3U4NXdxS3hOcmJNSnhvMkF0MkVicGVKUDNaVWhtanNEUk1wUllkOFNvSHVsTlM4V2I0dGlNVGtLdnh3VEJlSG9wTHd0bklsWEhzSHZBN29IaUd3VFFYTmctUktYZllkZGF5MVgxN2p3R1BFQXFUYnF1MXJoU2NRZDVZOUtLX2dHSV9DeDVvRDdQeGRzRzA?oc=5",
+        "source": "ODI: Think change",
+        "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+        "ts": 1791356400000
       },
       {
-        "title": "New bar ranking comes to Sri Lanka - The Spirits Business",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTVGUGZvUkVxb24tQUl0dEdqV0lTR0NIdmJLUDNfRERQdGpUX29WX0lpZnNBTXBPVWNnbXZGWkhORUN0Zm1MdDRsd25WUS13N09DQXVHLVVlZjhBV2NxTEVRU3F1R2FtRGFDcFRnRi1lUnJuanFxc2YwdkhOaUFGLVZnTjA?oc=5",
-        "source": "The Spirits Business",
-        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "ts": 1795593600000
+        "title": "Sri Lanka – Germany Business Council holds 27th Annual General Meeting - Daily FT",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVpWVmJ0WlF4WmJIakJpX2ZNN0FaYUt4Q3dJSlhYampPRHV1bV9reEhSZHZpeHBQTXR5SHhBOFVycFNPSnR2RTRHMkdUcWFDamRDcjVCTXNNdGthdUFoQnp5MlhlM3dfX3FSbmdwNDFQMTk0Rkl5TGp5TTg2Vm5UQTFFZDI5aldZbUFHR2psRHR2MG51a1NJdWxoLXRMSlp4Y1Z3TldMS2s?oc=5",
+        "source": "Daily FT",
+        "pubDate": "Fri, 18 Dec 2026 07:01:26 GMT",
+        "ts": 1797577286000
+      },
+      {
+        "title": "Company registration delays, ownership checks hurting Sri Lanka business: Ravi - EconomyNext",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVm5VOG1fVG8wQ2piM0x0Vm1mdnRMbDZaaFJkMjhhVHlMOGF0YnhxQzZBOGNfQW9Qbi10cm1zTW9kQk93cVF3cXZHUlFaU3lhTHNoVkZ3V3Y1R203aFhpZjNXMTJLcDN1MTRfTE9fUU1BX0c1SGtSZjJiaVlQbjJCVkl2djBRc0hfYnpSYWhQOVRFUDR3RDZIYm1sc1hLZW9ja2QtWHNLTTNCTFpE?oc=5",
+        "source": "EconomyNext",
+        "pubDate": "Sun, 13 Dec 2026 07:32:26 GMT",
+        "ts": 1797147146000
+      },
+      {
+        "title": "Sri Lanka and Ethiopia Strengthen Economic Ties through Inaugural Business Showcase in Addis Ababa - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObFJLeE1kbEpqNk81YS1vS2ZYNzd2VkVPbmhFSm5rNjcwYnJMR0tndC1QMS15Z1BpV0M3eC1nWXNSUlRSd3RxcW15Q1VmMlFFeExwUC11aHBBcjRqNXY1Z0d2aldKZng5dE5BeFk2SG56T1JVRDRTeWFHOVZHUGg4RUpVTXQzS3lGaDFJZUs5bUhFdF9uVEdDazlMN1U2cWZ3YmJhdjRCMzU1Z2ZnaS05eFdzWEo0QmlqNUxLMG0yOVc1ZXFtWE8xaU9ycVBuUEdoTkE?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Mon, 14 Dec 2026 10:04:56 GMT",
+        "ts": 1797242696000
       }
     ],
     "si:5": [
@@ -837,13 +837,6 @@
         "ts": 1788678000000
       },
       {
-        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
-        "source": "Colombo Gazette",
-        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
-        "ts": 1786258800000
-      },
-      {
         "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
         "source": "Focus Gaming News",
@@ -863,6 +856,13 @@
         "source": "Newswire",
         "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
         "ts": 1795420800000
+      },
+      {
+        "title": "Cinnamon Box Office: Launch of Destination Event Calendar to Elevate Colombo’s Entertainment Landscape - Colombo Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMFhrSUNuMEwzN1c3VkVCdHU3R0plRTQ1RjNjWFZjWUVzUU9QckVoUGk4Z3c5b3N4aTllRG14T2tpOTlfYXZReG9UbTVmQmltLWxHLTJ3MjFYMm5KQmZKMzlqZWdxYVJqRTJSWXh5R2FSSnZyWURnZ3diczZiVUxycV9fa2cxTHFCV01MVDJoM0NGMjk2Ul95bFJabjNQUG54R0tneWFZZE9zQ002MXdiZ1lwQTM5LWxhRXJzYkF3VzlsM2dJQ2h3RjV3SHlabXhhb3g4NWRxZw?oc=5",
+        "source": "Colombo Gazette",
+        "pubDate": "Sun, 09 Aug 2026 07:00:00 GMT",
+        "ts": 1786258800000
       }
     ]
   }
