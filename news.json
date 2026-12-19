@@ -1,14 +1,85 @@
 {
-  "updatedAt": "2026-12-19T17:31:01.624Z",
+  "updatedAt": "2026-12-19T18:40:10.963Z",
   "feeds": {
-    "en:0": [],
+    "en:0": [
+      {
+        "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5",
+        "source": "Reuters",
+        "pubDate": "Sat, 19 Dec 2026 16:45:09 GMT",
+        "ts": 1797698709000
+      },
+      {
+        "title": "IND vs SL, 1st ODI, Sri Lanka tour of India, 2026 - Scorecard - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXVLTmhpZjNBdnd2RzIxX3pMbkZRSmVsNUpJaWRCZjNVZ2ZST0N4U2gzZUoyNU1rY2pWRWt2eDVRM1BwbWNKNTZ5TTZwWFFzazFJeG81ZG9JQm9HbnN0bUV1Xy00QUJQNEd6dEV5SEdXUjFQbV9qeE5nbDdlMk5jdzlFR0MxVGJUYWpLU2JOM3dWdzZFR21lZ0lGMFFHVkVvTUZv?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 14:59:37 GMT",
+        "ts": 1797692377000
+      },
+      {
+        "title": "Mohammed Siraj suffers worst ODI outing of his career as Sri Lanka unleash late assault on India - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW5keW1jNDhfZC1NQ1d3LTlfbHFVUjRzRXh3SFg1VEpQZHdHM2gtZnpiTEJKQWVfNGs4azN1X0p4dDcwb2hSanZleTA3b0RLZEZJY3ZvYlU4RHRlZGkybG16b0tkVmhHWXV3bWdIRW5td2lYblRIOEZKWUU0WlhRZkJCTE1LQkg0SDhLcG9TSVZGcE0?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 19 Dec 2026 18:06:00 GMT",
+        "ts": 1797703560000
+      },
+      {
+        "title": "India vs. Sri Lanka | SL in IND, 3 ODIs, 2026 | ICC - ICC",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwTjFnWGdXQl9VZzJoUWpKX29VVW4xNXJMQWg4dHc0Tkl0ZUZ5U05zdWFEUkhYMEVzbG9EZ2wzZU84YjhGS0VMOExmRHEzSUxLSkYwS0VxQlQwU3M1S3NXWVR5STgwY0ZnVWw3cjFR?oc=5",
+        "source": "ICC",
+        "pubDate": "Sat, 19 Dec 2026 14:01:00 GMT",
+        "ts": 1797688860000
+      },
+      {
+        "title": "IND vs SL, 3rd ODI, Sri Lanka tour of India, 2026 - Live Stream - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1F3UlFwMEhIQWFGaEtjZS1qM3RRM0M1OVMzT3puZlU4ckJ0SHF5NkVGLUs1SGdpOEZuajhTelhNOEpVdXgtOWhZaFh4VmNaTGFkeW5QS0F2c29pNmFPeHA4MGZ3V2dWVDYtSXR4UmFLTEdqak02dzZBZmFRQ2lVZzJCejQwVXFhSGY5V3MyUmZDd0c0Sk1PMGdFa3RNVDQ?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 08:05:04 GMT",
+        "ts": 1797667504000
+      },
+      {
+        "title": "Preview: India vs Sri Lanka, T20I series - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEptaUE3RnhUTVIweG9ZYlVuLWFvSDEyT3NFUWo2UmdlakFNRzRSVUQ3QTdOVDQ1cGNnYU9EejE2UnpKUWpaTEtIQ1VTNnYyVXlTdVVRZnFiWUNJbVQxQ3pQdURVc1E5Tlh1OTRsRkJEbFIxSHlUcllXT0tnRHoza1l5N09kR21GZ2dVYWhR?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 17:25:15 GMT",
+        "ts": 1797701115000
+      },
+      {
+        "title": "Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDBqMXAtWVdfRzJya3Q0TGI0TVY3RWptMHBNRUNRVkRTRDJXbkJQVVI5cHR5VUlKU2xqS0tRVldiV2FyTXBES1IyLVZGV19ibjN6dU1jNE5ucUlzUUlHbDYxMS0yWWs5dGZYYXhGOVJZT19nVzAyZVY3NEFsOU1WWjA5dHRoYzc1LVpFeXhFYnp4by1KcHo1REdhUQ?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 13:04:01 GMT",
+        "ts": 1797685441000
+      },
+      {
+        "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals - Mongabay",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeC1pa211SmtrTHZlM3EzNlNVUERkdlREYVhzbFpLZ3NwT05sQ2ViNjJJdlZmWHFSa2w3N21sNkFhUkVxQ0FORkV1TDJZWmFBX0llZU83emp5NjAwQ3JWQ3VkbU44Z0dLMnc3NUFnUFhDNnlWN0hrajQ4Mzk5UUs2dWw2cFZWU0toVDVNamx3WF9EeEpsdzlMWjF1VGdmejNVcGlub2pKR1V3RFByY05BUzdhMC1odEJSQ3NzWkk2bE7SAcYBQVVfeXFMTjFFU0JYUGtSYzNUN3o0RTdCQjhNLWtMVklkSEo3cDRTX0JvQk1fUG0zNTB4dWV0UDhyem5NRU1XT0VuZUZWa19vVGdiZzJmSU9LT21IOG9XNHJfQjFITTRHY1FZaEt5eTBLTl9KeE1Ib0lLZ2tUT0ZVMzl6algtYzFnQTBuM1RmRFRSUHNNa29kekc5YUJLVW54ZHhpSmtLRW1TNFl5ODg2YkJGSm9pVzc1NFkwSF9mZVZ4UXZzM1NVYjhndEpB?oc=5",
+        "source": "Mongabay",
+        "pubDate": "Fri, 18 Dec 2026 14:08:35 GMT",
+        "ts": 1797602915000
+      },
+      {
+        "title": "BJP grills Vijay over front-row seat for Sri Lankan MP linked to 2019 Easter bombings - India Today",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTThacC1sSHUyWWVpZlNYdFZOUTdOOXUxSXlfZExreFVvLWlPWTNuMnI4dXVXNHZybjVJWl8wMFg0UUxGc1JfLWdHcVRtQmFWSmdsZnVyR1BidW40U0VvbFF4LWFIeUVJOHpweEN0d203RGUzc21hU0NJRWkzTXY1cTBDUXpuUGVYQlNleEtpUUZLTWc1Z3ByWjRQQUszOWdsQnZBNzF4d0tzMGdhOG54TDlzMTFWc1IwX2JXSHVFUEEyRmh3d0xj0gHMAUFVX3lxTFBYb0x3XzNaZWdCd05DcWIyYktwSzdlR0prNnhtYjIyaUN4Q1pabXJRa0MtaUxQczZ6bm5BMXVqdXkxTzktRWVnZ080SC1sVjFSNG1LYnZSbjVWOUxncElCQUJPVjZFbUV2N0RsQ19PdFdXZV9MOXlmaUJGaEt0LTRya2JqTG0wOTh5ei1wTGxCOG43TFpQY2NnTnc2aWJSV0ZBQzFheWdxQWw4RkVIVmRKVUJ4X29rMlJQQnBxRmh5Y1FldW1VNmppRWhvdQ?oc=5",
+        "source": "India Today",
+        "pubDate": "Sat, 19 Dec 2026 10:51:29 GMT",
+        "ts": 1797677489000
+      },
+      {
+        "title": "Rare Sri Lankan leopard cubs born at Port Lympne Reserve in Kent - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOGVxSXRPZVhRc2NmRmJ6M19heDhURXRseW8wSnpvamRKNXpUMkZ5S0sySG5xblBpVDgySk81ZjVqc1JGR2dGNk12czMtOHJ4aHBBeXdLU1FyV0U?oc=5",
+        "source": "BBC",
+        "pubDate": "Wed, 16 Dec 2026 14:56:15 GMT",
+        "ts": 1797432975000
+      }
+    ],
     "en:1": [
       {
         "title": "India Sri Lanka Cricket - GazetteXtra",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFFCZW84eFZ5RDloQzVhcnJhZUNWQUFsSnc4OE5fSFpkOFRRa0dYVm15eFZtdmFrbUdsSEZhd1cyOWhWOHpkN3IwR1RzR2Z1RnJ3amZySmNQMDRPUzVaQTJIcldvUFlTS3F4bjdkQkl6ZDAwaGpBRFowSXVwZUxwSjdVemFpWnFXcl9sVldlR3BicVBRZmxFTmREaTBQa0xVQlpGV245MFpQendkOGt0bng4S0ZVdzF1?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVEzaFdFLVB6Y29lZjlqcHZ2bFFqRDlreEtkbVJ3YnVFMWhOcTJ3U0xqb2tRN21tZ3R6Mmg5dVV1dU5LVy02TEFhUlVRVlBSV3UyWFM0TW5iWE0zMGhjaEZPaVJGUm5hcFV3UzRiQlRUdXJreWF1eUlHVngySDdSeFlYUkY1OWUwWjZtQk5qcDBrZlRtem80THM4RlBhWVp5bmlPXzd4b05FRXNjcURRRTItTnRLWllD?oc=5",
         "source": "GazetteXtra",
-        "pubDate": "Sat, 19 Dec 2026 13:19:56 GMT",
-        "ts": 1797686396000
+        "pubDate": "Sat, 19 Dec 2026 14:09:45 GMT",
+        "ts": 1797689385000
       },
       {
         "title": "Russia Sri Lanka - WV News",
@@ -18,18 +89,18 @@
         "ts": 1797508026000
       },
       {
-        "title": "India beat Sri Lanka to win ODI series — Channel NewsAsia - UA.NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1BXbktzbmVkODNtdGQ4d1MyX1VMdnR2a0FMc3MxVzU1TkdlY1Q0S2hGRXVUSnRRNlA4UVFiSG9TaWFhR29sQ0hOVlRFYUdrVGJ1Ym9qYVJCV1RVVXFhVmU4QzFfSm56WnE5UmZHYUltVjVPNWV1VWJqR29TSVhYUF92MzEzekMzTTNrbUk1N0tBdGlnY1o2NHJHaGlDc3BNNS1zaDZUZ0JuSlFXZThIaFNkS2xwRER2UE1HT1lGM0JEX3c?oc=5",
-        "source": "UA.NEWS",
-        "pubDate": "Sat, 19 Dec 2026 16:26:27 GMT",
-        "ts": 1797697587000
-      },
-      {
         "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
         "source": "BBC",
         "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
         "ts": 1796976000000
+      },
+      {
+        "title": "India beat Sri Lanka to win ODI series — Channel NewsAsia - UA.NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1BXbktzbmVkODNtdGQ4d1MyX1VMdnR2a0FMc3MxVzU1TkdlY1Q0S2hGRXVUSnRRNlA4UVFiSG9TaWFhR29sQ0hOVlRFYUdrVGJ1Ym9qYVJCV1RVVXFhVmU4QzFfSm56WnE5UmZHYUltVjVPNWV1VWJqR29TSVhYUF92MzEzekMzTTNrbUk1N0tBdGlnY1o2NHJHaGlDc3BNNS1zaDZUZ0JuSlFXZThIaFNkS2xwRER2UE1HT1lGM0JEX3c?oc=5",
+        "source": "UA.NEWS",
+        "pubDate": "Sat, 19 Dec 2026 16:26:27 GMT",
+        "ts": 1797697587000
       },
       {
         "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
@@ -39,6 +110,13 @@
         "ts": 1783666800000
       },
       {
+        "title": "Virat Kohli Equals Don Bradman With Unbeaten Ton Against Sri Lanka, Closes In On Sachin Tendulkar's World Record - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQmVtUFd1RWlkQXJyOENBVXV5YjNTTjdUUGNCTk4wM2RwSGR1TlJ4cmJkOS1wbGUybUtjekNsYXpmU1ZBVW5BN296MmdfQndGbVlxMUxmNnM3SWxfdnJaNlBTSUpmVUlOUHhqd19oZ2RhcVlDeXduSDVFd2wtVW1NbHpSMGFyNndtRWVKdzlILWY5cmFaS3ptT0JvNzAzYzRZVXdYQ0dxVDdCRGpISHpUR1FOb2wwazdoQXUtMXo3M2tRV09BVFAxR1FtdXdDbm1xdE5sN1dtb3U4WVgyMTg4UzVYNXNYTTBhSmoyRVJOamltLVM1OWlobk9TNjhHRUU?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 19 Dec 2026 18:20:28 GMT",
+        "ts": 1797704428000
+      },
+      {
         "title": "Dates confirmed for Proteas’ WTC27 series against Sri Lanka - ICC",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUndoUjJ1Qjg5UDE1UnhXNGVNOWRUcjVMV1hLSlVpbHVITl9IbTBIWmMxNzk2azRqTGp0V2drdVl1MVBEMWRZVWtXdDh0c0ZMVExMX1dheE1lRDdGaHpqT2k3TDVvQ2U5SnZhUDAxTEdQV21ZbEtUcHRMdDI1YzROWnJxR0p6NGdoZno4bm0xMVF0V1ozVHNvWG5HOGlsYVl5b2VJYVNSSW5NcUtPT0QybmRmZDlYazZqeG0ybkxsR3h6YlRVOEE?oc=5",
         "source": "ICC",
@@ -46,11 +124,11 @@
         "ts": 1797466041000
       },
       {
-        "title": "Virat Kohli Equals Don Bradman With Unbeaten Ton Against Sri Lanka, Closes In On Sachin Tendulkar's World Record - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQmVtUFd1RWlkQXJyOENBVXV5YjNTTjdUUGNCTk4wM2RwSGR1TlJ4cmJkOS1wbGUybUtjekNsYXpmU1ZBVW5BN296MmdfQndGbVlxMUxmNnM3SWxfdnJaNlBTSUpmVUlOUHhqd19oZ2RhcVlDeXduSDVFd2wtVW1NbHpSMGFyNndtRWVKdzlILWY5cmFaS3ptT0JvNzAzYzRZVXdYQ0dxVDdCRGpISHpUR1FOb2wwazdoQXUtMXo3M2tRV09BVFAxR1FtdXdDbm1xdE5sN1dtb3U4WVgyMTg4UzVYNXNYTTBhSmoyRVJOamltLVM1OWlobk9TNjhHRUU?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 19 Dec 2026 16:57:48 GMT",
-        "ts": 1797699468000
+        "title": "‘I’m just looking at one game at a time’: Rohit after series win vs Sri Lanka - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3VBM1Yzc3ZiWFduM185b1BPcjlmb2k0NkxFNG5OMklYRnNfS0FISERyMnZ3ZmpfWU5BdlRNQkFZVU5fZ0o1NE1RRW1nNDVCN1hoeU1KR0o4Slh6RUZvbGctaGxrNmo1a0VBa3BWVGFvR1hzQmlnTVE5T2tfRFh1TW9mVm1RQWlSTUJYRTNBZF9aWjZxY1ptaVV6YUlUTDM5S3VYN200dDRMaG5wdG9ZNUVhakTSAbsBQVVfeXFMUGNpNFBScUxrdlVRVWFiTnFsdFJyVjBDV3NiMnR4eTFZN3RSR3NESWt1UDlxVm5meXpuZzBqNkoyU0hNUWpOMlhjUzNrdnFwUExrUEJSaTZnSUdNOFFvb3I5aXkzUmp5UGlKaGVHYzNfWFB6WmZZN0FuaDZ0SDluNmVuajlNTU9wUV8zWmxuMWpuNEhmY1pDb0UwUTg1R0pXdFFwZ2VaNll0eDVsemxvNWJ0T1E0QktkSU1OMA?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Sat, 19 Dec 2026 17:11:07 GMT",
+        "ts": 1797700267000
       },
       {
         "title": "India’s World Cup questions after Sri Lanka ODIs: What should Gambhir, Gill change before the 2027 WC? - Telegraph India",
@@ -65,13 +143,6 @@
         "source": "The Daily Star",
         "pubDate": "Sat, 19 Dec 2026 00:30:47 GMT",
         "ts": 1797640247000
-      },
-      {
-        "title": "‘I’m just looking at one game at a time’: Rohit after series win vs Sri Lanka - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3VBM1Yzc3ZiWFduM185b1BPcjlmb2k0NkxFNG5OMklYRnNfS0FISERyMnZ3ZmpfWU5BdlRNQkFZVU5fZ0o1NE1RRW1nNDVCN1hoeU1KR0o4Slh6RUZvbGctaGxrNmo1a0VBa3BWVGFvR1hzQmlnTVE5T2tfRFh1TW9mVm1RQWlSTUJYRTNBZF9aWjZxY1ptaVV6YUlUTDM5S3VYN200dDRMaG5wdG9ZNUVhakTSAbsBQVVfeXFMUGNpNFBScUxrdlVRVWFiTnFsdFJyVjBDV3NiMnR4eTFZN3RSR3NESWt1UDlxVm5meXpuZzBqNkoyU0hNUWpOMlhjUzNrdnFwUExrUEJSaTZnSUdNOFFvb3I5aXkzUmp5UGlKaGVHYzNfWFB6WmZZN0FuaDZ0SDluNmVuajlNTU9wUV8zWmxuMWpuNEhmY1pDb0UwUTg1R0pXdFFwZ2VaNll0eDVsemxvNWJ0T1E0QktkSU1OMA?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Sat, 19 Dec 2026 17:11:07 GMT",
-        "ts": 1797700267000
       }
     ],
     "en:2": [
@@ -111,13 +182,6 @@
         "ts": 1797686211000
       },
       {
-        "title": "Watch Sri lanka Live - Kayo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTNGenJmX0hRZVpkczlVUGM1N2c2cFk3bWVBREFfUjhKc3VDUENocHVtdnhxN1FzQWk4THVoZXlGcTlkd0JsamdPYkNibmhyeVJ0VDdMd1pSbU5kWkVmNm1kMl82d2FfNEhYMklaTl9UbnIwbDE4b1JaWnlSZDBEMDlSVUVSUlJHdHZuQ1lCMUw3akh0TllDQUJtSXBJTXp0TzBQRjBia1U?oc=5",
-        "source": "Kayo Sports",
-        "pubDate": "Sat, 19 Dec 2026 15:51:50 GMT",
-        "ts": 1797695510000
-      },
-      {
         "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - ESPN",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkx2UUU0TEtMb1JUZkFFMlRKRzhERDhkRzNlYmlTcWZVV3ZwNDd1U05hQTQtVklfVW5CdndmZl9pUzlxTGk2VEFaOWU4X2pZUUJ5SHFWTEtncWM1eVpPbVMtem1KTjhSZzAtUmJBYmF3X0ZiNGVEeGFwMmxtWVlZbTc3ekdrZGo1bWQxaWtJMWUycTZYQUR6SFg2aXMyenFSbU5CNjlLdW1qX09iRGN2WkJ5V1JOaXpyb2RQU1hKMWVudEFidDlzQWdnZEtydWVqalVr?oc=5",
         "source": "ESPN",
@@ -125,18 +189,18 @@
         "ts": 1796630400000
       },
       {
-        "title": "Sri Lanka all out for lowest test total - Fox Sports",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGswcjZIa3VvT2NtWHRQR19tczY5ZG5FUmpFcklQeGR1cDVTN2dPV0wxZGNDUl9CVHdaX0ZpX0g4aUhJS1E1Tk1oYUEtZFZRWER4YjlIVGV4Vm9xaWE0UmtyVkVfa1FtNXYwU0FQQUgzUUlZRWhqUllhTjFuMnpVWVhZN0NqLVF6ZXZFS3pRX0xrOVF3TlhTOUZseWV4eTJhMDBEZ3UwZmxNS0MtRnFyZWpSdw?oc=5",
-        "source": "Fox Sports",
-        "pubDate": "Sat, 19 Dec 2026 15:10:02 GMT",
-        "ts": 1797693002000
+        "title": "Virat Kohli 88th Century: India Star Equals Don Bradman Record Against Sri Lanka - NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVVpeHduaV84ajJvVnBvWmZEY0tWZXplZHNkLVlDTlRQU2VQVFVWMGh4TDNXOVFvVzNvUlB0dzc1SFBtMm42b0N6c01Ea1ZfY0MxblBLM054VVY0U3VHM1U2em1oY2N0bW5FUEVDZ3hkUDZCYmsyWkVzeGV6Sm02aTBvLXBieTJ2bkFtMjFhQkZjY1NtTVloVzNPRFdLNUx4SXNyaGdfZXdDcHFLSXdfMWUwelF0aGwzZHZUR3RFYw?oc=5",
+        "source": "NDTV Profit",
+        "pubDate": "Sat, 19 Dec 2026 17:43:02 GMT",
+        "ts": 1797702182000
       },
       {
-        "title": "Rohit Sharma Eyes Three Major ODI Records In Sri Lanka Series Decider, Closes In On Historic Feat - NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUJiaDhUTi0zNTg3enJWWlpaUjFpVEJEcEV3UFdKMWoteGp3U0gyZ3gwQmxRaTM1RVNRT3ctYmFVbGVnS2tTUGQtdTNMMmgxTDAwWUNYYnFfRjU5bmxhdFVxeUQ0QnBoX3gzSm9xS2lnMHd6bG5wZ3daTGR0X3BWWWJyX09YbnBUTFZEMlhDN3Jmd1lWNUQtaWV5eVRKMnNRS1hZMXJMZDFLU1lJdWRoNGhiR0hfWTlKSnlUWjB6U2Jucm1DcGtscjZOMGR2WjRkUUVOZmhn?oc=5",
-        "source": "NDTV Profit",
-        "pubDate": "Sat, 19 Dec 2026 11:51:24 GMT",
-        "ts": 1797681084000
+        "title": "India v Sri Lanka G3 - Kayo Sports",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1JILXpoSWtucW1VVVFtOGVqYnlkbjRKSW1VTzVCS0xfek5QN3gxbmVjWkhQd3FNZE14b0kxa2NjUjZWejdVWGJpT2d5LVc1SUxFTEQ2VFROREFJd2VEZ0tnZFZ5di1FZFFJUFhMZ2xxN0JjVU5sVXlIbXBLaVRGMU1oUWkzWmhsNFo3cWZvMkI5UVFEQlVleDlZX1N5NjctSDZpTmpTLWkxSmpyM0RpRkpwZVJNMXNXQ2RtT0h1TEI1c0JFY1pSRVRuODI?oc=5",
+        "source": "Kayo Sports",
+        "pubDate": "Thu, 17 Dec 2026 11:19:07 GMT",
+        "ts": 1797506347000
       },
       {
         "title": "Rumesh Pathirage Wins Sri Lanka Sports Festival Javelin With 89.40m Record, Gives Prize Money to MD Chaturanga - 懂球帝",
@@ -144,6 +208,13 @@
         "source": "懂球帝",
         "pubDate": "Tue, 08 Dec 2026 07:21:00 GMT",
         "ts": 1796714460000
+      },
+      {
+        "title": "Sri Lanka beat India despite Kohli and Rohit centuries, Star Sports says - Digg",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaRzVQNkRZOUlHcDRlM3kzWllPVkpVMVZXc0oyUHRMRm9CV3hieGw4VHZSSnM1Wm9wMkR4c0w5Um80VEtQX0lJ?oc=5",
+        "source": "Digg",
+        "pubDate": "Mon, 14 Dec 2026 00:06:19 GMT",
+        "ts": 1797206779000
       }
     ],
     "en:3": [
@@ -211,11 +282,11 @@
         "ts": 1797558378000
       },
       {
-        "title": "Live demos, practical training boost biofouling action in Sri Lanka - International Maritime Organization",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xa25qWkZsZ3VWYnU4RmU0UnIxbW5hV3VlNk5XQU12R1FDTzk5M1hJQzZIWDNhbTBMUFNPVktpeWpFX2tGRlpBUS10cWxGQ0FBbWg0blZIUTZaZVNoTEkyZVZFVHZJQnVNWFNZ?oc=5",
-        "source": "International Maritime Organization",
-        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-        "ts": 1782802800000
+        "title": "Applications Open: NSF Technology Development and Start-Up Grant Schemes (Sri Lanka) - fundsforNGOs",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmhYVG1uY1N2T09KcXEwU09SVDJZMW1hUFJQQm9pdEktd1NjTkhyZW0tUWpRcktYaXJGd21RRFc1M0p0a083aGQyM0dTSWV1TFBjWHlzZUx4dUlBLWRuS0xqdVRKMTVzd0JYSEstOG9mUlBlcUVMblZuVnNiUnlrcWQySG5teW9vQm5rRnZyZGhZNnVvdkxCQUtFbnRSc09tV3VaX29IU05RbWdaSkRYN2FpYzNQNVBCclNOTTI0ZmTSAcYBQVVfeXFMT2J3bHRzbmdSS3JDM1UyRm1mLWlVQW5wWU1PU2RMeFk2MmtaVDJJQmRXZVU1NlozTVhtZE1zdkUzZWoxY3oxXzFaSGhkZV9sS2JlYVBQOGd4bThZTS1IVnFRTml6VzVIM2JKZFlOdkttLV8wWjZJQzJtbUVnTWkyWVoyMU1MRlRtcFlyZ3NRa3RjY25hdU94NmdaN2x6bXU3XzVzZzhLMG1pWUFMZHRiWTUwanZpWmt1WTRhVnlSbFJDR1E2VUl3?oc=5",
+        "source": "fundsforNGOs",
+        "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT",
+        "ts": 1788073200000
       }
     ],
     "en:4": [
@@ -362,14 +433,85 @@
         "ts": 1786258800000
       }
     ],
-    "si:0": [],
+    "si:0": [
+      {
+        "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5",
+        "source": "Reuters",
+        "pubDate": "Sat, 19 Dec 2026 16:45:09 GMT",
+        "ts": 1797698709000
+      },
+      {
+        "title": "IND vs SL, 1st ODI, Sri Lanka tour of India, 2026 - Scorecard - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXVLTmhpZjNBdnd2RzIxX3pMbkZRSmVsNUpJaWRCZjNVZ2ZST0N4U2gzZUoyNU1rY2pWRWt2eDVRM1BwbWNKNTZ5TTZwWFFzazFJeG81ZG9JQm9HbnN0bUV1Xy00QUJQNEd6dEV5SEdXUjFQbV9qeE5nbDdlMk5jdzlFR0MxVGJUYWpLU2JOM3dWdzZFR21lZ0lGMFFHVkVvTUZv?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 14:59:37 GMT",
+        "ts": 1797692377000
+      },
+      {
+        "title": "Mohammed Siraj suffers worst ODI outing of his career as Sri Lanka unleash late assault on India - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW5keW1jNDhfZC1NQ1d3LTlfbHFVUjRzRXh3SFg1VEpQZHdHM2gtZnpiTEJKQWVfNGs4azN1X0p4dDcwb2hSanZleTA3b0RLZEZJY3ZvYlU4RHRlZGkybG16b0tkVmhHWXV3bWdIRW5td2lYblRIOEZKWUU0WlhRZkJCTE1LQkg0SDhLcG9TSVZGcE0?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 19 Dec 2026 18:06:00 GMT",
+        "ts": 1797703560000
+      },
+      {
+        "title": "India vs. Sri Lanka | SL in IND, 3 ODIs, 2026 | ICC - ICC",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwTjFnWGdXQl9VZzJoUWpKX29VVW4xNXJMQWg4dHc0Tkl0ZUZ5U05zdWFEUkhYMEVzbG9EZ2wzZU84YjhGS0VMOExmRHEzSUxLSkYwS0VxQlQwU3M1S3NXWVR5STgwY0ZnVWw3cjFR?oc=5",
+        "source": "ICC",
+        "pubDate": "Sat, 19 Dec 2026 14:01:00 GMT",
+        "ts": 1797688860000
+      },
+      {
+        "title": "IND vs SL, 3rd ODI, Sri Lanka tour of India, 2026 - Live Stream - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1F3UlFwMEhIQWFGaEtjZS1qM3RRM0M1OVMzT3puZlU4ckJ0SHF5NkVGLUs1SGdpOEZuajhTelhNOEpVdXgtOWhZaFh4VmNaTGFkeW5QS0F2c29pNmFPeHA4MGZ3V2dWVDYtSXR4UmFLTEdqak02dzZBZmFRQ2lVZzJCejQwVXFhSGY5V3MyUmZDd0c0Sk1PMGdFa3RNVDQ?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 08:05:04 GMT",
+        "ts": 1797667504000
+      },
+      {
+        "title": "Preview: India vs Sri Lanka, T20I series - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEptaUE3RnhUTVIweG9ZYlVuLWFvSDEyT3NFUWo2UmdlakFNRzRSVUQ3QTdOVDQ1cGNnYU9EejE2UnpKUWpaTEtIQ1VTNnYyVXlTdVVRZnFiWUNJbVQxQ3pQdURVc1E5Tlh1OTRsRkJEbFIxSHlUcllXT0tnRHoza1l5N09kR21GZ2dVYWhR?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 17:25:15 GMT",
+        "ts": 1797701115000
+      },
+      {
+        "title": "Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDBqMXAtWVdfRzJya3Q0TGI0TVY3RWptMHBNRUNRVkRTRDJXbkJQVVI5cHR5VUlKU2xqS0tRVldiV2FyTXBES1IyLVZGV19ibjN6dU1jNE5ucUlzUUlHbDYxMS0yWWs5dGZYYXhGOVJZT19nVzAyZVY3NEFsOU1WWjA5dHRoYzc1LVpFeXhFYnp4by1KcHo1REdhUQ?oc=5",
+        "source": "Cricbuzz",
+        "pubDate": "Sat, 19 Dec 2026 13:04:01 GMT",
+        "ts": 1797685441000
+      },
+      {
+        "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals - Mongabay",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeC1pa211SmtrTHZlM3EzNlNVUERkdlREYVhzbFpLZ3NwT05sQ2ViNjJJdlZmWHFSa2w3N21sNkFhUkVxQ0FORkV1TDJZWmFBX0llZU83emp5NjAwQ3JWQ3VkbU44Z0dLMnc3NUFnUFhDNnlWN0hrajQ4Mzk5UUs2dWw2cFZWU0toVDVNamx3WF9EeEpsdzlMWjF1VGdmejNVcGlub2pKR1V3RFByY05BUzdhMC1odEJSQ3NzWkk2bE7SAcYBQVVfeXFMTjFFU0JYUGtSYzNUN3o0RTdCQjhNLWtMVklkSEo3cDRTX0JvQk1fUG0zNTB4dWV0UDhyem5NRU1XT0VuZUZWa19vVGdiZzJmSU9LT21IOG9XNHJfQjFITTRHY1FZaEt5eTBLTl9KeE1Ib0lLZ2tUT0ZVMzl6algtYzFnQTBuM1RmRFRSUHNNa29kekc5YUJLVW54ZHhpSmtLRW1TNFl5ODg2YkJGSm9pVzc1NFkwSF9mZVZ4UXZzM1NVYjhndEpB?oc=5",
+        "source": "Mongabay",
+        "pubDate": "Fri, 18 Dec 2026 14:08:35 GMT",
+        "ts": 1797602915000
+      },
+      {
+        "title": "BJP grills Vijay over front-row seat for Sri Lankan MP linked to 2019 Easter bombings - India Today",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTThacC1sSHUyWWVpZlNYdFZOUTdOOXUxSXlfZExreFVvLWlPWTNuMnI4dXVXNHZybjVJWl8wMFg0UUxGc1JfLWdHcVRtQmFWSmdsZnVyR1BidW40U0VvbFF4LWFIeUVJOHpweEN0d203RGUzc21hU0NJRWkzTXY1cTBDUXpuUGVYQlNleEtpUUZLTWc1Z3ByWjRQQUszOWdsQnZBNzF4d0tzMGdhOG54TDlzMTFWc1IwX2JXSHVFUEEyRmh3d0xj0gHMAUFVX3lxTFBYb0x3XzNaZWdCd05DcWIyYktwSzdlR0prNnhtYjIyaUN4Q1pabXJRa0MtaUxQczZ6bm5BMXVqdXkxTzktRWVnZ080SC1sVjFSNG1LYnZSbjVWOUxncElCQUJPVjZFbUV2N0RsQ19PdFdXZV9MOXlmaUJGaEt0LTRya2JqTG0wOTh5ei1wTGxCOG43TFpQY2NnTnc2aWJSV0ZBQzFheWdxQWw4RkVIVmRKVUJ4X29rMlJQQnBxRmh5Y1FldW1VNmppRWhvdQ?oc=5",
+        "source": "India Today",
+        "pubDate": "Sat, 19 Dec 2026 10:51:29 GMT",
+        "ts": 1797677489000
+      },
+      {
+        "title": "Rare Sri Lankan leopard cubs born at Port Lympne Reserve in Kent - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOGVxSXRPZVhRc2NmRmJ6M19heDhURXRseW8wSnpvamRKNXpUMkZ5S0sySG5xblBpVDgySk81ZjVqc1JGR2dGNk12czMtOHJ4aHBBeXdLU1FyV0U?oc=5",
+        "source": "BBC",
+        "pubDate": "Wed, 16 Dec 2026 14:56:15 GMT",
+        "ts": 1797432975000
+      }
+    ],
     "si:1": [
       {
         "title": "India Sri Lanka Cricket - GazetteXtra",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFFCZW84eFZ5RDloQzVhcnJhZUNWQUFsSnc4OE5fSFpkOFRRa0dYVm15eFZtdmFrbUdsSEZhd1cyOWhWOHpkN3IwR1RzR2Z1RnJ3amZySmNQMDRPUzVaQTJIcldvUFlTS3F4bjdkQkl6ZDAwaGpBRFowSXVwZUxwSjdVemFpWnFXcl9sVldlR3BicVBRZmxFTmREaTBQa0xVQlpGV245MFpQendkOGt0bng4S0ZVdzF1?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVEzaFdFLVB6Y29lZjlqcHZ2bFFqRDlreEtkbVJ3YnVFMWhOcTJ3U0xqb2tRN21tZ3R6Mmg5dVV1dU5LVy02TEFhUlVRVlBSV3UyWFM0TW5iWE0zMGhjaEZPaVJGUm5hcFV3UzRiQlRUdXJreWF1eUlHVngySDdSeFlYUkY1OWUwWjZtQk5qcDBrZlRtem80THM4RlBhWVp5bmlPXzd4b05FRXNjcURRRTItTnRLWllD?oc=5",
         "source": "GazetteXtra",
-        "pubDate": "Sat, 19 Dec 2026 13:19:56 GMT",
-        "ts": 1797686396000
+        "pubDate": "Sat, 19 Dec 2026 14:09:45 GMT",
+        "ts": 1797689385000
       },
       {
         "title": "Russia Sri Lanka - WV News",
@@ -379,18 +521,18 @@
         "ts": 1797508026000
       },
       {
-        "title": "India beat Sri Lanka to win ODI series — Channel NewsAsia - UA.NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1BXbktzbmVkODNtdGQ4d1MyX1VMdnR2a0FMc3MxVzU1TkdlY1Q0S2hGRXVUSnRRNlA4UVFiSG9TaWFhR29sQ0hOVlRFYUdrVGJ1Ym9qYVJCV1RVVXFhVmU4QzFfSm56WnE5UmZHYUltVjVPNWV1VWJqR29TSVhYUF92MzEzekMzTTNrbUk1N0tBdGlnY1o2NHJHaGlDc3BNNS1zaDZUZ0JuSlFXZThIaFNkS2xwRER2UE1HT1lGM0JEX3c?oc=5",
-        "source": "UA.NEWS",
-        "pubDate": "Sat, 19 Dec 2026 16:26:27 GMT",
-        "ts": 1797697587000
-      },
-      {
         "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
         "source": "BBC",
         "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
         "ts": 1796976000000
+      },
+      {
+        "title": "India beat Sri Lanka to win ODI series — Channel NewsAsia - UA.NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS1BXbktzbmVkODNtdGQ4d1MyX1VMdnR2a0FMc3MxVzU1TkdlY1Q0S2hGRXVUSnRRNlA4UVFiSG9TaWFhR29sQ0hOVlRFYUdrVGJ1Ym9qYVJCV1RVVXFhVmU4QzFfSm56WnE5UmZHYUltVjVPNWV1VWJqR29TSVhYUF92MzEzekMzTTNrbUk1N0tBdGlnY1o2NHJHaGlDc3BNNS1zaDZUZ0JuSlFXZThIaFNkS2xwRER2UE1HT1lGM0JEX3c?oc=5",
+        "source": "UA.NEWS",
+        "pubDate": "Sat, 19 Dec 2026 16:26:27 GMT",
+        "ts": 1797697587000
       },
       {
         "title": "World News in Brief: UN spotlights education aid solution, Sri Lanka prison violence, humanitarian aid to Venezuela - UN News",
@@ -400,6 +542,13 @@
         "ts": 1783666800000
       },
       {
+        "title": "Virat Kohli Equals Don Bradman With Unbeaten Ton Against Sri Lanka, Closes In On Sachin Tendulkar's World Record - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQmVtUFd1RWlkQXJyOENBVXV5YjNTTjdUUGNCTk4wM2RwSGR1TlJ4cmJkOS1wbGUybUtjekNsYXpmU1ZBVW5BN296MmdfQndGbVlxMUxmNnM3SWxfdnJaNlBTSUpmVUlOUHhqd19oZ2RhcVlDeXduSDVFd2wtVW1NbHpSMGFyNndtRWVKdzlILWY5cmFaS3ptT0JvNzAzYzRZVXdYQ0dxVDdCRGpISHpUR1FOb2wwazdoQXUtMXo3M2tRV09BVFAxR1FtdXdDbm1xdE5sN1dtb3U4WVgyMTg4UzVYNXNYTTBhSmoyRVJOamltLVM1OWlobk9TNjhHRUU?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 19 Dec 2026 18:20:28 GMT",
+        "ts": 1797704428000
+      },
+      {
         "title": "Dates confirmed for Proteas’ WTC27 series against Sri Lanka - ICC",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUndoUjJ1Qjg5UDE1UnhXNGVNOWRUcjVMV1hLSlVpbHVITl9IbTBIWmMxNzk2azRqTGp0V2drdVl1MVBEMWRZVWtXdDh0c0ZMVExMX1dheE1lRDdGaHpqT2k3TDVvQ2U5SnZhUDAxTEdQV21ZbEtUcHRMdDI1YzROWnJxR0p6NGdoZno4bm0xMVF0V1ozVHNvWG5HOGlsYVl5b2VJYVNSSW5NcUtPT0QybmRmZDlYazZqeG0ybkxsR3h6YlRVOEE?oc=5",
         "source": "ICC",
@@ -407,11 +556,11 @@
         "ts": 1797466041000
       },
       {
-        "title": "Virat Kohli Equals Don Bradman With Unbeaten Ton Against Sri Lanka, Closes In On Sachin Tendulkar's World Record - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQmVtUFd1RWlkQXJyOENBVXV5YjNTTjdUUGNCTk4wM2RwSGR1TlJ4cmJkOS1wbGUybUtjekNsYXpmU1ZBVW5BN296MmdfQndGbVlxMUxmNnM3SWxfdnJaNlBTSUpmVUlOUHhqd19oZ2RhcVlDeXduSDVFd2wtVW1NbHpSMGFyNndtRWVKdzlILWY5cmFaS3ptT0JvNzAzYzRZVXdYQ0dxVDdCRGpISHpUR1FOb2wwazdoQXUtMXo3M2tRV09BVFAxR1FtdXdDbm1xdE5sN1dtb3U4WVgyMTg4UzVYNXNYTTBhSmoyRVJOamltLVM1OWlobk9TNjhHRUU?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 19 Dec 2026 16:57:48 GMT",
-        "ts": 1797699468000
+        "title": "‘I’m just looking at one game at a time’: Rohit after series win vs Sri Lanka - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3VBM1Yzc3ZiWFduM185b1BPcjlmb2k0NkxFNG5OMklYRnNfS0FISERyMnZ3ZmpfWU5BdlRNQkFZVU5fZ0o1NE1RRW1nNDVCN1hoeU1KR0o4Slh6RUZvbGctaGxrNmo1a0VBa3BWVGFvR1hzQmlnTVE5T2tfRFh1TW9mVm1RQWlSTUJYRTNBZF9aWjZxY1ptaVV6YUlUTDM5S3VYN200dDRMaG5wdG9ZNUVhakTSAbsBQVVfeXFMUGNpNFBScUxrdlVRVWFiTnFsdFJyVjBDV3NiMnR4eTFZN3RSR3NESWt1UDlxVm5meXpuZzBqNkoyU0hNUWpOMlhjUzNrdnFwUExrUEJSaTZnSUdNOFFvb3I5aXkzUmp5UGlKaGVHYzNfWFB6WmZZN0FuaDZ0SDluNmVuajlNTU9wUV8zWmxuMWpuNEhmY1pDb0UwUTg1R0pXdFFwZ2VaNll0eDVsemxvNWJ0T1E0QktkSU1OMA?oc=5",
+        "source": "The Indian Express",
+        "pubDate": "Sat, 19 Dec 2026 17:11:07 GMT",
+        "ts": 1797700267000
       },
       {
         "title": "India’s World Cup questions after Sri Lanka ODIs: What should Gambhir, Gill change before the 2027 WC? - Telegraph India",
@@ -426,13 +575,6 @@
         "source": "The Daily Star",
         "pubDate": "Sat, 19 Dec 2026 00:30:47 GMT",
         "ts": 1797640247000
-      },
-      {
-        "title": "‘I’m just looking at one game at a time’: Rohit after series win vs Sri Lanka - The Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3VBM1Yzc3ZiWFduM185b1BPcjlmb2k0NkxFNG5OMklYRnNfS0FISERyMnZ3ZmpfWU5BdlRNQkFZVU5fZ0o1NE1RRW1nNDVCN1hoeU1KR0o4Slh6RUZvbGctaGxrNmo1a0VBa3BWVGFvR1hzQmlnTVE5T2tfRFh1TW9mVm1RQWlSTUJYRTNBZF9aWjZxY1ptaVV6YUlUTDM5S3VYN200dDRMaG5wdG9ZNUVhakTSAbsBQVVfeXFMUGNpNFBScUxrdlVRVWFiTnFsdFJyVjBDV3NiMnR4eTFZN3RSR3NESWt1UDlxVm5meXpuZzBqNkoyU0hNUWpOMlhjUzNrdnFwUExrUEJSaTZnSUdNOFFvb3I5aXkzUmp5UGlKaGVHYzNfWFB6WmZZN0FuaDZ0SDluNmVuajlNTU9wUV8zWmxuMWpuNEhmY1pDb0UwUTg1R0pXdFFwZ2VaNll0eDVsemxvNWJ0T1E0QktkSU1OMA?oc=5",
-        "source": "The Indian Express",
-        "pubDate": "Sat, 19 Dec 2026 17:11:07 GMT",
-        "ts": 1797700267000
       }
     ],
     "si:2": [
@@ -472,13 +614,6 @@
         "ts": 1797686211000
       },
       {
-        "title": "Watch Sri lanka Live - Kayo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTNGenJmX0hRZVpkczlVUGM1N2c2cFk3bWVBREFfUjhKc3VDUENocHVtdnhxN1FzQWk4THVoZXlGcTlkd0JsamdPYkNibmhyeVJ0VDdMd1pSbU5kWkVmNm1kMl82d2FfNEhYMklaTl9UbnIwbDE4b1JaWnlSZDBEMDlSVUVSUlJHdHZuQ1lCMUw3akh0TllDQUJtSXBJTXp0TzBQRjBia1U?oc=5",
-        "source": "Kayo Sports",
-        "pubDate": "Sat, 19 Dec 2026 15:51:50 GMT",
-        "ts": 1797695510000
-      },
-      {
         "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - ESPN",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkx2UUU0TEtMb1JUZkFFMlRKRzhERDhkRzNlYmlTcWZVV3ZwNDd1U05hQTQtVklfVW5CdndmZl9pUzlxTGk2VEFaOWU4X2pZUUJ5SHFWTEtncWM1eVpPbVMtem1KTjhSZzAtUmJBYmF3X0ZiNGVEeGFwMmxtWVlZbTc3ekdrZGo1bWQxaWtJMWUycTZYQUR6SFg2aXMyenFSbU5CNjlLdW1qX09iRGN2WkJ5V1JOaXpyb2RQU1hKMWVudEFidDlzQWdnZEtydWVqalVr?oc=5",
         "source": "ESPN",
@@ -486,18 +621,18 @@
         "ts": 1796630400000
       },
       {
-        "title": "Sri Lanka all out for lowest test total - Fox Sports",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGswcjZIa3VvT2NtWHRQR19tczY5ZG5FUmpFcklQeGR1cDVTN2dPV0wxZGNDUl9CVHdaX0ZpX0g4aUhJS1E1Tk1oYUEtZFZRWER4YjlIVGV4Vm9xaWE0UmtyVkVfa1FtNXYwU0FQQUgzUUlZRWhqUllhTjFuMnpVWVhZN0NqLVF6ZXZFS3pRX0xrOVF3TlhTOUZseWV4eTJhMDBEZ3UwZmxNS0MtRnFyZWpSdw?oc=5",
-        "source": "Fox Sports",
-        "pubDate": "Sat, 19 Dec 2026 15:10:02 GMT",
-        "ts": 1797693002000
+        "title": "Virat Kohli 88th Century: India Star Equals Don Bradman Record Against Sri Lanka - NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVVpeHduaV84ajJvVnBvWmZEY0tWZXplZHNkLVlDTlRQU2VQVFVWMGh4TDNXOVFvVzNvUlB0dzc1SFBtMm42b0N6c01Ea1ZfY0MxblBLM054VVY0U3VHM1U2em1oY2N0bW5FUEVDZ3hkUDZCYmsyWkVzeGV6Sm02aTBvLXBieTJ2bkFtMjFhQkZjY1NtTVloVzNPRFdLNUx4SXNyaGdfZXdDcHFLSXdfMWUwelF0aGwzZHZUR3RFYw?oc=5",
+        "source": "NDTV Profit",
+        "pubDate": "Sat, 19 Dec 2026 17:43:02 GMT",
+        "ts": 1797702182000
       },
       {
-        "title": "Rohit Sharma Eyes Three Major ODI Records In Sri Lanka Series Decider, Closes In On Historic Feat - NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUJiaDhUTi0zNTg3enJWWlpaUjFpVEJEcEV3UFdKMWoteGp3U0gyZ3gwQmxRaTM1RVNRT3ctYmFVbGVnS2tTUGQtdTNMMmgxTDAwWUNYYnFfRjU5bmxhdFVxeUQ0QnBoX3gzSm9xS2lnMHd6bG5wZ3daTGR0X3BWWWJyX09YbnBUTFZEMlhDN3Jmd1lWNUQtaWV5eVRKMnNRS1hZMXJMZDFLU1lJdWRoNGhiR0hfWTlKSnlUWjB6U2Jucm1DcGtscjZOMGR2WjRkUUVOZmhn?oc=5",
-        "source": "NDTV Profit",
-        "pubDate": "Sat, 19 Dec 2026 11:51:24 GMT",
-        "ts": 1797681084000
+        "title": "India v Sri Lanka G3 - Kayo Sports",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1JILXpoSWtucW1VVVFtOGVqYnlkbjRKSW1VTzVCS0xfek5QN3gxbmVjWkhQd3FNZE14b0kxa2NjUjZWejdVWGJpT2d5LVc1SUxFTEQ2VFROREFJd2VEZ0tnZFZ5di1FZFFJUFhMZ2xxN0JjVU5sVXlIbXBLaVRGMU1oUWkzWmhsNFo3cWZvMkI5UVFEQlVleDlZX1N5NjctSDZpTmpTLWkxSmpyM0RpRkpwZVJNMXNXQ2RtT0h1TEI1c0JFY1pSRVRuODI?oc=5",
+        "source": "Kayo Sports",
+        "pubDate": "Thu, 17 Dec 2026 11:19:07 GMT",
+        "ts": 1797506347000
       },
       {
         "title": "Rumesh Pathirage Wins Sri Lanka Sports Festival Javelin With 89.40m Record, Gives Prize Money to MD Chaturanga - 懂球帝",
@@ -505,6 +640,13 @@
         "source": "懂球帝",
         "pubDate": "Tue, 08 Dec 2026 07:21:00 GMT",
         "ts": 1796714460000
+      },
+      {
+        "title": "Sri Lanka beat India despite Kohli and Rohit centuries, Star Sports says - Digg",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaRzVQNkRZOUlHcDRlM3kzWllPVkpVMVZXc0oyUHRMRm9CV3hieGw4VHZSSnM1Wm9wMkR4c0w5Um80VEtQX0lJ?oc=5",
+        "source": "Digg",
+        "pubDate": "Mon, 14 Dec 2026 00:06:19 GMT",
+        "ts": 1797206779000
       }
     ],
     "si:3": [
@@ -572,11 +714,11 @@
         "ts": 1797558378000
       },
       {
-        "title": "Live demos, practical training boost biofouling action in Sri Lanka - International Maritime Organization",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xa25qWkZsZ3VWYnU4RmU0UnIxbW5hV3VlNk5XQU12R1FDTzk5M1hJQzZIWDNhbTBMUFNPVktpeWpFX2tGRlpBUS10cWxGQ0FBbWg0blZIUTZaZVNoTEkyZVZFVHZJQnVNWFNZ?oc=5",
-        "source": "International Maritime Organization",
-        "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT",
-        "ts": 1782802800000
+        "title": "Applications Open: NSF Technology Development and Start-Up Grant Schemes (Sri Lanka) - fundsforNGOs",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmhYVG1uY1N2T09KcXEwU09SVDJZMW1hUFJQQm9pdEktd1NjTkhyZW0tUWpRcktYaXJGd21RRFc1M0p0a083aGQyM0dTSWV1TFBjWHlzZUx4dUlBLWRuS0xqdVRKMTVzd0JYSEstOG9mUlBlcUVMblZuVnNiUnlrcWQySG5teW9vQm5rRnZyZGhZNnVvdkxCQUtFbnRSc09tV3VaX29IU05RbWdaSkRYN2FpYzNQNVBCclNOTTI0ZmTSAcYBQVVfeXFMT2J3bHRzbmdSS3JDM1UyRm1mLWlVQW5wWU1PU2RMeFk2MmtaVDJJQmRXZVU1NlozTVhtZE1zdkUzZWoxY3oxXzFaSGhkZV9sS2JlYVBQOGd4bThZTS1IVnFRTml6VzVIM2JKZFlOdkttLV8wWjZJQzJtbUVnTWkyWVoyMU1MRlRtcFlyZ3NRa3RjY25hdU94NmdaN2x6bXU3XzVzZzhLMG1pWUFMZHRiWTUwanZpWmt1WTRhVnlSbFJDR1E2VUl3?oc=5",
+        "source": "fundsforNGOs",
+        "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT",
+        "ts": 1788073200000
       }
     ],
     "si:4": [
