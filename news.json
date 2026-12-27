@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-26T20:47:07.916Z",
+  "updatedAt": "2026-12-27T00:35:52.269Z",
   "feeds": {
     "en:0": [
-      {
-        "title": "‘Looking forward to playing good cricket’: Sri Lanka coach admits India dominance, seeks batting consistency ahead of final T20I - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmc4ZnB5WFJhYm9TZ01JYWw3bVBjUFQ1MGN6YWxmLWdERDlsZWxRNWgyd3Y1bnlscFA2c0N2dE9KMmJoeTlZb2dzcUhOd25WWWxhUWNhcHFhSXMzUGgwOW96V1BKXzdyZ2VFbjJMbXZSR3NGZy01MUtRYS1YX1JQa2ttdTJ3Nlp4SzVCbFZnOXdtNGNfSGFhUw?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 26 Dec 2026 19:59:00 GMT",
-        "ts": 1798315140000
-      },
       {
         "title": "Recent Match Report - India vs Sri Lanka 2nd T20I 2026 | cricinfo.com - ESPN",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDRHekxLRWxmTUVEQUxpTzM1NXN5VldnUEd4c05VZ1B5Sm5rVFFWbVVPX0o0bDZHWmRNTGtfdTRiQy04RXBrOGJ0M2QtSEJhZFdRYVUtMk5PMkY4WTJDcWlLVFhzU2x1aXFzVTNZVEFpX0tCNDVqdWxxYjNteFNqRmRVUkFjZjRYZldLMzdpVWVNaHJB?oc=5",
@@ -24,18 +17,18 @@
         "ts": 1798153155000
       },
       {
-        "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzhMR2lkczJqLTVlNWU4cXp1akZ2MTdIT2p1MU9rdzNqOW9MU0xYOWJDclB5eXdJbnZ4ekhfS0JfV250ZmJFWnNPWFF6TmQ0NVc4UjhCT3I0VkhpLUNtZnpEaUlvZTBXakdNS1B3MG40OG0zRFROcF84Mk84ZkZjTHIyRktvc2pXaS0tVVVxc2pzZkFkRjg4U3hmc3ppdmvSAaQBQVVfeXFMTXZwU2FWMlJvLXhHRndDNERYNVVabmFoY0dGYWVrVC1TamNYc1VlRUVtODZCaGgyOG9ldFc5czVYYWRNZjh3MFFVdjZKbDUxU19jNGppZHlic3BCNlVkMC11amdteFlJYVI1Nko3ZklpRENkck53NzgzVXZQVWtDZHJaWkVSQnZmNWV6OWh2ZTlrMjZIQUJWbERZRnZ2WFZuNEx4Ymg?oc=5",
-        "source": "Al Jazeera",
-        "pubDate": "Thu, 24 Dec 2026 18:04:39 GMT",
-        "ts": 1798135479000
-      },
-      {
         "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka - The Maritime Executive",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ?oc=5",
         "source": "The Maritime Executive",
         "pubDate": "Wed, 23 Dec 2026 17:03:37 GMT",
         "ts": 1798045417000
+      },
+      {
+        "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzhMR2lkczJqLTVlNWU4cXp1akZ2MTdIT2p1MU9rdzNqOW9MU0xYOWJDclB5eXdJbnZ4ekhfS0JfV250ZmJFWnNPWFF6TmQ0NVc4UjhCT3I0VkhpLUNtZnpEaUlvZTBXakdNS1B3MG40OG0zRFROcF84Mk84ZkZjTHIyRktvc2pXaS0tVVVxc2pzZkFkRjg4U3hmc3ppdmvSAaQBQVVfeXFMTXZwU2FWMlJvLXhHRndDNERYNVVabmFoY0dGYWVrVC1TamNYc1VlRUVtODZCaGgyOG9ldFc5czVYYWRNZjh3MFFVdjZKbDUxU19jNGppZHlic3BCNlVkMC11amdteFlJYVI1Nko3ZklpRENkck53NzgzVXZQVWtDZHJaWkVSQnZmNWV6OWh2ZTlrMjZIQUJWbERZRnZ2WFZuNEx4Ymg?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 24 Dec 2026 18:04:39 GMT",
+        "ts": 1798135479000
       },
       {
         "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates - Mongabay",
@@ -71,6 +64,13 @@
         "source": "PetaPixel",
         "pubDate": "Tue, 22 Dec 2026 12:01:59 GMT",
         "ts": 1797940919000
+      },
+      {
+        "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg4TG9pNTJCUFhKOTlmV0NTblI1SGF1QkFxcG14OVA4eWhzSUEwXzduRnZsbDVxVkg1Q055c3FxWHFGei15OHZXSVJ6MFI0MDVYdEZyeWtLZ2dQRXFQMmJrT1RkM29FSTBPaEZCamhZMmdlaXR2NVNYZ0c5aWwyTEpVT09BaV9UN3RuUWNXNW1GUjFOVUdMNF81Y19rOGpscDZpWnRSQkpJcElocU1rcDVzaFNqelVJQTNONnlHcw?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
       }
     ],
     "en:1": [
@@ -103,13 +103,6 @@
         "ts": 1798077060000
       },
       {
-        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
-        "ts": 1798251311000
-      },
-      {
         "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
         "source": "Nature World News",
@@ -138,6 +131,13 @@
         "ts": 1796976000000
       },
       {
+        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
+        "ts": 1798251311000
+      },
+      {
         "title": "In Sri Lanka, Human-Elephant Conflict Takes Deadly Toll - U.S. News &amp; World Report",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSzl4S0ZOZG1nbC1LeEtMUXJNekh4ZVhoUjdra3Npa0xrZk5VTy1tOTc5N3hkT01hWmE5ZHVGWE9HQ0xKaEZaZ09KTzZCMUNnSTVtWkNwR1ZPdUJyejFRRk1ycHExR2VXWTRGazkyTlpTdjIzM0oxeVdmUm40MVVyMUQ0dGt5ckhqUEwtVjN0cmgtaDU4TjgyT3BmcUhwOUQzcEhPWGZMVnJxOEU4?oc=5",
         "source": "U.S. News &amp; World Report",
@@ -157,15 +157,8 @@
         "title": "The year that was: Sri Lanka strikes gold beyond the cricket field - The Sunday Times, Sri Lanka",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFBOdmN5R25MVWxaVEhqbWNfdFFqRnBiSlBWQjBYTFgzaS1iVUJDSllKajhNMU9BcXZSdWtFRlpBRXlMajJKWF96NHJYVC1sSDBGM0pCUXRsbWNnVHdEMnEzb1dJUGdTOE9jRV9IRTcyQXI3V3huTW9Ca2d2cE5Sd1R5aTF3UmRlLXo3Zk95Z3V6WmZLR1FGQVMxcHNHdkZFa0RLQlpVbnA2QWt3QUg5amM0Z01fVFAxT1E?oc=5",
         "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:12:29 GMT",
-        "ts": 1798301549000
-      },
-      {
-        "title": "Sport | Cricket Kishan Hits 82 as India Beat Sri Lanka by 30 Runs to Seal T20 Series 2-0 - NevisPages.com",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2dubEVYUXdVb0JINk5TbEdsRkFXWERxOUphYkJlM2xtRTJlb2U5UkxiVlA3R01TazFackUtcnZOeFU3M3ZTcE5xMEo4aXVzVlN1dTI2TGFaOC1VaElSdXNzWk9aN20wSHMxaDFYeGNNRGdDWnhVNDRBU0VubENWV1hCWTJfZ3BfVGp5VDlXSjJZNXZrQjlmWHVqUlJnd2I2QkpTOWdiVVM1ZE84QlNWeXF3N2s?oc=5",
-        "source": "NevisPages.com",
-        "pubDate": "Fri, 25 Dec 2026 09:46:41 GMT",
-        "ts": 1798192001000
+        "pubDate": "Sat, 26 Dec 2026 22:12:29 GMT",
+        "ts": 1798323149000
       },
       {
         "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
@@ -175,11 +168,11 @@
         "ts": 1796630400000
       },
       {
-        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
-        "ts": 1798251311000
+        "title": "Sport | Cricket Kishan Hits 82 as India Beat Sri Lanka by 30 Runs to Seal T20 Series 2-0 - NevisPages.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2dubEVYUXdVb0JINk5TbEdsRkFXWERxOUphYkJlM2xtRTJlb2U5UkxiVlA3R01TazFackUtcnZOeFU3M3ZTcE5xMEo4aXVzVlN1dTI2TGFaOC1VaElSdXNzWk9aN20wSHMxaDFYeGNNRGdDWnhVNDRBU0VubENWV1hCWTJfZ3BfVGp5VDlXSjJZNXZrQjlmWHVqUlJnd2I2QkpTOWdiVVM1ZE84QlNWeXF3N2s?oc=5",
+        "source": "NevisPages.com",
+        "pubDate": "Fri, 25 Dec 2026 09:46:41 GMT",
+        "ts": 1798192001000
       },
       {
         "title": "'He assessed the wicket': Shreyas Iyer explains how Ishan Kishan turned the game around against Sri Lanka - Yahoo Sports",
@@ -189,32 +182,39 @@
         "ts": 1798180800000
       },
       {
-        "title": "Sri Lankan minister targeted by fabricated quote about damaged javelins - AFP Fact Check",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JcHZBNUVhOXB6RTBnWkRFY3ZmTFZRbGs3bldLdHFoNGNTX3JEN1dXc1NUU3M0ZlhCbWhEVVhTQktCY3V1Vmh1U1BJNXRjV0syV0pBQXVSRWI?oc=5",
+        "title": "Tilak Varma's Blunt Remark On Shreyas Iyer's Batting Struggles Ahead Of 3rd Sri Lanka T20I - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMmQzZkRVX0l5N3VQOUtkTDJ0T2NUdkVOaC1YTUhJZTNZM2FXUE1kZkdCR1lYMlhwbkNEVklfVmFJaEJUQ2dWUklFdTl4cUlwZFphdjNfTGw4MXNVVWtLLWppV1dFcWhSVDk2Rkd6b1lGTTQ3MjJlWmRFNHhzczZuWVFra3RMcVBScWlfLW5FNlFiNS1VNjZDLVhBUjB6ajdZTnVaWlF6TjRWTHlkQUlDS01GZzZZbXNsbjY3ekNFWW9qdDRfM09pbXljbHpUZ2loRXladkRwTDBEM2NJX04tUFhR?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 26 Dec 2026 12:45:44 GMT",
+        "ts": 1798289144000
+      },
+      {
+        "title": "Sri Lanka’s T20 cricket needs a serious rethink - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kVVBqZWd1RkwwaW5MekFzWFdwTDZmYVdGMWFWOWVweFh6WmpOdXNqUDI4NGxYY2t5ZTV2TnlVV1NnWlRIakhhb1FleHlrM2lZdmJTMmo1cndkaHA1UmRzbEZKMnpGMzB5X04tdG42Q1JMWEU?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Sun, 27 Dec 2026 00:08:44 GMT",
+        "ts": 1798330124000
+      },
+      {
+        "title": "Sri Lankan sprinter's Asian Games exclusion sparks online misinformation - AFP Fact Check",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03d2dCM3FuaTNXa2U4OVFpcXFUYXpIdW1SeVk1V3k2dkFoZzE1MHdDdlJEbjQ1X005UmloMEUzenVmM1JzM2J6dDBwTlU3T3Y2aWUyUVc2aVQ?oc=5",
         "source": "AFP Fact Check",
-        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
-        "ts": 1790665200000
+        "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "ts": 1790319600000
       },
       {
         "title": "England follow Australia with long Test tour pause on Sri Lanka - The Sunday Times, Sri Lanka",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzJRQ2EzLVNKREJ1ZG9kVzZXbzlyX011TEFuWlN0eGd6VzdRamRvZ19oMzZkalNpSDV4bTlLd3RfMXB3cUNaQWZILXcyRVJWeXBrTWdSQjFONnU2WXBxanhzU3RtQWkzcTVwNVB0M1ZkdFo2aFZ2TGtqTVFTeWxPVHNyLUdJbnBBYzRRajU1WXBlcjlnN1Jndy1sV1RuWngtcGZzeEFjYlJsVlkzYXU4YnFkYW5mS0U?oc=5",
         "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:11:33 GMT",
-        "ts": 1798301493000
+        "pubDate": "Sat, 26 Dec 2026 22:11:33 GMT",
+        "ts": 1798323093000
       },
       {
-        "title": "Ishan Kishan Provides Injury Update After Match-Winning 82 Against Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmpvall4T29QOGhqZE1rblBhNjNzOXc1LUJQZ1VDa1dSYXNhbS12UTFFcVdfVy03SDJ5WmFoU2ZJdHdXVV9RVTgwQjh5WW9wWl9oUEtVYzVXMVY5cElJVmFSWlBWX05NWXcxbHNPcm9fd1lrQnc1Y3JldmF5SzNMV2ltVjBXM1dJRWRPLXktS0VCWXhYYkZrZE1lYkM3RGg5ZVAtNk00OHlYUFFTV2p0WWoyb1YxWnR4c2g2NEc5bE8xRGQyOUllWVZLaHk3ZHc?oc=5",
+        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
         "source": "NDTV Sports",
-        "pubDate": "Fri, 25 Dec 2026 11:49:07 GMT",
-        "ts": 1798199347000
-      },
-      {
-        "title": "Vaibhav Sooryavanshi's India wait ends! Teen sensation makes home debut against Sri Lanka in Rajkot - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1hMZzlqTWpPeTEzRnV0aVJIX1FOdVF4c2lLdlZWWlNRNm9ZTlI3X3RlelZBblctXzhsY0Npa05HUWRfeTNHVFhxWEFpNU1aZjhrcG1QN05QWU40WVpCeER0ekRyZS04dEVrTUVRLWUzeEw0YUswZ3dzQnJ3NzZpVXBTZ21DbXBKb0FEcTZoT242WHV1X0NlOS1B?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Tue, 22 Dec 2026 18:34:00 GMT",
-        "ts": 1797964440000
+        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
+        "ts": 1798251311000
       }
     ],
     "en:3": [
@@ -312,18 +312,18 @@
         "ts": 1798091947000
       },
       {
-        "title": "‘I see it as a failure’: record-breaking runner has unfinished business in Nepal - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc29mWDk0NnloUXVLYmk5cnRyeG5FZm1nV0dTc0ZwODVRSWIzVFU4S3Z2dU85VjZLZlF4bDYwV0ZWOU1GZDdpWTRpd1k4czRJY05aOVg4Rm4zMHdjejFJbTh2V1g2SzJ1OW1zOFJIbUxhMFV2UkI2QzVnNmNuMmd1VzMwZlZDWm5wbU5FZWhjZllIcEVsWV81NU55QVZDMnBobF9ZNjl4REM0anN6ODY2RGVMakNDSUtPZFJFdHR0ZUhEWGxCaUd6aNIByAFBVV95cUxNQ3U3ZDJ0Y3VKb0pvRDVmTWlIRTNOMl85UGVaWlF3UWdKbmxOMWxGLWt4Snh6OXVTSHVDZWNEY2l0S1VPNFVlZHZxbmYtYWg2TmdfVE9XbUtQemVxLXlyTWtXZVpEcmhaWm0wWi1Ba2puWFdSNElGaWZDLTFxU3RfOGhvTXNZcm4tcUkwVTlZWG9Qb1ozYWNDRDVmcl9fQXFQMlhUUlFHZ0o0Ry1jX2Fqc3pPR09uV2o2dUxDMTJOdjZsTHlwZFlmQg?oc=5",
-        "source": "South China Morning Post",
-        "pubDate": "Sat, 26 Dec 2026 03:00:17 GMT",
-        "ts": 1798254017000
-      },
-      {
         "title": "Investing in Resilience: Connecting Sri Lanka’s Climate Priorities with Business and Finance - Global Green Growth Institute",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG81VkY4Q3pfeG14LWstd0NLdkR1MXltYmNIQVQ4NzlPS0RhM1RtdmRiVmdqeUJDTERpUUotU21ZbFZBYWNNZ3RMdDN5N2tHTWx2V1NxREp1M240UDltT09rMXJqRHRuVnU5OEZMQmlIbTk3ZWVUZDBpejZNYnZsYS1ISWNDSWdDSUhQTWNQOXhIMmpQcHBpNWZ1TGtCWkx4RzR1RHhLSElJclQ0?oc=5",
         "source": "Global Green Growth Institute",
         "pubDate": "Fri, 11 Dec 2026 04:42:25 GMT",
         "ts": 1796964145000
+      },
+      {
+        "title": "‘I see it as a failure’: record-breaking runner has unfinished business in Nepal - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc29mWDk0NnloUXVLYmk5cnRyeG5FZm1nV0dTc0ZwODVRSWIzVFU4S3Z2dU85VjZLZlF4bDYwV0ZWOU1GZDdpWTRpd1k4czRJY05aOVg4Rm4zMHdjejFJbTh2V1g2SzJ1OW1zOFJIbUxhMFV2UkI2QzVnNmNuMmd1VzMwZlZDWm5wbU5FZWhjZllIcEVsWV81NU55QVZDMnBobF9ZNjl4REM0anN6ODY2RGVMakNDSUtPZFJFdHR0ZUhEWGxCaUd6aNIByAFBVV95cUxNQ3U3ZDJ0Y3VKb0pvRDVmTWlIRTNOMl85UGVaWlF3UWdKbmxOMWxGLWt4Snh6OXVTSHVDZWNEY2l0S1VPNFVlZHZxbmYtYWg2TmdfVE9XbUtQemVxLXlyTWtXZVpEcmhaWm0wWi1Ba2puWFdSNElGaWZDLTFxU3RfOGhvTXNZcm4tcUkwVTlZWG9Qb1ozYWNDRDVmcl9fQXFQMlhUUlFHZ0o0Ry1jX2Fqc3pPR09uV2o2dUxDMTJOdjZsTHlwZFlmQg?oc=5",
+        "source": "South China Morning Post",
+        "pubDate": "Sat, 26 Dec 2026 03:00:17 GMT",
+        "ts": 1798254017000
       },
       {
         "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
@@ -347,18 +347,18 @@
         "ts": 1791442800000
       },
       {
+        "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Sat, 26 Dec 2026 22:10:47 GMT",
+        "ts": 1798323047000
+      },
+      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
-      },
-      {
-        "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka - The Sunday Times, Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
-        "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:10:47 GMT",
-        "ts": 1798301447000
       }
     ],
     "en:5": [
@@ -370,13 +370,6 @@
         "ts": 1782975600000
       },
       {
-        "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNE8xV3lJUjU3SV9SVjNKcEVhM0JaY0t0U0l1XzI1YjVxZTJtbVRLMGNYWjFrVTZGNl9SQTlkWlJGYmdzZlE2TDFmN21ZWV9qalNKMm15c25BT3NUQzlUM09YcmpFOGVjaEpiLW5rb0hsMEFRYjhfUUVFUUpoZ0RBS1c3VjdabmQ5eE56V3h6UDNTOW0yaEZ2ckRoVDY?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Mon, 21 Dec 2026 01:57:57 GMT",
-        "ts": 1797818277000
-      },
-      {
         "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
         "source": "Focus Gaming News",
@@ -384,11 +377,25 @@
         "ts": 1792134000000
       },
       {
+        "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNE8xV3lJUjU3SV9SVjNKcEVhM0JaY0t0U0l1XzI1YjVxZTJtbVRLMGNYWjFrVTZGNl9SQTlkWlJGYmdzZlE2TDFmN21ZWV9qalNKMm15c25BT3NUQzlUM09YcmpFOGVjaEpiLW5rb0hsMEFRYjhfUUVFUUpoZ0RBS1c3VjdabmQ5eE56V3h6UDNTOW0yaEZ2ckRoVDY?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Mon, 21 Dec 2026 01:57:57 GMT",
+        "ts": 1797818277000
+      },
+      {
         "title": "SIGN: End Cruel Elephant Chaining in Sri Lanka’s Festivals &amp; Tourism - Lady Freethinker",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2tsMl9ILXdNVUtIX1V6UnRzOVdxcldkaVNsUWEtNHFaR0lqWWJRaGJJVzg4TlBLTmc2VThWWWFlWGw3a3A4QXZNNHJ2dDB2SXdBUWh4UTVzdXBXVUlLOThQVExoWk5tdGdUYnRpTEQ2YU9JV05MWHlMd0taTmRLbDYxQzl0Sk1veFNSNXlVekdGdmRmSnc4STJWVlJ4QQ?oc=5",
         "source": "Lady Freethinker",
         "pubDate": "Mon, 01 Jun 2026 20:51:50 GMT",
         "ts": 1780347110000
+      },
+      {
+        "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MV29pTUNzZ3NHYk1VTUlKR1Z6T3kxdTBSd3VCMFI1anprRXVoRW51QkRYMmJMVXYtbVBOUWc3TklsWW81a1pKWVpyLVNidDBsbXhZaFJR?oc=5",
+        "source": "Ada Derana Biz English",
+        "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "ts": 1797580800000
       },
       {
         "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
@@ -424,23 +431,9 @@
         "source": "Newswire",
         "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
         "ts": 1795420800000
-      },
-      {
-        "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX210SEU3V0RiOFhvZmlJVTZxMTViZUhzXzk2SDliVndpNUcxUUI4UW9iMmtwR2JkN0J4QkM2Zjl4LUJpZC1YX0FvQk9RSGpJbDE5cWpoTGNaZERUMGVkZll1SWRybVpCZ3hIelBSVzlVVXY0VjJZWWwyczNkbm9tSFF0TmU4NHBGSUZpemQtT01XTld2a09QUnlldFZkZFZuQnRMYXZHU09BYnFhTkZfNi1MbmdtLXlZYWc?oc=5",
-        "source": "Newsfirst",
-        "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
-        "ts": 1794643200000
       }
     ],
     "si:0": [
-      {
-        "title": "‘Looking forward to playing good cricket’: Sri Lanka coach admits India dominance, seeks batting consistency ahead of final T20I - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmc4ZnB5WFJhYm9TZ01JYWw3bVBjUFQ1MGN6YWxmLWdERDlsZWxRNWgyd3Y1bnlscFA2c0N2dE9KMmJoeTlZb2dzcUhOd25WWWxhUWNhcHFhSXMzUGgwOW96V1BKXzdyZ2VFbjJMbXZSR3NGZy01MUtRYS1YX1JQa2ttdTJ3Nlp4SzVCbFZnOXdtNGNfSGFhUw?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 26 Dec 2026 19:59:00 GMT",
-        "ts": 1798315140000
-      },
       {
         "title": "Recent Match Report - India vs Sri Lanka 2nd T20I 2026 | cricinfo.com - ESPN",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDRHekxLRWxmTUVEQUxpTzM1NXN5VldnUEd4c05VZ1B5Sm5rVFFWbVVPX0o0bDZHWmRNTGtfdTRiQy04RXBrOGJ0M2QtSEJhZFdRYVUtMk5PMkY4WTJDcWlLVFhzU2x1aXFzVTNZVEFpX0tCNDVqdWxxYjNteFNqRmRVUkFjZjRYZldLMzdpVWVNaHJB?oc=5",
@@ -456,18 +449,18 @@
         "ts": 1798153155000
       },
       {
-        "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzhMR2lkczJqLTVlNWU4cXp1akZ2MTdIT2p1MU9rdzNqOW9MU0xYOWJDclB5eXdJbnZ4ekhfS0JfV250ZmJFWnNPWFF6TmQ0NVc4UjhCT3I0VkhpLUNtZnpEaUlvZTBXakdNS1B3MG40OG0zRFROcF84Mk84ZkZjTHIyRktvc2pXaS0tVVVxc2pzZkFkRjg4U3hmc3ppdmvSAaQBQVVfeXFMTXZwU2FWMlJvLXhHRndDNERYNVVabmFoY0dGYWVrVC1TamNYc1VlRUVtODZCaGgyOG9ldFc5czVYYWRNZjh3MFFVdjZKbDUxU19jNGppZHlic3BCNlVkMC11amdteFlJYVI1Nko3ZklpRENkck53NzgzVXZQVWtDZHJaWkVSQnZmNWV6OWh2ZTlrMjZIQUJWbERZRnZ2WFZuNEx4Ymg?oc=5",
-        "source": "Al Jazeera",
-        "pubDate": "Thu, 24 Dec 2026 18:04:39 GMT",
-        "ts": 1798135479000
-      },
-      {
         "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka - The Maritime Executive",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ?oc=5",
         "source": "The Maritime Executive",
         "pubDate": "Wed, 23 Dec 2026 17:03:37 GMT",
         "ts": 1798045417000
+      },
+      {
+        "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0 - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzhMR2lkczJqLTVlNWU4cXp1akZ2MTdIT2p1MU9rdzNqOW9MU0xYOWJDclB5eXdJbnZ4ekhfS0JfV250ZmJFWnNPWFF6TmQ0NVc4UjhCT3I0VkhpLUNtZnpEaUlvZTBXakdNS1B3MG40OG0zRFROcF84Mk84ZkZjTHIyRktvc2pXaS0tVVVxc2pzZkFkRjg4U3hmc3ppdmvSAaQBQVVfeXFMTXZwU2FWMlJvLXhHRndDNERYNVVabmFoY0dGYWVrVC1TamNYc1VlRUVtODZCaGgyOG9ldFc5czVYYWRNZjh3MFFVdjZKbDUxU19jNGppZHlic3BCNlVkMC11amdteFlJYVI1Nko3ZklpRENkck53NzgzVXZQVWtDZHJaWkVSQnZmNWV6OWh2ZTlrMjZIQUJWbERZRnZ2WFZuNEx4Ymg?oc=5",
+        "source": "Al Jazeera",
+        "pubDate": "Thu, 24 Dec 2026 18:04:39 GMT",
+        "ts": 1798135479000
       },
       {
         "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates - Mongabay",
@@ -503,6 +496,13 @@
         "source": "PetaPixel",
         "pubDate": "Tue, 22 Dec 2026 12:01:59 GMT",
         "ts": 1797940919000
+      },
+      {
+        "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg4TG9pNTJCUFhKOTlmV0NTblI1SGF1QkFxcG14OVA4eWhzSUEwXzduRnZsbDVxVkg1Q055c3FxWHFGei15OHZXSVJ6MFI0MDVYdEZyeWtLZ2dQRXFQMmJrT1RkM29FSTBPaEZCamhZMmdlaXR2NVNYZ0c5aWwyTEpVT09BaV9UN3RuUWNXNW1GUjFOVUdMNF81Y19rOGpscDZpWnRSQkpJcElocU1rcDVzaFNqelVJQTNONnlHcw?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "ts": 1795593600000
       }
     ],
     "si:1": [
@@ -535,13 +535,6 @@
         "ts": 1798077060000
       },
       {
-        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
-        "ts": 1798251311000
-      },
-      {
         "title": "Deep Depression Near Sri Lanka Expected to Become Cyclone Kaani on 9 December, IMD Says - Nature World News",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONFk1ZVdPZi01REdiMmpuQ2h5LTFkTDBTVmR3aGY4UzNTbU5pRDZOOHVVRTEwalBTWmU1Q19Qb1Bvc2poLXBoVTdYVnZIVnVJcG5Td0JOX2R3b0c4MnZ3MGlQbUNuZUFIdnYxZEYzTlpLa19WaEk5V1F3STdYaHFxTHVfb1N4dnEtSjlHXzY1QzR5UExNajBWNVhudFJSQXd2VXM4bU5nd2NLZFVSZ0M5dW9aYVdCYlRsOHBNWGtVVDlZSWVfckRnUlRjX1pBa3pLZWd6MVVVOA?oc=5",
         "source": "Nature World News",
@@ -570,6 +563,13 @@
         "ts": 1796976000000
       },
       {
+        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
+        "ts": 1798251311000
+      },
+      {
         "title": "In Sri Lanka, Human-Elephant Conflict Takes Deadly Toll - U.S. News &amp; World Report",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSzl4S0ZOZG1nbC1LeEtMUXJNekh4ZVhoUjdra3Npa0xrZk5VTy1tOTc5N3hkT01hWmE5ZHVGWE9HQ0xKaEZaZ09KTzZCMUNnSTVtWkNwR1ZPdUJyejFRRk1ycHExR2VXWTRGazkyTlpTdjIzM0oxeVdmUm40MVVyMUQ0dGt5ckhqUEwtVjN0cmgtaDU4TjgyT3BmcUhwOUQzcEhPWGZMVnJxOEU4?oc=5",
         "source": "U.S. News &amp; World Report",
@@ -589,15 +589,8 @@
         "title": "The year that was: Sri Lanka strikes gold beyond the cricket field - The Sunday Times, Sri Lanka",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFBOdmN5R25MVWxaVEhqbWNfdFFqRnBiSlBWQjBYTFgzaS1iVUJDSllKajhNMU9BcXZSdWtFRlpBRXlMajJKWF96NHJYVC1sSDBGM0pCUXRsbWNnVHdEMnEzb1dJUGdTOE9jRV9IRTcyQXI3V3huTW9Ca2d2cE5Sd1R5aTF3UmRlLXo3Zk95Z3V6WmZLR1FGQVMxcHNHdkZFa0RLQlpVbnA2QWt3QUg5amM0Z01fVFAxT1E?oc=5",
         "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:12:29 GMT",
-        "ts": 1798301549000
-      },
-      {
-        "title": "Sport | Cricket Kishan Hits 82 as India Beat Sri Lanka by 30 Runs to Seal T20 Series 2-0 - NevisPages.com",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2dubEVYUXdVb0JINk5TbEdsRkFXWERxOUphYkJlM2xtRTJlb2U5UkxiVlA3R01TazFackUtcnZOeFU3M3ZTcE5xMEo4aXVzVlN1dTI2TGFaOC1VaElSdXNzWk9aN20wSHMxaDFYeGNNRGdDWnhVNDRBU0VubENWV1hCWTJfZ3BfVGp5VDlXSjJZNXZrQjlmWHVqUlJnd2I2QkpTOWdiVVM1ZE84QlNWeXF3N2s?oc=5",
-        "source": "NevisPages.com",
-        "pubDate": "Fri, 25 Dec 2026 09:46:41 GMT",
-        "ts": 1798192001000
+        "pubDate": "Sat, 26 Dec 2026 22:12:29 GMT",
+        "ts": 1798323149000
       },
       {
         "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
@@ -607,11 +600,11 @@
         "ts": 1796630400000
       },
       {
-        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
-        "source": "NDTV Sports",
-        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
-        "ts": 1798251311000
+        "title": "Sport | Cricket Kishan Hits 82 as India Beat Sri Lanka by 30 Runs to Seal T20 Series 2-0 - NevisPages.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2dubEVYUXdVb0JINk5TbEdsRkFXWERxOUphYkJlM2xtRTJlb2U5UkxiVlA3R01TazFackUtcnZOeFU3M3ZTcE5xMEo4aXVzVlN1dTI2TGFaOC1VaElSdXNzWk9aN20wSHMxaDFYeGNNRGdDWnhVNDRBU0VubENWV1hCWTJfZ3BfVGp5VDlXSjJZNXZrQjlmWHVqUlJnd2I2QkpTOWdiVVM1ZE84QlNWeXF3N2s?oc=5",
+        "source": "NevisPages.com",
+        "pubDate": "Fri, 25 Dec 2026 09:46:41 GMT",
+        "ts": 1798192001000
       },
       {
         "title": "'He assessed the wicket': Shreyas Iyer explains how Ishan Kishan turned the game around against Sri Lanka - Yahoo Sports",
@@ -621,32 +614,39 @@
         "ts": 1798180800000
       },
       {
-        "title": "Sri Lankan minister targeted by fabricated quote about damaged javelins - AFP Fact Check",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JcHZBNUVhOXB6RTBnWkRFY3ZmTFZRbGs3bldLdHFoNGNTX3JEN1dXc1NUU3M0ZlhCbWhEVVhTQktCY3V1Vmh1U1BJNXRjV0syV0pBQXVSRWI?oc=5",
+        "title": "Tilak Varma's Blunt Remark On Shreyas Iyer's Batting Struggles Ahead Of 3rd Sri Lanka T20I - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMmQzZkRVX0l5N3VQOUtkTDJ0T2NUdkVOaC1YTUhJZTNZM2FXUE1kZkdCR1lYMlhwbkNEVklfVmFJaEJUQ2dWUklFdTl4cUlwZFphdjNfTGw4MXNVVWtLLWppV1dFcWhSVDk2Rkd6b1lGTTQ3MjJlWmRFNHhzczZuWVFra3RMcVBScWlfLW5FNlFiNS1VNjZDLVhBUjB6ajdZTnVaWlF6TjRWTHlkQUlDS01GZzZZbXNsbjY3ekNFWW9qdDRfM09pbXljbHpUZ2loRXladkRwTDBEM2NJX04tUFhR?oc=5",
+        "source": "NDTV Sports",
+        "pubDate": "Sat, 26 Dec 2026 12:45:44 GMT",
+        "ts": 1798289144000
+      },
+      {
+        "title": "Sri Lanka’s T20 cricket needs a serious rethink - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kVVBqZWd1RkwwaW5MekFzWFdwTDZmYVdGMWFWOWVweFh6WmpOdXNqUDI4NGxYY2t5ZTV2TnlVV1NnWlRIakhhb1FleHlrM2lZdmJTMmo1cndkaHA1UmRzbEZKMnpGMzB5X04tdG42Q1JMWEU?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Sun, 27 Dec 2026 00:08:44 GMT",
+        "ts": 1798330124000
+      },
+      {
+        "title": "Sri Lankan sprinter's Asian Games exclusion sparks online misinformation - AFP Fact Check",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03d2dCM3FuaTNXa2U4OVFpcXFUYXpIdW1SeVk1V3k2dkFoZzE1MHdDdlJEbjQ1X005UmloMEUzenVmM1JzM2J6dDBwTlU3T3Y2aWUyUVc2aVQ?oc=5",
         "source": "AFP Fact Check",
-        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
-        "ts": 1790665200000
+        "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "ts": 1790319600000
       },
       {
         "title": "England follow Australia with long Test tour pause on Sri Lanka - The Sunday Times, Sri Lanka",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzJRQ2EzLVNKREJ1ZG9kVzZXbzlyX011TEFuWlN0eGd6VzdRamRvZ19oMzZkalNpSDV4bTlLd3RfMXB3cUNaQWZILXcyRVJWeXBrTWdSQjFONnU2WXBxanhzU3RtQWkzcTVwNVB0M1ZkdFo2aFZ2TGtqTVFTeWxPVHNyLUdJbnBBYzRRajU1WXBlcjlnN1Jndy1sV1RuWngtcGZzeEFjYlJsVlkzYXU4YnFkYW5mS0U?oc=5",
         "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:11:33 GMT",
-        "ts": 1798301493000
+        "pubDate": "Sat, 26 Dec 2026 22:11:33 GMT",
+        "ts": 1798323093000
       },
       {
-        "title": "Ishan Kishan Provides Injury Update After Match-Winning 82 Against Sri Lanka - NDTV Sports",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWmpvall4T29QOGhqZE1rblBhNjNzOXc1LUJQZ1VDa1dSYXNhbS12UTFFcVdfVy03SDJ5WmFoU2ZJdHdXVV9RVTgwQjh5WW9wWl9oUEtVYzVXMVY5cElJVmFSWlBWX05NWXcxbHNPcm9fd1lrQnc1Y3JldmF5SzNMV2ltVjBXM1dJRWRPLXktS0VCWXhYYkZrZE1lYkM3RGg5ZVAtNk00OHlYUFFTV2p0WWoyb1YxWnR4c2g2NEc5bE8xRGQyOUllWVZLaHk3ZHc?oc=5",
+        "title": "Vaibhav Sooryavanshi Told Bluntly By World Cup Winner What He Needs To Do After Failing To Score Big vs Sri Lanka - NDTV Sports",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdWxCQkxILXo3bVJWTXNHc25NdGE2NHV0NFQxZHRmMXdLMUUtcTBLMEFHeTVLQVJ6T0tITy1xcU9uT3QyNHdZUjhkUE9yNE52NTRvdVoxRnF3c1JaTEFTVDA1SmFCZ1FQTWh0c01TUFU4Z1FEVHllbkcwX3k5NURsT1o0SWdwRElEUnNoV3BJcVVUWTVVcWktSWwzZ2xNWktQeGJlQnEzNzV4Qm9jLWJCcU5ZR0VlMDg3bDQ4Y2N1LThKbF9NOFJsZVMySF92eWFUcy14YkZ1M3hJb3M2UFJqNWFkR2dpLWszTk50Mms2RmN0TlkwUGFRcUtXdHZhQQ?oc=5",
         "source": "NDTV Sports",
-        "pubDate": "Fri, 25 Dec 2026 11:49:07 GMT",
-        "ts": 1798199347000
-      },
-      {
-        "title": "Vaibhav Sooryavanshi's India wait ends! Teen sensation makes home debut against Sri Lanka in Rajkot - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1hMZzlqTWpPeTEzRnV0aVJIX1FOdVF4c2lLdlZWWlNRNm9ZTlI3X3RlelZBblctXzhsY0Npa05HUWRfeTNHVFhxWEFpNU1aZjhrcG1QN05QWU40WVpCeER0ekRyZS04dEVrTUVRLWUzeEw0YUswZ3dzQnJ3NzZpVXBTZ21DbXBKb0FEcTZoT242WHV1X0NlOS1B?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Tue, 22 Dec 2026 18:34:00 GMT",
-        "ts": 1797964440000
+        "pubDate": "Sat, 26 Dec 2026 02:15:11 GMT",
+        "ts": 1798251311000
       }
     ],
     "si:3": [
@@ -744,18 +744,18 @@
         "ts": 1798091947000
       },
       {
-        "title": "‘I see it as a failure’: record-breaking runner has unfinished business in Nepal - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc29mWDk0NnloUXVLYmk5cnRyeG5FZm1nV0dTc0ZwODVRSWIzVFU4S3Z2dU85VjZLZlF4bDYwV0ZWOU1GZDdpWTRpd1k4czRJY05aOVg4Rm4zMHdjejFJbTh2V1g2SzJ1OW1zOFJIbUxhMFV2UkI2QzVnNmNuMmd1VzMwZlZDWm5wbU5FZWhjZllIcEVsWV81NU55QVZDMnBobF9ZNjl4REM0anN6ODY2RGVMakNDSUtPZFJFdHR0ZUhEWGxCaUd6aNIByAFBVV95cUxNQ3U3ZDJ0Y3VKb0pvRDVmTWlIRTNOMl85UGVaWlF3UWdKbmxOMWxGLWt4Snh6OXVTSHVDZWNEY2l0S1VPNFVlZHZxbmYtYWg2TmdfVE9XbUtQemVxLXlyTWtXZVpEcmhaWm0wWi1Ba2puWFdSNElGaWZDLTFxU3RfOGhvTXNZcm4tcUkwVTlZWG9Qb1ozYWNDRDVmcl9fQXFQMlhUUlFHZ0o0Ry1jX2Fqc3pPR09uV2o2dUxDMTJOdjZsTHlwZFlmQg?oc=5",
-        "source": "South China Morning Post",
-        "pubDate": "Sat, 26 Dec 2026 03:00:17 GMT",
-        "ts": 1798254017000
-      },
-      {
         "title": "Investing in Resilience: Connecting Sri Lanka’s Climate Priorities with Business and Finance - Global Green Growth Institute",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG81VkY4Q3pfeG14LWstd0NLdkR1MXltYmNIQVQ4NzlPS0RhM1RtdmRiVmdqeUJDTERpUUotU21ZbFZBYWNNZ3RMdDN5N2tHTWx2V1NxREp1M240UDltT09rMXJqRHRuVnU5OEZMQmlIbTk3ZWVUZDBpejZNYnZsYS1ISWNDSWdDSUhQTWNQOXhIMmpQcHBpNWZ1TGtCWkx4RzR1RHhLSElJclQ0?oc=5",
         "source": "Global Green Growth Institute",
         "pubDate": "Fri, 11 Dec 2026 04:42:25 GMT",
         "ts": 1796964145000
+      },
+      {
+        "title": "‘I see it as a failure’: record-breaking runner has unfinished business in Nepal - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc29mWDk0NnloUXVLYmk5cnRyeG5FZm1nV0dTc0ZwODVRSWIzVFU4S3Z2dU85VjZLZlF4bDYwV0ZWOU1GZDdpWTRpd1k4czRJY05aOVg4Rm4zMHdjejFJbTh2V1g2SzJ1OW1zOFJIbUxhMFV2UkI2QzVnNmNuMmd1VzMwZlZDWm5wbU5FZWhjZllIcEVsWV81NU55QVZDMnBobF9ZNjl4REM0anN6ODY2RGVMakNDSUtPZFJFdHR0ZUhEWGxCaUd6aNIByAFBVV95cUxNQ3U3ZDJ0Y3VKb0pvRDVmTWlIRTNOMl85UGVaWlF3UWdKbmxOMWxGLWt4Snh6OXVTSHVDZWNEY2l0S1VPNFVlZHZxbmYtYWg2TmdfVE9XbUtQemVxLXlyTWtXZVpEcmhaWm0wWi1Ba2puWFdSNElGaWZDLTFxU3RfOGhvTXNZcm4tcUkwVTlZWG9Qb1ozYWNDRDVmcl9fQXFQMlhUUlFHZ0o0Ry1jX2Fqc3pPR09uV2o2dUxDMTJOdjZsTHlwZFlmQg?oc=5",
+        "source": "South China Morning Post",
+        "pubDate": "Sat, 26 Dec 2026 03:00:17 GMT",
+        "ts": 1798254017000
       },
       {
         "title": "E-commerce and international trade in Sri Lanka: findings from a survey of 953 exporters and importers - ODI: Think change",
@@ -779,18 +779,18 @@
         "ts": 1791442800000
       },
       {
+        "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka - The Sunday Times, Sri Lanka",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
+        "source": "The Sunday Times, Sri Lanka",
+        "pubDate": "Sat, 26 Dec 2026 22:10:47 GMT",
+        "ts": 1798323047000
+      },
+      {
         "title": "Quest explores Dilmah's tea estates in Sri Lanka - CNN",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmY0VnllV3V2VUcwYk5uVlZZWlJCbWJScHo2OU1hZko4MTdDUS1BdHo3OXhkeFhZcXlNUEtwQkY4Z2NzVXBMUGtUTkE2MG8yZngzZGczMzF3U040RkhlLTRRWS03TUxrMGZvclZuYWpDSTN0SUR5d294Z3ZBb3R2TmFlT2d1Q1VxTzFWZjlIZ3NjcnRJQUxvNWZ1Mi1XXzZxNXNIQ3JzM2NUQU0?oc=5",
         "source": "CNN",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "ts": 1795593600000
-      },
-      {
-        "title": "From investments to defence, Indian report notes qualitative shift in ties with Lanka - The Sunday Times, Sri Lanka",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
-        "source": "The Sunday Times, Sri Lanka",
-        "pubDate": "Sat, 26 Dec 2026 16:10:47 GMT",
-        "ts": 1798301447000
       }
     ],
     "si:5": [
@@ -802,13 +802,6 @@
         "ts": 1782975600000
       },
       {
-        "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment - Island.lk",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNE8xV3lJUjU3SV9SVjNKcEVhM0JaY0t0U0l1XzI1YjVxZTJtbVRLMGNYWjFrVTZGNl9SQTlkWlJGYmdzZlE2TDFmN21ZWV9qalNKMm15c25BT3NUQzlUM09YcmpFOGVjaEpiLW5rb0hsMEFRYjhfUUVFUUpoZ0RBS1c3VjdabmQ5eE56V3h6UDNTOW0yaEZ2ckRoVDY?oc=5",
-        "source": "Island.lk",
-        "pubDate": "Mon, 21 Dec 2026 01:57:57 GMT",
-        "ts": 1797818277000
-      },
-      {
         "title": "Universal Entertainment exits Colombo Port City casino project - Focus Gaming News",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUYUZISVJvRkRtQnZXR1VUSUlvcGcwQ0ozbl94M29vU1JBX1F2M0w4TTJ5eWdWeVBBZjZJN0NrdXVGRVlENnU1RXlBSURNSlk4YUFVeWpLNG9HZ3NZUWs5UEhRdGlnYkFmS1Jybi1jOFFySWtnamc?oc=5",
         "source": "Focus Gaming News",
@@ -816,11 +809,25 @@
         "ts": 1792134000000
       },
       {
+        "title": "HBO Max Launches on Dialog Play, Expanding Access to World-Class Entertainment - Island.lk",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNE8xV3lJUjU3SV9SVjNKcEVhM0JaY0t0U0l1XzI1YjVxZTJtbVRLMGNYWjFrVTZGNl9SQTlkWlJGYmdzZlE2TDFmN21ZWV9qalNKMm15c25BT3NUQzlUM09YcmpFOGVjaEpiLW5rb0hsMEFRYjhfUUVFUUpoZ0RBS1c3VjdabmQ5eE56V3h6UDNTOW0yaEZ2ckRoVDY?oc=5",
+        "source": "Island.lk",
+        "pubDate": "Mon, 21 Dec 2026 01:57:57 GMT",
+        "ts": 1797818277000
+      },
+      {
         "title": "SIGN: End Cruel Elephant Chaining in Sri Lanka’s Festivals &amp; Tourism - Lady Freethinker",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2tsMl9ILXdNVUtIX1V6UnRzOVdxcldkaVNsUWEtNHFaR0lqWWJRaGJJVzg4TlBLTmc2VThWWWFlWGw3a3A4QXZNNHJ2dDB2SXdBUWh4UTVzdXBXVUlLOThQVExoWk5tdGdUYnRpTEQ2YU9JV05MWHlMd0taTmRLbDYxQzl0Sk1veFNSNXlVekdGdmRmSnc4STJWVlJ4QQ?oc=5",
         "source": "Lady Freethinker",
         "pubDate": "Mon, 01 Jun 2026 20:51:50 GMT",
         "ts": 1780347110000
+      },
+      {
+        "title": "Beyond Entertainment: Gehan Cooray Highlights the Economic Value of Sri Lanka’s Performing and Visual Arts - Ada Derana Biz English",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MV29pTUNzZ3NHYk1VTUlKR1Z6T3kxdTBSd3VCMFI1anprRXVoRW51QkRYMmJMVXYtbVBOUWc3TklsWW81a1pKWVpyLVNidDBsbXhZaFJR?oc=5",
+        "source": "Ada Derana Biz English",
+        "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "ts": 1797580800000
       },
       {
         "title": "Universal Entertainment Exits Sri Lanka Casino Project - World Casino News",
@@ -856,13 +863,6 @@
         "source": "Newswire",
         "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT",
         "ts": 1795420800000
-      },
-      {
-        "title": "The World Is Coming to Beautiful Sri Lanka: Music Puts the Island on the Global Map - Newsfirst",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX210SEU3V0RiOFhvZmlJVTZxMTViZUhzXzk2SDliVndpNUcxUUI4UW9iMmtwR2JkN0J4QkM2Zjl4LUJpZC1YX0FvQk9RSGpJbDE5cWpoTGNaZERUMGVkZll1SWRybVpCZ3hIelBSVzlVVXY0VjJZWWwyczNkbm9tSFF0TmU4NHBGSUZpemQtT01XTld2a09QUnlldFZkZFZuQnRMYXZHU09BYnFhTkZfNi1MbmdtLXlZYWc?oc=5",
-        "source": "Newsfirst",
-        "pubDate": "Sat, 14 Nov 2026 08:00:00 GMT",
-        "ts": 1794643200000
       }
     ]
   }
